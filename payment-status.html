@@ -4,10 +4,10 @@
 <title>Payment Status | APD Global Trade</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  body { font-family: 'Inter', sans-serif; background: #ffffff; color: #0f172a; text-align: center; padding: 60px 20px; }
+  body { font-family: 'Inter', sans-serif; background: #ffffff; color: #92400e; text-align: center; padding: 60px 20px; }
   .card { background: #ffffff; padding: 40px; border-radius: 24px; border: 1px solid #d4af37; max-width: 500px; margin: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.5); }
   h1 { color: #d4af37; font-size: 28px; margin-bottom: 20px; }
-  p { color: #475569; line-height: 1.6; }
+  p { color: #a16207; line-height: 1.6; }
   .btn { display: inline-block; background: #d4af37; color: #000; padding: 12px 30px; border-radius: 99px; text-decoration: none; font-weight: 700; margin-top: 30px; }
 </style>
   <link rel="stylesheet" href="/assets/css/white-luxury.css?v=1.0">
@@ -45,8 +45,8 @@
             </p>
 
             <div style="background: rgba(212, 175, 55, 0.1); padding: 25px; border-radius: 15px; margin-top: 30px; text-align: left; border: 1px dashed #d4af37;">
-                <h2 style="color: #0f172a; font-size: 18px; margin-bottom: 15px;">📥 Action Required: Institutional Onboarding</h2>
-                <p style="font-size: 14px; color: #334155; margin-bottom: 15px;">To activate your elite supplier access, please download and sign the following forms:</p>
+                <h2 style="color: #92400e; font-size: 18px; margin-bottom: 15px;">📥 Action Required: Institutional Onboarding</h2>
+                <p style="font-size: 14px; color: #854d0e; margin-bottom: 15px;">To activate your elite supplier access, please download and sign the following forms:</p>
                 
                 <ul style="list-style: none; padding: 0; margin-bottom: 20px;">
                     <li style="margin-bottom: 10px;"><a href="/supplier-agreement.html" target="_blank" style="color: #d4af37; text-decoration: underline;">1. Suppliers: Download Supplier Agreement</a></li>
@@ -54,8 +54,8 @@
                     <li style="margin-bottom: 10px;"><a href="/assets/docs/Franchise_Application_Form.pdf" target="_blank" style="color: #4ade80; text-decoration: underline; font-weight: bold;">3. Franchise Applicants: Download Official PDF Form</a></li>
                 </ul>
 
-                <p style="font-size: 14px; color: #334155; margin-bottom: 10px;"><b>Please send the following via WhatsApp:</b></p>
-                <ul style="font-size: 13px; color: #475569; padding-left: 20px;">
+                <p style="font-size: 14px; color: #854d0e; margin-bottom: 10px;"><b>Please send the following via WhatsApp:</b></p>
+                <ul style="font-size: 13px; color: #a16207; padding-left: 20px;">
                     <li>Signed & Stamped copies of both forms</li>
                     <li>Company PAN Card</li>
                     <li>Aadhaar Card (Authorized Signatory)</li>
@@ -66,7 +66,7 @@
 
             <a href="https://wa.me/919990332340?text=I%20have%20completed%20the%20payment.%20Here%20are%20my%20KYC%20documents." class="btn">Submit Documents via WhatsApp</a>
             <br>
-            <a href="/membership.html" style="color: #64748b; font-size: 14px; display: inline-block; margin-top: 20px;">Back to Membership</a>
+            <a href="/membership.html" style="color: #a16207; font-size: 14px; display: inline-block; margin-top: 20px;">Back to Membership</a>
         `;
     }
 </script>
@@ -75,9 +75,9 @@
 <!-- QUICK RFQ MODAL -->
   <div id="rfqModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #ffffff; backdrop-filter: blur(10px); z-index: 999999; justify-content: center; align-items: center;">
       <div style="background: #ffffff; border: 1px solid rgba(212,175,55,0.4); border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; box-shadow: 0 20px 50px rgba(0,0,0,0.8); position: relative;">
-          <div onclick="document.getElementById('rfqModal').style.display='none';" style="position: absolute; top: 20px; right: 20px; color: #334155; cursor: pointer; font-size: 1.5rem;">✕</div>
+          <div onclick="document.getElementById('rfqModal').style.display='none';" style="position: absolute; top: 20px; right: 20px; color: #854d0e; cursor: pointer; font-size: 1.5rem;">✕</div>
           <h3 style="color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 20px;">Post Live Order</h3>
-          <p style="color: #475569; margin-bottom: 10px; font-size: 0.95rem;">Instantly broadcast your buy requirement to our vetted suppliers.</p>
+          <p style="color: #a16207; margin-bottom: 10px; font-size: 0.95rem;">Instantly broadcast your buy requirement to our vetted suppliers.</p>
 
 <div style="margin-bottom: 25px; padding: 10px; background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; display: flex; align-items: center; gap: 10px;">
     <span style="display: inline-block; width: 8px; height: 8px; background: #ef4444; border-radius: 50%; box-shadow: 0 0 8px #ef4444; animation: pulse 1.5s infinite;"></span>
@@ -97,22 +97,22 @@
 
           <form onsubmit="handleQuickRFQ(event)" style="display: flex; flex-direction: column; gap: 15px;">
               <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="text" id="qr_name" placeholder="Your Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
-                  <input type="text" id="qr_company" placeholder="Business Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+                  <input type="text" id="qr_name" placeholder="Your Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #92400e; font-size: 1rem; outline: none;">
+                  <input type="text" id="qr_company" placeholder="Business Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #92400e; font-size: 1rem; outline: none;">
               </div>
-              <input type="text" id="qr_whatsapp" placeholder="WhatsApp Number (with country code)" required pattern="^\+.*" title="Must start with + and include country code" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
-              <input type="text" id="qr_product" placeholder="Product Name (e.g., Basmati Rice)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+              <input type="text" id="qr_whatsapp" placeholder="WhatsApp Number (with country code)" required pattern="^\+.*" title="Must start with + and include country code" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #92400e; font-size: 1rem; outline: none;">
+              <input type="text" id="qr_product" placeholder="Product Name (e.g., Basmati Rice)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #92400e; font-size: 1rem; outline: none;">
               <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="number" id="qr_qty" placeholder="Quantity" required style="flex: 2; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
-                  <select id="qr_unit" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+                  <input type="number" id="qr_qty" placeholder="Quantity" required style="flex: 2; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #92400e; font-size: 1rem; outline: none;">
+                  <select id="qr_unit" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #92400e; font-size: 1rem; outline: none;">
                       <option value="MT">MT</option>
                       <option value="KG">KG</option>
                       <option value="Units">Units</option>
                       <option value="Containers">Containers</option>
                   </select>
               </div>
-              <input type="text" id="qr_dest" placeholder="Destination Port (e.g., Jebel Ali, Dubai)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
-              <textarea id="qr_specs" placeholder="Any Specifications Required (Optional)" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none; min-height: 80px; resize: vertical;"></textarea>
+              <input type="text" id="qr_dest" placeholder="Destination Port (e.g., Jebel Ali, Dubai)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #92400e; font-size: 1rem; outline: none;">
+              <textarea id="qr_specs" placeholder="Any Specifications Required (Optional)" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #92400e; font-size: 1rem; outline: none; min-height: 80px; resize: vertical;"></textarea>
               <button type="submit" id="qr_btn" style="background: linear-gradient(90deg, var(--gold), #facc15); color: #000; font-weight: 900; padding: 15px; border: none; border-radius: 10px; font-size: 1.1rem; cursor: pointer; text-transform: uppercase; margin-top: 10px; transition: 0.3s; box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);">Secure Verification</button>
           </form>
       </div>

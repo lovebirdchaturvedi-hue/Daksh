@@ -455,7 +455,7 @@
                 ctx.stroke();
             }
 
-            ctx.fillStyle = isBack ? '#78716c' : (node.hub ? '#78350f' : '#0f172a');
+            ctx.fillStyle = isBack ? '#a16207' : (node.hub ? '#78350f' : '#78350f');
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
             ctx.fillText(label, sx, sy + 0.5);
