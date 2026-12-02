@@ -17,8 +17,8 @@
         body { 
             margin: 0; 
             font-family: 'Inter', sans-serif; 
-            background: linear-gradient(135deg, #020617 0%, #0f172a 100%); 
-            color: white; 
+            background: linear-gradient(180deg, #ffffff 0%, #fffdf7 100%); 
+            color: #0f172a; 
             display: flex; 
             align-items: center; 
             justify-content: center; 
@@ -45,7 +45,7 @@
         }
 
         .payment-card {
-            background: rgba(15, 23, 42, 0.4);
+            background: #ffffff;
             backdrop-filter: blur(25px);
             -webkit-backdrop-filter: blur(25px);
             border: 1px solid rgba(212, 175, 55, 0.2);
@@ -75,7 +75,7 @@
         .logo-icon {
             width: 60px; height: 60px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #020617, #1a1a1a);
+            background: linear-gradient(180deg, #ffffff 0%, #fffdf7 100%);
             border: 2px solid var(--gold);
             display: flex; align-items: center; justify-content: center;
             margin: 0 auto 20px;
@@ -94,7 +94,7 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
-        p.subtitle { color: #94a3b8; font-size: 0.95rem; margin-bottom: 30px; line-height: 1.5; }
+        p.subtitle { color: #475569; font-size: 0.95rem; margin-bottom: 30px; line-height: 1.5; }
 
         .discount-badge {
             background: linear-gradient(135deg, rgba(34,197,94,0.1), rgba(6,95,70,0.4));
@@ -122,16 +122,16 @@
         
         label { 
             display: block; font-size: 11px; text-transform: uppercase; 
-            letter-spacing: 1.5px; color: #94a3b8; margin-bottom: 8px; font-weight: 800; 
+            letter-spacing: 1.5px; color: #475569; margin-bottom: 8px; font-weight: 800; 
         }
         
         input {
             width: 100%;
-            background: rgba(0,0,0,0.4);
-            border: 1px solid rgba(255,255,255,0.1);
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
             padding: 16px 20px;
             border-radius: 12px;
-            color: white;
+            color: #0f172a;
             font-size: 1.1rem;
             font-weight: 600;
             outline: none;
@@ -227,13 +227,14 @@
     </style>
   <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
   <script src="https://www.paypal.com/sdk/js?client-id=ASJK-aoiFIIKpTgmRComyW1w0VYUbexsGzzzQnJqZGcKy_6yE3r-Y0tIRXXHTqHH1AVd5IXzFBNtWte4&currency=USD"></script>
+  <link rel="stylesheet" href="/assets/css/white-luxury.css?v=1.0">
 </head>
 <body>
 
     <div class="bg-particles"></div>
 
     <div class="payment-card">
-        <a href="membership.html" style="position: absolute; top: 25px; right: 25px; color: #94a3b8; text-decoration: none; font-size: 24px; line-height: 1; transition: color 0.3s; opacity: 0.6; z-index: 10;" onmouseover="this.style.opacity=1; this.style.color='#fff'" onmouseout="this.style.opacity=0.6; this.style.color='#94a3b8'">&times;</a>
+        <a href="membership.html" style="position: absolute; top: 25px; right: 25px; color: #475569; text-decoration: none; font-size: 24px; line-height: 1; transition: color 0.3s; opacity: 0.6; z-index: 10;" onmouseover="this.style.opacity=1; this.style.color='#fff'" onmouseout="this.style.opacity=0.6; this.style.color='#94a3b8'">&times;</a>
         <div class="logo-icon"><span>APD</span></div>
 
         <div class="discount-badge">✓ Corporate Discount Applied</div>
@@ -253,7 +254,7 @@
             </div>
             <div style="width: 110px;">
                 <label>Currency</label>
-                <select id="currencySelect" style="width: 100%; background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.1); padding: 16px 10px; border-radius: 12px; color: white; font-size: 1.1rem; font-weight: 600; outline: none; transition: all 0.3s ease; font-family: 'Inter', sans-serif;" onchange="handleCurrencyChange()">
+                <select id="currencySelect" style="width: 100%; background: #ffffff; border: 1px solid #e2e8f0; padding: 16px 10px; border-radius: 12px; color: #0f172a; font-size: 1.1rem; font-weight: 600; outline: none; transition: all 0.3s ease; font-family: 'Inter', sans-serif;" onchange="handleCurrencyChange()">
                     <option value="INR">INR</option>
                     <option value="USD">USD</option>
                 </select>
@@ -263,7 +264,7 @@
         
         <div style="display: flex; gap: 10px; margin-top: 10px;">
             <button class="btn btn-phonepe" id="payBtn" onclick="initiateCustomPayment()" style="flex: 1; font-size: 14px; padding: 15px 10px;">PhonePe (UPI)</button>
-            <button class="btn" id="razorpayBtn" onclick="initiateRazorpayCustomPayment()" style="flex: 1; background: #3399cc; color: white; font-size: 14px; padding: 15px 10px; margin-top: 0;">Razorpay (Cards)</button>
+            <button class="btn" id="razorpayBtn" onclick="initiateRazorpayCustomPayment()" style="flex: 1; background: #3399cc; color: #0f172a; font-size: 14px; padding: 15px 10px; margin-top: 0;">Razorpay (Cards)</button>
         </div>
 
         <div id="paypal-button-container" style="margin-top: 15px; display: none;"></div>
@@ -343,7 +344,7 @@
                 }
 
                 var options = {
-                    "key": data.key_id || "rzp_test_TMQmeVth3hlUux",
+                    "key": data.key_id || "rzp_live_TaWhEQtbxf1dnI",
                     "amount": data.amount,
                     "currency": data.currency,
                     "name": "APD Global Trade",
@@ -521,11 +522,11 @@
 
 
 <!-- QUICK RFQ MODAL -->
-  <div id="rfqModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(2, 6, 23, 0.8); backdrop-filter: blur(10px); z-index: 999999; justify-content: center; align-items: center;">
-      <div style="background: #0f172a; border: 1px solid rgba(212,175,55,0.4); border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; box-shadow: 0 20px 50px rgba(0,0,0,0.8); position: relative;">
-          <div onclick="document.getElementById('rfqModal').style.display='none';" style="position: absolute; top: 20px; right: 20px; color: #cbd5e1; cursor: pointer; font-size: 1.5rem;">✕</div>
+  <div id="rfqModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #ffffff; backdrop-filter: blur(10px); z-index: 999999; justify-content: center; align-items: center;">
+      <div style="background: #ffffff; border: 1px solid rgba(212,175,55,0.4); border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; box-shadow: 0 20px 50px rgba(0,0,0,0.8); position: relative;">
+          <div onclick="document.getElementById('rfqModal').style.display='none';" style="position: absolute; top: 20px; right: 20px; color: #334155; cursor: pointer; font-size: 1.5rem;">✕</div>
           <h3 style="color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 20px;">Post Live Order</h3>
-          <p style="color: #94a3b8; margin-bottom: 10px; font-size: 0.95rem;">Instantly broadcast your buy requirement to our vetted suppliers.</p>
+          <p style="color: #475569; margin-bottom: 10px; font-size: 0.95rem;">Instantly broadcast your buy requirement to our vetted suppliers.</p>
 
 <div style="margin-bottom: 25px; padding: 10px; background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; display: flex; align-items: center; gap: 10px;">
     <span style="display: inline-block; width: 8px; height: 8px; background: #ef4444; border-radius: 50%; box-shadow: 0 0 8px #ef4444; animation: pulse 1.5s infinite;"></span>
@@ -545,22 +546,22 @@
 
           <form onsubmit="handleQuickRFQ(event)" style="display: flex; flex-direction: column; gap: 15px;">
               <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="text" id="qr_name" placeholder="Your Name" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-                  <input type="text" id="qr_company" placeholder="Business Name" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
+                  <input type="text" id="qr_name" placeholder="Your Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+                  <input type="text" id="qr_company" placeholder="Business Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
               </div>
-              <input type="text" id="qr_whatsapp" placeholder="WhatsApp Number (with country code)" required pattern="^\+.*" title="Must start with + and include country code" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              <input type="text" id="qr_product" placeholder="Product Name (e.g., Basmati Rice)" required style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
+              <input type="text" id="qr_whatsapp" placeholder="WhatsApp Number (with country code)" required pattern="^\+.*" title="Must start with + and include country code" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+              <input type="text" id="qr_product" placeholder="Product Name (e.g., Basmati Rice)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
               <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="number" id="qr_qty" placeholder="Quantity" required style="flex: 2; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-                  <select id="qr_unit" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
+                  <input type="number" id="qr_qty" placeholder="Quantity" required style="flex: 2; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+                  <select id="qr_unit" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
                       <option value="MT">MT</option>
                       <option value="KG">KG</option>
                       <option value="Units">Units</option>
                       <option value="Containers">Containers</option>
                   </select>
               </div>
-              <input type="text" id="qr_dest" placeholder="Destination Port (e.g., Jebel Ali, Dubai)" required style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              <textarea id="qr_specs" placeholder="Any Specifications Required (Optional)" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none; min-height: 80px; resize: vertical;"></textarea>
+              <input type="text" id="qr_dest" placeholder="Destination Port (e.g., Jebel Ali, Dubai)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+              <textarea id="qr_specs" placeholder="Any Specifications Required (Optional)" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none; min-height: 80px; resize: vertical;"></textarea>
               <button type="submit" id="qr_btn" style="background: linear-gradient(90deg, var(--gold), #facc15); color: #000; font-weight: 900; padding: 15px; border: none; border-radius: 10px; font-size: 1.1rem; cursor: pointer; text-transform: uppercase; margin-top: 10px; transition: 0.3s; box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);">Secure Verification</button>
           </form>
       </div>

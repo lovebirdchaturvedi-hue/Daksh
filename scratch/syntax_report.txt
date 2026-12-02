@@ -1,0 +1,103 @@
+Found 29 script blocks in index.html
+Script #3 OK
+Script #4 Error:
+C:\Users\DELL\.gemini\antigravity\playground\vacant-ride\daksh_repo\scratch\test_idx_4.js:2
+                "symbols": [
+                         ^
+
+SyntaxError: Unexpected token ':'
+    at wrapSafe (node:internal/modules/cjs/loader:1464:18)
+    at checkSyntax (node:internal/main/check_syntax:78:3)
+
+Node.js v20.20.0
+
+Snippet: {
+                "symbols": [
+                  {"proName": "FX:USDINR", "title": "USD/INR"},
+                  {"proNa
+
+Script #5 Error:
+C:\Users\DELL\.gemini\antigravity\playground\vacant-ride\daksh_repo\scratch\test_idx_5.js:2
+                "colorTheme": "dark",
+                            ^
+
+SyntaxError: Unexpected token ':'
+    at wrapSafe (node:internal/modules/cjs/loader:1464:18)
+    at checkSyntax (node:internal/main/check_syntax:78:3)
+
+Node.js v20.20.0
+
+Snippet: {
+                "colorTheme": "dark",
+                "dateRange": "12M",
+                "showChart": true,
+         
+
+Script #6 Error:
+node:internal/modules/esm/resolve:1182
+    if (inputTypeFlag) { throw new ERR_INPUT_TYPE_NOT_ALLOWED(); }
+                               ^
+
+Error [ERR_INPUT_TYPE_NOT_ALLOWED]: --input-type can only be used with string input via --eval, --print, or STDIN
+    at defaultResolve (node:internal/modules/esm/resolve:1182:32)
+    at checkSyntax (node:internal/main/check_syntax:68:27)
+    at node:internal/main/check_syntax:40:25
+    at loadESMIfNeeded (node:internal/main/check_syntax:56:3)
+    at node:internal/main/check_syntax:40:3 {
+  code: 'ERR_INPUT_TYPE_NOT_ALLOWED'
+}
+
+Node.js v20.20.0
+
+Snippet: const testimonials = [
+                  {
+                      name: "Kouamé Diaby 🇨🇮",
+                      title: "
+
+Script #7 OK
+Script #8 OK
+Script #11 OK
+Script #12 OK
+Script #17 OK
+Script #18 OK
+Script #19 OK
+Script #20 OK
+Script #22 Error:
+C:\Users\DELL\.gemini\antigravity\playground\vacant-ride\daksh_repo\scratch\test_idx_22.js:61
+      strip.innerHTML = '\
+
+SyntaxError: Invalid or unexpected token
+    at wrapSafe (node:internal/modules/cjs/loader:1464:18)
+    at checkSyntax (node:internal/main/check_syntax:78:3)
+
+Node.js v20.20.0
+
+Snippet: // ---- ONLY RUN ON MOBILE ----
+  if(window.innerWidth <= 768) {
+
+    // 1. SCROLL PROGRESS BAR
+    var progressBar = do
+
+Script #23 OK
+Script #24 Error:
+node:internal/modules/esm/resolve:1182
+    if (inputTypeFlag) { throw new ERR_INPUT_TYPE_NOT_ALLOWED(); }
+                               ^
+
+Error [ERR_INPUT_TYPE_NOT_ALLOWED]: --input-type can only be used with string input via --eval, --print, or STDIN
+    at defaultResolve (node:internal/modules/esm/resolve:1182:32)
+    at checkSyntax (node:internal/main/check_syntax:68:27)
+    at node:internal/main/check_syntax:40:25
+    at loadESMIfNeeded (node:internal/main/check_syntax:56:3)
+    at node:internal/main/check_syntax:40:3 {
+  code: 'ERR_INPUT_TYPE_NOT_ALLOWED'
+}
+
+Node.js v20.20.0
+
+Snippet: import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+    import { getFirestore, co
+
+Script #25 OK
+Script #27 OK
+Script #28 OK

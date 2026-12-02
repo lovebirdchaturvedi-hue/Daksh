@@ -1,0 +1,44 @@
+Length of membership.html: 131383
+Headings:
+Elite Global Trade Intelligence Access
+Inside The APD Membership Portal
+Institutional Buyer Match &amp; RFQ Unlocks
+Real-Time Buyer Inquiries &amp; CRM Leads
+Hear From Our Global Exporters &amp; Buyers
+${t.name}
+Institutional Membership Plans
+Inside the Marketplace Today
+1. Toggle to INR
+2. Scan & Pay
+3. Submit Email
+💡 Pro-Tip for Agro-Exporters (Onions/Potatoes/Mangoes)
+3 Months Access
+6 Months Access
+12 Months Access
+Global Banking Partners
+Export Compliance & Digital Setup
+IEC, GST, APEDA Registration
+B2B Exporter Website
+Negotiated a Special Deal?
+Frequently Asked Questions
+Business Identity
+Legal
+Complete Your Investment
+Secure Payment Gateway
+
+Functions in membership.html:
+toggleDrawer, renderPayPal, initiatePayment, renderTestimonial, gtag, initSearchAutocomplete, showExitIntent, initiatePhonePe, toggleWaHub, switchTab, googleTranslateElementInit, initiateRazorpay, closeModal, switchPayment, generateInvoice, toggleCurrency
+
+Buttons found: 12
+<button class="btn" style="margin-top: auto; background: linear-gradient(135deg, #3b82f6, #1d4ed8); color: #fff; font-weight: 800; padding: 15px; width: 100%; b
+<button class="btn" style="margin-top: auto; background: #facc15; color: #000; font-weight: 800; padding: 15px; width: 100%; border-radius: 50px; border: none; 
+<button class="btn" style="margin-top: auto; background: linear-gradient(135deg, #d97706, #f59e0b, #fbbf24); color: #000; font-weight: 800; padding: 15px; width
+<button class="btn" style="margin-top: auto; background: transparent; border: 2px solid var(--gold); color: var(--gold); font-size: 14px; padding: 12px;" onclic
+<button class="btn" style="margin-top: auto; background: transparent; border: 2px solid var(--gold); color: var(--gold); font-size: 14px; padding: 12px;" onclic
+<button id="phonepeBtn" class="btn" style="background: #5f259f; color: white; font-size: 1.1rem; padding: 20px; width: 100%; border: 2px solid white; display: f
+<button id="razorpayBtn" class="btn" style="background: #3399cc; color: white; font-size: 1.1rem; padding: 20px; width: 100%; border: 2px solid white; display: 
+<button class="btn" style="background: linear-gradient(135deg, #1e293b, #0f172a); color: #fff; border: 1px solid var(--gold);" onclick="generateInvoice()">Gener
+<button class="btn" style="margin-top: auto; background: #22c55e; color: white;" onclick="window.location.href='https://wa.me/919990332340?text=I%20have%20made%
+<button class="btn" style="background: #3b82f6; color: white; display: block; align-items: center; justify-content: center; font-size: 15px; width: 100%; border
+<button class="btn" style="background: #3b82f6; color: white; display: block; align-items: center; justify-content: center; font-size: 15px; width: 100%; border
+<button type="submit" id="qr_btn" style="background: linear-gradient(90deg, var(--gold), #facc15); color: #000; font-weight: 900; padding: 15px; border: none; b

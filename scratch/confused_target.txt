@@ -1,0 +1,11 @@
+     }
+        </style>
+        
+        <h3 style="color: #fff; font-size: 32px; font-weight: 800; margin-bottom: 30px;">🤔 <span style="color: #ef4444; text-shadow: 0 0 10px rgba(239, 68, 68, 0.8);">CONFUSED?</span> Start Small.</h3>
+        
+        <div style="display: flex; gap: 30px; justify-content: center; flex-wrap: wrap;">
+            
+            <!-- 3 BUYERS PLAN -->
+            <div class="trial-box">
+                <h4 style="color: #fff; font-size: 24px; font-weight: 800; margin-bottom: 10px;">Standard Compliance Audit</h4>
+                <p style="color: #facc15; font-size: 2

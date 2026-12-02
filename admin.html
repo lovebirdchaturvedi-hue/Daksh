@@ -8,33 +8,33 @@
 <style>
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;background:#f8fafc;font-size:11px;color:#0f172a;}
 header{
-  background:#020617;color:#fff;
-  padding:8px 18px;
+  background:#ffffff;color:#0f172a;
+  padding:10px 18px;border-bottom:2px solid #d4af37;
   display:flex;justify-content:space-between;align-items:center;
 }
 .container{
   max-width:99.2%;margin:12px auto;
-  background:#fff;border-radius:8px;overflow-x:auto;box-shadow:0 1px 4px rgba(0,0,0,0.06);
+  background:#fff;border-radius:8px;overflow-x:auto;box-shadow:0 2px 8px rgba(15,23,42,0.06);border:1px solid #e2e8f0;
 }
 table{width:100%;border-collapse:collapse;table-layout:auto;}
 th,td{padding:5px 7px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:10.5px;line-height:1.3;}
-th{background:#020617;color:#f8fafc;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:0.3px;white-space:nowrap;position:sticky;top:0;z-index:10;}
+th{background:#fffbeb;color:#0f172a;border-bottom:2px solid #d4af37;font-weight:800;font-size:10px;text-transform:uppercase;letter-spacing:0.3px;white-space:nowrap;position:sticky;top:0;z-index:10;}
 button{
   padding:3px 6px;margin:1px;
-  border:none;border-radius:3px;
+  border:none;border-radius:4px;
   cursor:pointer;font-size:9.5px;font-weight:700;color:#fff;white-space:nowrap;
 }
 .approve{background:#16a34a}
-.pass{background:#c9a44a; color:#000; font-weight:700}
+.pass{background:linear-gradient(135deg,#facc15,#d4af37); color:#0f172a; font-weight:800}
 .ban{background:#dc2626}
 .unban{background:#2563eb}
 .free{background:#64748b}
 .gold{background:#d97706}
 .platinum{background:#4f46e5}
-.premium{background:#0f172a; border:1px solid #c9a44a; color:#c9a44a}
+.premium{background:linear-gradient(135deg,#facc15,#d4af37); border:1px solid #b45309; color:#0f172a}
 .lifetime{background:#9333ea}
 footer{
-  background:#020617;color:#9ca3af;
+  background:#ffffff;color:#64748b;border-top:1px solid #e2e8f0;
   text-align:center;padding:25px 15px;font-size:12px;
 }
 /* REAL-TIME BADGE PULSE */
@@ -66,8 +66,9 @@ footer{
   }
 }
 </style>
+    <link rel="stylesheet" href="/assets/css/white-luxury.css?v=1.0">
     <link rel="manifest" href="/manifest.json">
-    <meta name="theme-color" content="#020617">
+    <meta name="theme-color" content="#ffffff">
     <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
     <script src="/assets/js/mobile-pwa.js" defer></script>
     <script src="/assets/js/master_suppliers_data.js"></script>
@@ -75,50 +76,45 @@ footer{
 
 <body>
 
-  <!-- ============================================================ -->
-  <!-- EXECUTIVE 3D PILL ACTION BAR (ZERO OVERLAP) -->
-  <!-- ============================================================ -->
-  <div style="background: rgba(2, 6, 23, 0.98); border-bottom: 1px solid rgba(212, 175, 55, 0.3); padding: 8px 5%; display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; z-index: 99998; position: relative;">
-      <a href="/buyer-rfqs.html" style="background: linear-gradient(90deg, #ef4444, #f97316); color: #fff !important; padding: 8px 20px; font-weight: 900 !important; font-size: 0.8rem !important; border-radius: 50px; text-transform: uppercase; letter-spacing: 1px; display: inline-flex; justify-content: center; align-items: center; gap: 6px; box-shadow: 0 0 20px rgba(239, 68, 68, 0.6); animation: glowingPulse 2s infinite; text-shadow: 0 1px 3px rgba(0,0,0,0.5); text-decoration: none; white-space: nowrap;">
-          <span style="width: 8px; height: 8px; background: #fff; border-radius: 50%; animation: pulse 1s infinite;"></span>
-           ACTIVE RFQs (1,500+)
-      </a>
-      <a href="/create-rfq.html" style="background: linear-gradient(180deg, #22c55e, #166534); color: #fff; padding: 8px 20px; font-weight: 800; font-size: 0.8rem; border-radius: 50px; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4), inset 0 2px 4px rgba(255, 255, 255, 0.4); text-shadow: 0 1px 2px rgba(0,0,0,0.5); text-decoration: none; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">POST LIVE ORDER</a>
-      <a href="/membership.html" style="background: linear-gradient(180deg, #facc15, #8B6508); color: #000; padding: 8px 20px; font-weight: 800; font-size: 0.8rem; border-radius: 50px; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4), inset 0 2px 4px rgba(255, 255, 255, 0.6); text-shadow: 0 1px 2px rgba(255,255,255,0.5); text-decoration: none; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">GET INSTANT BUYER</a>
-      <a href="/register-supplier.html" style="background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(10px); border: 1px solid rgba(212, 175, 55, 0.4); color: #fff; padding: 8px 20px; font-weight: 700; font-size: 0.8rem; border-radius: 50px; letter-spacing: 0.5px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); text-decoration: none; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">Create Free Profile</a>
-      <a href="/register-buyer.html" style="background: linear-gradient(135deg, #1e293b, #0f172a); border: 1px solid rgba(148, 163, 184, 0.4); color: #fff; padding: 8px 20px; font-weight: 700; font-size: 0.8rem; border-radius: 50px; letter-spacing: 0.5px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); text-decoration: none; text-transform: uppercase; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"><span style="color:#60a5fa; margin-right: 4px;">✦</span> BECOME A VERIFIED BUYER</a>
+  <!-- EXECUTIVE WHITISH-GOLD ACTION BAR -->
+  <div style="background: #ffffff; border-bottom: 1.5px solid rgba(212, 175, 55, 0.35); padding: 8px 5%; display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; z-index: 99998; position: relative;">
+      <a href="/buyer-rfqs.html" style="background: linear-gradient(135deg, #facc15, #d4af37); color: #0f172a; padding: 7px 16px; font-weight: 800; font-size: 0.78rem; border-radius: 50px; text-transform: uppercase; letter-spacing: 0.5px; text-decoration: none; white-space: nowrap;">ACTIVE RFQs (5,400+)</a>
+      <a href="/create-rfq.html" style="background: linear-gradient(135deg, #fde68a, #ca8a04); color: #0f172a; padding: 7px 16px; font-weight: 800; font-size: 0.78rem; border-radius: 50px; text-transform: uppercase; text-decoration: none; white-space: nowrap;">POST LIVE ORDER</a>
+      <a href="/membership.html" style="background: linear-gradient(135deg, #facc15, #d4af37); color: #0f172a; padding: 7px 16px; font-weight: 800; font-size: 0.78rem; border-radius: 50px; text-transform: uppercase; text-decoration: none; white-space: nowrap;">MEMBERSHIP PLANS</a>
+      <a href="/brochure-india.html" style="background: #fffbeb; border: 1.5px solid #d4af37; color: #92400e; padding: 7px 14px; font-weight: 800; font-size: 0.78rem; border-radius: 50px; text-decoration: none; white-space: nowrap;">🇮🇳 INR Brochure</a>
+      <a href="/brochure-international.html" style="background: #fffbeb; border: 1.5px solid #d4af37; color: #92400e; padding: 7px 14px; font-weight: 800; font-size: 0.78rem; border-radius: 50px; text-decoration: none; white-space: nowrap;">🌐 USD Brochure</a>
   </div>
 
     <header>
-  <h3 style="margin:0; font-size:15px; font-weight:800; letter-spacing:0.3px;">Admin – Supplier & Buyer Management</h3>
-  <div style="display:flex; gap: 15px; align-items:center;">
-    <label style="cursor:pointer; display:flex; align-items:center; gap:6px; font-size:11px; font-weight:600; color:#cbd5e1; background:rgba(255,255,255,0.08); padding:5px 10px; border-radius:6px;" title="Filter to show direct portal signups only, or uncheck to view all 1,000+ verified suppliers and exporters">
+  <h3 style="margin:0; font-size:15px; font-weight:800; letter-spacing:0.3px; color:#0f172a;">Admin – Supplier & Buyer Management</h3>
+  <div style="display:flex; gap: 15px; align-items:center; flex-wrap:wrap;">
+    <label style="cursor:pointer; display:flex; align-items:center; gap:6px; font-size:11px; font-weight:600; color:#334155; background:#f1f5f9; border:1px solid #cbd5e1; padding:5px 10px; border-radius:6px;" title="Filter to show direct portal signups only, or uncheck to view all 1,000+ verified suppliers and exporters">
       <input type="checkbox" id="hideBulkToggle" style="width:14px; height:14px; cursor:pointer;" onchange="filterSuppliersTable()"> 
-      Filter Direct Signups Only (Hide Bulk Exporters)
+      Filter Direct Signups Only
     </label>
-    <a href="/admin-franchise.html" style="color: #d4af37; text-decoration: none; font-weight: bold; font-size:12px; margin-right: 5px;">Franchise Admin</a>
-    <button id="logoutBtn" style="background:#dc2626; font-size:10.5px; padding:4px 10px;">Logout</button>
+    <a href="/admin-franchise.html" style="color: #b45309; text-decoration: none; font-weight: 800; font-size:12px;">Franchise Admin</a>
+    <button id="logoutBtn" style="background:#dc2626; font-size:10.5px; padding:5px 12px; color:#fff;">Logout</button>
   </div>
 </header>
 
 <!-- DIRECT PLAN ASSIGNMENT TOOLBAR -->
-<div style="max-width:99.2%; margin: 8px auto 0; background: linear-gradient(135deg, #071427, #0f172a); border: 1.5px solid #d4af37; border-radius: 8px; padding: 8px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
+<div style="max-width:99.2%; margin: 8px auto 0; background: #fffdf7; border: 1.5px solid #d4af37; border-radius: 10px; padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; box-shadow: 0 2px 10px rgba(212,175,55,0.12);">
   <div style="display: flex; align-items: center; gap: 8px;">
     <span style="font-size: 16px;">⚡</span>
     <div>
-      <div style="color: #facc15; font-weight: 800; font-size: 12px;">Instant Plan Grant (One-Year Plans)</div>
-      <div style="color: #94a3b8; font-size: 10.5px;">Assign any 1-Year plan directly to any supplier email</div>
+      <div style="color: #92400e; font-weight: 800; font-size: 12px;">Instant Plan Grant (3M / 6M / 12M Plans)</div>
+      <div style="color: #64748b; font-size: 10.5px;">Assign 3 Months (50+ Buyers), 6 Months (125+ Buyers), or 12 Months (Unlimited) directly by email</div>
     </div>
   </div>
   <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-    <input type="email" id="quickAssignEmail" placeholder="supplier@email.com" value="ashishchaturvedi@ymail.com" style="background: #1e293b; border: 1px solid #475569; color: #fff; padding: 5px 10px; border-radius: 6px; font-size: 11px; min-width: 200px; outline: none;">
-    <select id="quickAssignPlanSelect" style="background: #1e293b; border: 1.5px solid #d4af37; color: #facc15; padding: 5px 10px; border-radius: 6px; font-size: 11px; font-weight: 700; outline: none; cursor: pointer;">
-      <option value="enterprise_1yr" selected>🏆 Global Enterprise ($2,499 / 1 Year)</option>
-      <option value="elite_1yr">⭐ Elite Corridor ($999 / 1 Year)</option>
-      <option value="verified_1yr">✨ Verified Supplier ($299 / 1 Year)</option>
+    <input type="email" id="quickAssignEmail" placeholder="supplier@email.com" value="ashishchaturvedi@ymail.com" style="background: #ffffff; border: 1px solid #cbd5e1; color: #0f172a; padding: 6px 10px; border-radius: 6px; font-size: 11px; min-width: 200px; outline: none;">
+    <select id="quickAssignPlanSelect" style="background: #fffbeb; border: 1.5px solid #d4af37; color: #0f172a; padding: 6px 10px; border-radius: 6px; font-size: 11px; font-weight: 700; outline: none; cursor: pointer;">
+      <option value="enterprise_12m" selected>🏆 12 Months VIP (₹2,25,000 / $2,500 — Unlimited Buyers)</option>
+      <option value="elite_6m">⭐ 6 Months Elite (₹1,25,000 / $1,250 — 125+ Buyers)</option>
+      <option value="growth_3m">✨ 3 Months Growth (₹49,000 / $499 — 50+ Buyers)</option>
       <option value="free">Standard Free Account</option>
     </select>
-    <button onclick="quickAssignPlanToEmail()" style="background: linear-gradient(135deg, #d4af37, #b8860b); color: #000; font-weight: 900; border: none; padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 11px; box-shadow: 0 2px 6px rgba(212,175,55,0.35);">
+    <button onclick="quickAssignPlanToEmail()" style="background: linear-gradient(135deg, #facc15, #d4af37); color: #0f172a; font-weight: 900; border: none; padding: 7px 16px; border-radius: 6px; cursor: pointer; font-size: 11px; box-shadow: 0 2px 6px rgba(212,175,55,0.35);">
       ⚡ Assign & Activate
     </button>
   </div>
@@ -126,10 +122,10 @@ footer{
 </div>
 
 <!-- SEARCH & FILTER BAR -->
-<div style="max-width:99.2%; margin: 8px auto 0; display:flex; justify-content:space-between; align-items:center; background:#fff; padding: 8px 14px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); gap: 10px; flex-wrap: wrap;">
+<div style="max-width:99.2%; margin: 8px auto 0; display:flex; justify-content:space-between; align-items:center; background:#fff; padding: 8px 14px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; gap: 10px; flex-wrap: wrap;">
   <div style="display:flex; gap:8px; align-items:center; flex:1; max-width:620px;">
     <input type="text" id="adminSearchInput" placeholder="🔍 Search company name, email, phone, product, ID, status..." style="flex:1; padding: 6px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 11px; outline: none; transition: 0.2s;" onkeyup="filterSuppliersTable()">
-    <button onclick="filterSuppliersTable()" style="background:#020617; color:#facc15; font-weight:700; padding:6px 14px; border:none; border-radius:6px; font-size:11px; cursor:pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.15);">Search</button>
+    <button onclick="filterSuppliersTable()" style="background:linear-gradient(135deg,#facc15,#d4af37); color:#0f172a; font-weight:800; padding:6px 14px; border:none; border-radius:6px; font-size:11px; cursor:pointer;">Search</button>
     <button onclick="clearAdminSearch()" style="background:#e2e8f0; color:#475569; font-weight:600; padding:6px 10px; border:none; border-radius:6px; font-size:11px; cursor:pointer;">Clear</button>
   </div>
   <div style="display:flex; gap:10px; align-items:center;">
@@ -311,14 +307,17 @@ onAuthStateChanged(auth, async (user) => {
   loadSuppliers();
 });
 
-// Plan mapping aligned with 1-Year plans
+// Plan mapping aligned with 3M / 6M / 12M Plans
 const planMap = {
-  'enterprise_1yr': '🏆 Global Enterprise ($2,499 / 1 Yr)',
-  'elite_12m': '🏆 Global Enterprise ($2,499 / 1 Yr)',
-  'elite_1yr': '⭐ Elite Corridor ($999 / 1 Yr)',
-  'pro_6m': '⭐ Elite Corridor ($999 / 1 Yr)',
-  'verified_1yr': '✨ Verified Supplier ($299 / 1 Yr)',
-  'trial_3m': '✨ Verified Supplier ($299 / 1 Yr)',
+  'enterprise_12m': '🏆 12 Months VIP (₹2.25L / $2,500 — Unlimited)',
+  'enterprise_1yr': '🏆 12 Months VIP (₹2.25L / $2,500 — Unlimited)',
+  'elite_12m': '🏆 12 Months VIP (₹2.25L / $2,500 — Unlimited)',
+  'elite_6m': '⭐ 6 Months Elite (₹1.25L / $1,250 — 125+ Buyers)',
+  'elite_1yr': '⭐ 6 Months Elite (₹1.25L / $1,250 — 125+ Buyers)',
+  'pro_6m': '⭐ 6 Months Elite (₹1.25L / $1,250 — 125+ Buyers)',
+  'growth_3m': '✨ 3 Months Growth (₹49k / $499 — 50+ Buyers)',
+  'verified_1yr': '✨ 3 Months Growth (₹49k / $499 — 50+ Buyers)',
+  'trial_3m': '✨ 3 Months Growth (₹49k / $499 — 50+ Buyers)',
   'custom_credits': 'Custom Credits',
   'free': 'Standard Free'
 };
@@ -366,7 +365,13 @@ function renderSuppliersTable(suppliersList, highlightId = null) {
     renderedCount++;
 
     const planName = planMap[s.plan] || s.plan || "Standard Free";
-    const unlockTotal = (s.plan === 'custom_credits') ? (s.totalCredits || 0) : ((s.plan === 'enterprise_1yr' || s.plan === 'elite_1yr') ? '∞' : (s.plan === 'verified_1yr' ? '100' : '0'));
+    const unlockTotal = (s.plan === 'custom_credits')
+      ? (s.totalCredits || 0)
+      : ((s.plan === 'enterprise_12m' || s.plan === 'enterprise_1yr' || s.plan === 'elite_12m')
+          ? '∞'
+          : ((s.plan === 'elite_6m' || s.plan === 'elite_1yr' || s.plan === 'pro_6m')
+              ? '125+'
+              : ((s.plan === 'growth_3m' || s.plan === 'verified_1yr' || s.plan === 'trial_3m') ? '50+' : '0')));
     const isLegacy = sId.length < 20;
     const warning = isLegacy ? '<span title="Legacy ID" style="cursor:help;">⚠️</span>' : '';
 
@@ -403,20 +408,20 @@ function renderSuppliersTable(suppliersList, highlightId = null) {
         <td style="font-size:9.5px; font-family:monospace; color:#64748b; max-width:85px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="${sId}">${warning} ${sId.slice(0, 10)}...</td>
         <td style="text-align:center;">${statusBadge}</td>
         <td style="text-align:center;">${s.tcSigned ? '<span style="background:#16a34a; color:white; padding:2px 5px; border-radius:3px; font-size:9.5px; font-weight:bold;">SIGNED</span>' : '<span style="background:#ef4444; color:white; padding:2px 5px; border-radius:3px; font-size:9.5px; font-weight:bold;">PENDING</span>'}</td>
-        <td style="font-size:10.5px; font-weight:700; color:#b8860b; max-width:130px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" id="plan_label_${sId}" title="${planName}">${planName}</td>
+        <td style="font-size:10.5px; font-weight:700; color:#b8860b; max-width:140px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" id="plan_label_${sId}" title="${planName}">${planName}</td>
         <td style="text-align:center;"><span style="color:#c9a44a; font-weight:800;">${s.unlocksUsed || 0}</span> / ${unlockTotal}</td>
         <td style="display: flex; flex-wrap: wrap; gap: 2px; align-items: center;">
           <button class="approve" onclick="upd('${sId}',{status:'approved'})" title="Approve Supplier">Approve</button>
           
-          <!-- 3 ONE-YEAR PLANS (ALL 1 YEAR) -->
-          <button style="background:linear-gradient(135deg, #071427, #1e293b); border:1px solid #d4af37; color:#facc15; font-weight:800; padding:2.5px 5px; border-radius:3px; font-size:9.5px; cursor:pointer;" onclick="upd('${sId}',{plan:'enterprise_1yr', status:'approved', totalCredits:999, unlocksUsed:0, unlockedLeads:[]})" title="Global Enterprise ($2,499 / 1 Yr)">
-            🏆 Enterprise ($2,499)
+          <!-- 3 CORE PLANS (3M / 6M / 12M) -->
+          <button style="background:linear-gradient(135deg, #facc15, #ca8a04); border:1px solid #92400e; color:#0f172a; font-weight:900; padding:2.5px 5px; border-radius:3px; font-size:9.5px; cursor:pointer;" onclick="upd('${sId}',{plan:'enterprise_12m', status:'approved', totalCredits:999, unlocksUsed:0, unlockedLeads:[]})" title="12 Months Unlimited VIP (₹2.25L / $2,500)">
+            🏆 12M Unlimited
           </button>
-          <button style="background:linear-gradient(135deg, #d4af37, #b8860b); color:#000; font-weight:800; padding:2.5px 5px; border-radius:3px; font-size:9.5px; cursor:pointer;" onclick="upd('${sId}',{plan:'elite_1yr', status:'approved', totalCredits:500, unlocksUsed:0, unlockedLeads:[]})" title="Elite Corridor ($999 / 1 Yr)">
-            ⭐ Elite ($999)
+          <button style="background:linear-gradient(135deg, #fde68a, #d4af37); color:#0f172a; font-weight:800; padding:2.5px 5px; border-radius:3px; font-size:9.5px; cursor:pointer;" onclick="upd('${sId}',{plan:'elite_6m', status:'approved', totalCredits:125, unlocksUsed:0, unlockedLeads:[]})" title="6 Months Elite 125+ Buyers (₹1.25L / $1,250)">
+            ⭐ 6M (125+)
           </button>
-          <button style="background:#0284c7; color:#fff; font-weight:800; padding:2.5px 5px; border-radius:3px; font-size:9.5px; cursor:pointer;" onclick="upd('${sId}',{plan:'verified_1yr', status:'approved', totalCredits:100, unlocksUsed:0, unlockedLeads:[]})" title="Verified Supplier ($299 / 1 Yr)">
-            ✨ Verified ($299)
+          <button style="background:#0284c7; color:#fff; font-weight:800; padding:2.5px 5px; border-radius:3px; font-size:9.5px; cursor:pointer;" onclick="upd('${sId}',{plan:'growth_3m', status:'approved', totalCredits:50, unlocksUsed:0, unlockedLeads:[]})" title="3 Months Growth 50+ Buyers (₹49k / $499)">
+            ✨ 3M (50+)
           </button>
 
           <!-- CREDITS & UTILITIES -->
@@ -647,18 +652,23 @@ window.quickAssignPlanToEmail = async function() {
 
   if (statusDiv) {
     statusDiv.style.display = "block";
-    statusDiv.style.background = "rgba(212, 175, 55, 0.15)";
+    statusDiv.style.background = "#fffbeb";
     statusDiv.style.border = "1px solid #d4af37";
-    statusDiv.style.color = "#facc15";
+    statusDiv.style.color = "#92400e";
     statusDiv.innerText = "⏳ Updating plan for " + email + "...";
   }
 
   // Update in local memory & cache
   let match = allSuppliers.find(s => (s.email || "").toLowerCase().trim() === email);
+  const creditQuota = (plan === 'enterprise_12m' || plan === 'enterprise_1yr' || plan === 'elite_12m')
+    ? 999
+    : ((plan === 'elite_6m' || plan === 'elite_1yr' || plan === 'pro_6m')
+        ? 125
+        : ((plan === 'growth_3m' || plan === 'verified_1yr' || plan === 'trial_3m') ? 50 : 0));
   if (match) {
     match.plan = plan;
     match.status = "approved";
-    match.totalCredits = (plan === 'enterprise_1yr') ? 999 : ((plan === 'elite_1yr') ? 500 : 100);
+    match.totalCredits = creditQuota;
   } else {
     match = {
       id: "uid_" + Math.random().toString(36).substring(7),
@@ -669,7 +679,7 @@ window.quickAssignPlanToEmail = async function() {
       status: "approved",
       tcSigned: true,
       plan: plan,
-      totalCredits: 999,
+      totalCredits: creditQuota,
       createdAtMs: Date.now(),
       isRealUser: true
     };

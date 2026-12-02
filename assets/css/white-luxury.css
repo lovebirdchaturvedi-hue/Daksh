@@ -1,0 +1,193 @@
+/* ==========================================================================
+   APD GLOBAL TRADE — WHITISH LUXURY & CHAMPAGNE GOLD DESIGN SYSTEM
+   Universal Light Luxury Theme + Golden Buttons + Mobile Excellence
+   ========================================================================== */
+
+:root {
+    --gold: #d4af37;
+    --gold-soft: #fef3c7;
+    --gold-bright: #f59e0b;
+    --gold-deep: #92400e;
+    --gold-grad: linear-gradient(135deg, #fde047 0%, #d4af37 55%, #b45309 100%);
+    --navy-deep: #0f172a;
+    --navy-accent: #1e293b;
+    --navy-institutional: #0f172a;
+    --white-pure: #ffffff;
+    --white-soft: #f8fafc;
+    --ivory-tint: #fffdf7;
+    --slate-border: #e2e8f0;
+    --border-gold: rgba(212, 175, 55, 0.38);
+    --text-dark: #0f172a;
+    --text-body: #334155;
+    --text-muted: #64748b;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: #ffffff !important;
+    background-image: linear-gradient(180deg, #ffffff 0%, #f8fafc 50%, #fffdf7 100%) !important;
+    color: #0f172a !important;
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #0f172a;
+}
+
+p, li, span, td, th, label {
+    color: inherit;
+}
+
+/* LUXURY GOLDEN BUTTONS (GLOBAL STANDARD) */
+.btn-gold-luxury,
+.btn,
+.offer-btn,
+.upgrade-btn,
+.inquire-btn,
+button[type="submit"],
+.btn-submit,
+.cta-btn,
+a.membership-btn {
+    background: linear-gradient(135deg, #fde047 0%, #d4af37 55%, #b45309 100%) !important;
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    border: 1.5px solid #d4af37 !important;
+    box-shadow: 0 8px 22px rgba(212, 175, 55, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.65) !important;
+    transition: all 0.25s ease !important;
+}
+
+.btn-gold-luxury:hover,
+.btn:hover,
+.offer-btn:hover,
+.upgrade-btn:hover,
+.inquire-btn:hover,
+button[type="submit"]:hover,
+.btn-submit:hover,
+.cta-btn:hover,
+a.membership-btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 12px 28px rgba(212, 175, 55, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
+    filter: brightness(1.03);
+}
+
+/* Keep WhatsApp & explicit red/danger/copy utility buttons distinct when needed */
+.btn-wa-green,
+.single-wa-float,
+.btn-3d-green,
+.ban,
+.approve,
+.copy-btn {
+    background-image: none;
+}
+
+/* WHITE LUXURY CARDS */
+.glass-card,
+.g-card,
+.rfq-card,
+.authority-card,
+.proof-card,
+.guide-card,
+.plan,
+.bank-card,
+.how-step,
+.card {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid rgba(212, 175, 55, 0.35) !important;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06) !important;
+}
+
+/* WHITE HEADER & NAV */
+header, header#main-header {
+    background: rgba(255, 255, 255, 0.96) !important;
+    color: #0f172a !important;
+    border-bottom: 1.5px solid rgba(212, 175, 55, 0.35) !important;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05) !important;
+}
+
+header nav a {
+    color: #1e293b !important;
+}
+header nav a:hover {
+    color: #b45309 !important;
+}
+
+/* LIGHT INPUTS & SELECTS */
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1.5px solid #cbd5e1 !important;
+}
+input:focus, select:focus, textarea:focus {
+    border-color: #d4af37 !important;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.16) !important;
+}
+
+/* LIGHT MODALS */
+.modal-content {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 2px solid #d4af37 !important;
+    box-shadow: 0 25px 60px rgba(15, 23, 42, 0.25) !important;
+}
+
+/* MOBILE DRAWER ON WHITISH THEME */
+.side-drawer {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border-left: 2px solid #d4af37 !important;
+}
+.side-drawer a {
+    color: #0f172a !important;
+    border-bottom-color: #e2e8f0 !important;
+}
+
+/* SINGLE CLEAN FLOATING WHATSAPP */
+.single-wa-float {
+    position: fixed !important;
+    bottom: 24px !important;
+    right: 24px !important;
+    background: linear-gradient(135deg, #25D366, #128C7E) !important;
+    color: #ffffff !important;
+    border-radius: 50% !important;
+    width: 60px !important;
+    height: 60px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    box-shadow: 0 10px 28px rgba(37, 211, 102, 0.45) !important;
+    z-index: 99999 !important;
+    text-decoration: none !important;
+}
+
+@media (max-width: 768px) {
+    html, body {
+        overflow-x: hidden !important;
+        max-width: 100vw !important;
+    }
+    section {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+    h1 { font-size: 1.85rem !important; line-height: 1.2 !important; }
+    h2 { font-size: 1.5rem !important; line-height: 1.25 !important; }
+    .single-wa-float {
+        bottom: 85px !important;
+        right: 16px !important;
+        width: 54px !important;
+        height: 54px !important;
+    }
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}

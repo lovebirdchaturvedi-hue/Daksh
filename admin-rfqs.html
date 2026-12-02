@@ -10,7 +10,7 @@
 <style>
 :root {
   --navy-bg: #020617;
-  --card-bg: #0f172a;
+  --card-bg: #ffffff;
   --gold: #d4af37;
   --gold-hover: #facc15;
 }
@@ -22,8 +22,8 @@ body {
   font-size: 12px;
 }
 header {
-  background: #020617;
-  color: #fff;
+  background: #ffffff;
+  color: #0f172a;
   padding: 12px 24px;
   display: flex;
   justify-content: space-between;
@@ -31,7 +31,7 @@ header {
   border-bottom: 1.5px solid rgba(212, 175, 55, 0.4);
 }
 header a {
-  color: #cbd5e1;
+  color: #334155;
   text-decoration: none;
   margin-left: 14px;
   font-size: 12px;
@@ -39,7 +39,7 @@ header a {
   transition: 0.2s;
 }
 header a:hover {
-  color: #facc15;
+  color: #b45309;
 }
 .container {
   max-width: 98%;
@@ -66,8 +66,8 @@ header a:hover {
   transition: 0.2s;
 }
 .tab-btn.active {
-  background: #020617;
-  color: #facc15;
+  background: #ffffff;
+  color: #b45309;
   border-color: #d4af37;
 }
 input, select, textarea {
@@ -92,7 +92,7 @@ button {
   cursor: pointer;
   font-size: 11px;
   font-weight: 700;
-  color: #fff;
+  color: #0f172a;
   white-space: nowrap;
 }
 .btn-gold {
@@ -120,8 +120,8 @@ th, td {
   font-size: 11px;
 }
 th {
-  background: #020617;
-  color: #f8fafc;
+  background: #ffffff;
+  color: #334155;
   font-weight: 700;
   font-size: 10.5px;
   text-transform: uppercase;
@@ -131,6 +131,7 @@ th {
   z-index: 10;
 }
 </style>
+  <link rel="stylesheet" href="/assets/css/white-luxury.css?v=1.0">
 </head>
 
 <body>
@@ -223,7 +224,7 @@ th {
           Paste CSV rows or load a file. You can upload 10, 100, 500, or thousands of buyer requirements at once.
         </p>
       </div>
-      <button onclick="loadSampleTemplate()" style="background: #020617; color: #facc15; font-size: 11px;">📋 Load Sample CSV Data</button>
+      <button onclick="loadSampleTemplate()" style="background: #ffffff; color: #b45309; font-size: 11px;">📋 Load Sample CSV Data</button>
     </div>
 
     <div style="margin-bottom: 12px;">
@@ -275,7 +276,7 @@ Basmati Rice 1121 Steam, 500 MT, Sohar Oman, Gulf Import Export SAOC, +968912345
     <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;">
       <div style="display: flex; gap: 8px; align-items: center; flex: 1; max-width: 480px;">
         <input id="rfqSearchInput" placeholder="🔍 Search RFQs by commodity, country, buyer, phone..." style="margin-bottom: 0;" onkeyup="filterRfqTable()">
-        <button onclick="filterRfqTable()" style="background: #020617; color: #facc15; padding: 8px 16px;">Search</button>
+        <button onclick="filterRfqTable()" style="background: #ffffff; color: #b45309; padding: 8px 16px;">Search</button>
       </div>
       <div style="display: flex; gap: 6px; align-items: center;">
         <select id="rfqStatusFilter" style="width: auto; margin-bottom: 0; padding: 6px 10px;" onchange="filterRfqTable()">
@@ -284,7 +285,7 @@ Basmati Rice 1121 Steam, 500 MT, Sohar Oman, Gulf Import Export SAOC, +968912345
           <option value="draft">Drafts</option>
           <option value="hidden">Hidden</option>
         </select>
-        <button onclick="loadRFQs()" style="background: #020617; color: #facc15; padding: 7px 12px;">🔄 Refresh</button>
+        <button onclick="loadRFQs()" style="background: #ffffff; color: #b45309; padding: 7px 12px;">🔄 Refresh</button>
       </div>
     </div>
 
@@ -678,11 +679,11 @@ document.getElementById("logoutBtn").onclick = async () => {
 </script>
 
 <!-- QUICK RFQ MODAL -->
-  <div id="rfqModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(2, 6, 23, 0.8); backdrop-filter: blur(10px); z-index: 999999; justify-content: center; align-items: center;">
-      <div style="background: #0f172a; border: 1px solid rgba(212,175,55,0.4); border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; box-shadow: 0 20px 50px rgba(0,0,0,0.8); position: relative;">
-          <div onclick="document.getElementById('rfqModal').style.display='none';" style="position: absolute; top: 20px; right: 20px; color: #cbd5e1; cursor: pointer; font-size: 1.5rem;">✕</div>
+  <div id="rfqModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #ffffff; backdrop-filter: blur(10px); z-index: 999999; justify-content: center; align-items: center;">
+      <div style="background: #ffffff; border: 1px solid rgba(212,175,55,0.4); border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; box-shadow: 0 20px 50px rgba(0,0,0,0.8); position: relative;">
+          <div onclick="document.getElementById('rfqModal').style.display='none';" style="position: absolute; top: 20px; right: 20px; color: #334155; cursor: pointer; font-size: 1.5rem;">✕</div>
           <h3 style="color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 20px;">Post Live Order</h3>
-          <p style="color: #94a3b8; margin-bottom: 10px; font-size: 0.95rem;">Instantly broadcast your buy requirement to our vetted suppliers.</p>
+          <p style="color: #475569; margin-bottom: 10px; font-size: 0.95rem;">Instantly broadcast your buy requirement to our vetted suppliers.</p>
 
 <div style="margin-bottom: 25px; padding: 10px; background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; display: flex; align-items: center; gap: 10px;">
     <span style="display: inline-block; width: 8px; height: 8px; background: #ef4444; border-radius: 50%; box-shadow: 0 0 8px #ef4444; animation: pulse 1.5s infinite;"></span>
@@ -702,22 +703,22 @@ document.getElementById("logoutBtn").onclick = async () => {
 
           <form onsubmit="handleQuickRFQ(event)" style="display: flex; flex-direction: column; gap: 15px;">
               <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="text" id="qr_name" placeholder="Your Name" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-                  <input type="text" id="qr_company" placeholder="Business Name" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
+                  <input type="text" id="qr_name" placeholder="Your Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+                  <input type="text" id="qr_company" placeholder="Business Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
               </div>
-              <input type="text" id="qr_whatsapp" placeholder="WhatsApp Number (with country code)" required pattern="^\+.*" title="Must start with + and include country code" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              <input type="text" id="qr_product" placeholder="Product Name (e.g., Basmati Rice)" required style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
+              <input type="text" id="qr_whatsapp" placeholder="WhatsApp Number (with country code)" required pattern="^\+.*" title="Must start with + and include country code" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+              <input type="text" id="qr_product" placeholder="Product Name (e.g., Basmati Rice)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
               <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="number" id="qr_qty" placeholder="Quantity" required style="flex: 2; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-                  <select id="qr_unit" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
+                  <input type="number" id="qr_qty" placeholder="Quantity" required style="flex: 2; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+                  <select id="qr_unit" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
                       <option value="MT">MT</option>
                       <option value="KG">KG</option>
                       <option value="Units">Units</option>
                       <option value="Containers">Containers</option>
                   </select>
               </div>
-              <input type="text" id="qr_dest" placeholder="Destination Port (e.g., Jebel Ali, Dubai)" required style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              <textarea id="qr_specs" placeholder="Any Specifications Required (Optional)" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none; min-height: 80px; resize: vertical;"></textarea>
+              <input type="text" id="qr_dest" placeholder="Destination Port (e.g., Jebel Ali, Dubai)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+              <textarea id="qr_specs" placeholder="Any Specifications Required (Optional)" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none; min-height: 80px; resize: vertical;"></textarea>
               <button type="submit" id="qr_btn" style="background: linear-gradient(90deg, var(--gold), #facc15); color: #000; font-weight: 900; padding: 15px; border: none; border-radius: 10px; font-size: 1.1rem; cursor: pointer; text-transform: uppercase; margin-top: 10px; transition: 0.3s; box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);">Secure Verification</button>
           </form>
       </div>

@@ -9,19 +9,19 @@
         :root {
             --gold: #d4af37;
             --dark: #020617;
-            --card-bg: rgba(15, 23, 42, 0.7);
+            --card-bg: #ffffff;
         }
         body {
             margin: 0;
             font-family: 'Inter', sans-serif;
             background: var(--dark);
-            color: #fff;
+            color: #0f172a;
             overflow-x: hidden;
         }
 
         /* HEADER */
         header {
-            background: rgba(2, 6, 23, 0.95);
+            background: #ffffff;
             backdrop-filter: blur(10px);
             padding: 15px 5%;
             display: flex;
@@ -43,7 +43,7 @@
             gap: 10px;
         }
         nav a {
-            color: #e2e8f0;
+            color: #334155;
             text-decoration: none;
             margin-left: 20px;
             font-size: 14px;
@@ -86,7 +86,7 @@
             -webkit-text-fill-color: transparent;
         }
         .rfq-hero p {
-            color: #94a3b8;
+            color: #475569;
             font-size: 1.1rem;
             max-width: 600px;
             margin: 15px auto 40px;
@@ -100,11 +100,11 @@
         }
         .search-input {
             width: 100%;
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.1);
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
             padding: 20px 30px;
             border-radius: 50px;
-            color: #fff;
+            color: #0f172a;
             font-size: 1.1rem;
             box-sizing: border-box;
             outline: none;
@@ -127,7 +127,7 @@
         
         .rfq-card {
             background: var(--card-bg);
-            border: 1px solid rgba(255,255,255,0.05);
+            border: 1px solid #e2e8f0;
             border-radius: 20px;
             padding: 25px;
             transition: all 0.3s;
@@ -147,7 +147,7 @@
             gap: 15px;
             margin-bottom: 20px;
             padding-bottom: 15px;
-            border-bottom: 1px solid rgba(255,255,255,0.05);
+            border: 1px solid #e2e8f0;
         }
         .avatar {
             width: 60px;
@@ -180,8 +180,8 @@
             align-items: center;
             font-size: 0.95rem;
         }
-        .req-label { color: #94a3b8; }
-        .req-value { font-weight: 600; color: #e2e8f0; }
+        .req-label { color: #475569; }
+        .req-value { font-weight: 600; color: #334155; }
         .price-highlight { color: #4ade80; font-size: 1.1rem; font-weight: 800; }
         
         .offer-btn {
@@ -208,7 +208,7 @@
             display: none;
             position: fixed;
             top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.8);
+            background: #ffffff;
             backdrop-filter: blur(10px);
             z-index: 100000;
             justify-content: center;
@@ -216,7 +216,7 @@
             padding: 20px;
         }
         .modal-content {
-            background: #0f172a;
+            background: #ffffff;
             border: 1px solid var(--gold);
             border-radius: 20px;
             padding: 40px;
@@ -230,18 +230,18 @@
             position: absolute;
             top: 15px; right: 20px;
             font-size: 24px;
-            color: #94a3b8;
+            color: #475569;
             cursor: pointer;
             transition: 0.3s;
         }
-        .close-modal:hover { color: #fff; }
+        .close-modal:hover { color: #0f172a; }
         
         .modal-icon {
             font-size: 50px;
             margin-bottom: 20px;
         }
         .modal-content h3 { margin: 0 0 15px; font-size: 1.8rem; }
-        .modal-content p { color: #94a3b8; line-height: 1.6; margin-bottom: 30px; }
+        .modal-content p { color: #475569; line-height: 1.6; margin-bottom: 30px; }
         
         .upgrade-btn {
             display: inline-block;
@@ -260,6 +260,8 @@
         }
 
     </style>
+  <link rel="stylesheet" href="/assets/css/white-luxury.css?v=1.0">
+  <script src="/assets/js/public-rfq-connect.js"></script>
 </head>
 <body>
 
@@ -314,7 +316,7 @@
                 const card = document.createElement('div');
                 card.className = 'rfq-card';
                 card.innerHTML = `
-                    <span style="position: absolute; top: 15px; right: 15px; background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 20px; font-size: 11px; color: #94a3b8;">${lead.posted.includes('LIVE') ? '🔴 LIVE (' + Math.floor(Math.random() * 59 + 1) + ' mins ago)' : lead.posted}</span>
+                    <span style="position: absolute; top: 15px; right: 15px; background: #f8fafc; padding: 4px 10px; border-radius: 20px; font-size: 11px; color: #475569;">${lead.posted.includes('LIVE') ? '🔴 LIVE (' + Math.floor(Math.random() * 59 + 1) + ' mins ago)' : lead.posted}</span>
                     <div class="card-header">
                         <img src="${lead.avatar}" alt="Buyer" class="avatar">
                         <div class="buyer-info">
@@ -333,10 +335,10 @@
                         </div>
                         <div class="req-row">
                             <span class="req-label">Status</span>
-                            <span class="req-value" style="color:#facc15; font-weight:600; font-size: 11px;">⏳ ${Math.floor(Math.random() * 8) + 2} Suppliers Quoting</span>
+                            <span class="req-value" style="color: #b45309; font-weight:600; font-size: 11px;">⏳ ${Math.floor(Math.random() * 8) + 2} Suppliers Quoting</span>
                         </div>
                     </div>
-                    <button class="offer-btn" onclick="openQuoteModal(\'${lead.id}\')">Submit Quote</button>
+                    <button type="button" class="offer-btn" data-commodity="${(lead.commodity || '').replace(/"/g, '&quot;')}" data-id="${lead.id || ''}" onclick="apdConnectBuyer(this.dataset.commodity, this.dataset.id)">🤝 Connect with Buyer</button>
                 `;
                 grid.appendChild(card);
             });
@@ -406,36 +408,36 @@
 
     
     <!-- QUOTE MODAL -->
-    <div id="quoteModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:100000; align-items:center; justify-content:center; backdrop-filter: blur(5px); overflow-y: auto; padding: 20px 0;">
-        <div class="modal-content" style="background:#0f172a; padding:40px; border-radius:20px; width:90%; max-width:600px; text-align:left; border: 1px solid rgba(212,175,55,0.3); position:relative; box-shadow: 0 20px 40px rgba(0,0,0,0.5); margin: auto;">
-            <span class="close-modal" onclick="document.getElementById('quoteModal').style.display='none'" style="position:absolute; top:15px; right:20px; font-size:28px; cursor:pointer; color:#94a3b8; transition:0.3s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#94a3b8'">&times;</span>
+    <div id="quoteModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background: #ffffff; z-index:100000; align-items:center; justify-content:center; backdrop-filter: blur(5px); overflow-y: auto; padding: 20px 0;">
+        <div class="modal-content" style="background: #ffffff; padding:40px; border-radius:20px; width:90%; max-width:600px; text-align:left; border: 1px solid rgba(212,175,55,0.3); position:relative; box-shadow: 0 20px 40px rgba(0,0,0,0.5); margin: auto;">
+            <span class="close-modal" onclick="document.getElementById('quoteModal').style.display='none'" style="position:absolute; top:15px; right:20px; font-size:28px; cursor:pointer; color: #475569; transition:0.3s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#94a3b8'">&times;</span>
             
             <div id="quoteFormSection">
                 <div style="display:flex; align-items:center; gap: 15px; margin-bottom: 25px;">
                     <div style="font-size:32px;">📝</div>
-                    <h3 style="color:#fff; font-size:24px; font-family:'Playfair Display', serif; margin:0;">Submit Official Quote</h3>
+                    <h3 style="color: #0f172a; font-size:24px; font-family:'Playfair Display', serif; margin:0;">Submit Official Quote</h3>
                 </div>
-                <p style="color:#94a3b8; font-size:14px; margin-bottom:25px;">Please provide your most competitive terms. Buyers review multiple quotes, so ensure your specifications and pricing are accurate.</p>
+                <p style="color: #475569; font-size:14px; margin-bottom:25px;">Please provide your most competitive terms. Buyers review multiple quotes, so ensure your specifications and pricing are accurate.</p>
                 
                 <form id="supplierQuoteForm" onsubmit="event.preventDefault(); showPaymentPrompt();">
                     <div style="margin-bottom: 15px;">
-                        <label style="display:block; color:#cbd5e1; margin-bottom:8px; font-size:13px; font-weight:600;">Your Unit Price (USD) *</label>
-                        <input type="text" required placeholder="e.g. $450 / MT" style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background:#1e293b; color:#fff; font-size:14px;">
+                        <label style="display:block; color: #334155; margin-bottom:8px; font-size:13px; font-weight:600;">Your Unit Price (USD) *</label>
+                        <input type="text" required placeholder="e.g. $450 / MT" style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background: #ffffff; color: #0f172a; font-size:14px;">
                     </div>
                     
                     <div style="margin-bottom: 15px;">
-                        <label style="display:block; color:#cbd5e1; margin-bottom:8px; font-size:13px; font-weight:600;">Available Quantity & MOQ *</label>
-                        <input type="text" required placeholder="e.g. 500 MT Available, MOQ 20 MT" style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background:#1e293b; color:#fff; font-size:14px;">
+                        <label style="display:block; color: #334155; margin-bottom:8px; font-size:13px; font-weight:600;">Available Quantity & MOQ *</label>
+                        <input type="text" required placeholder="e.g. 500 MT Available, MOQ 20 MT" style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background: #ffffff; color: #0f172a; font-size:14px;">
                     </div>
                     
                     <div style="margin-bottom: 15px;">
-                        <label style="display:block; color:#cbd5e1; margin-bottom:8px; font-size:13px; font-weight:600;">Quality / Grade Specifications *</label>
-                        <input type="text" required placeholder="e.g. Grade A, Max Moisture 12%" style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background:#1e293b; color:#fff; font-size:14px;">
+                        <label style="display:block; color: #334155; margin-bottom:8px; font-size:13px; font-weight:600;">Quality / Grade Specifications *</label>
+                        <input type="text" required placeholder="e.g. Grade A, Max Moisture 12%" style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background: #ffffff; color: #0f172a; font-size:14px;">
                     </div>
                     
                     <div style="margin-bottom: 15px;">
-                        <label style="display:block; color:#cbd5e1; margin-bottom:8px; font-size:13px; font-weight:600;">Preferred Payment Terms *</label>
-                        <select required style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background:#1e293b; color:#fff; font-size:14px;">
+                        <label style="display:block; color: #334155; margin-bottom:8px; font-size:13px; font-weight:600;">Preferred Payment Terms *</label>
+                        <select required style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background: #ffffff; color: #0f172a; font-size:14px;">
                             <option value="">Select Payment Term</option>
                             <option value="LC">100% Irrevocable L/C at Sight</option>
                             <option value="TT">T/T (30% Advance, 70% against BL)</option>
@@ -446,13 +448,13 @@
                     </div>
                     
                     <div style="margin-bottom: 15px;">
-                        <label style="display:block; color:#cbd5e1; margin-bottom:8px; font-size:13px; font-weight:600;">Country of Origin / Exporting From *</label>
-                        <input type="text" required placeholder="e.g. India, Brazil, Vietnam" style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background:#1e293b; color:#fff; font-size:14px;">
+                        <label style="display:block; color: #334155; margin-bottom:8px; font-size:13px; font-weight:600;">Country of Origin / Exporting From *</label>
+                        <input type="text" required placeholder="e.g. India, Brazil, Vietnam" style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background: #ffffff; color: #0f172a; font-size:14px;">
                     </div>
                     
                     <div style="margin-bottom: 25px;">
-                        <label style="display:block; color:#cbd5e1; margin-bottom:8px; font-size:13px; font-weight:600;">Additional Comments / Certifications</label>
-                        <textarea rows="3" placeholder="SGS Inspection included, ISO Certified..." style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background:#1e293b; color:#fff; font-size:14px; resize:vertical;"></textarea>
+                        <label style="display:block; color: #334155; margin-bottom:8px; font-size:13px; font-weight:600;">Additional Comments / Certifications</label>
+                        <textarea rows="3" placeholder="SGS Inspection included, ISO Certified..." style="width:100%; padding:12px; border-radius:8px; border:1px solid #334155; background: #ffffff; color: #0f172a; font-size:14px; resize:vertical;"></textarea>
                     </div>
                     
                     <button type="submit" style="background:#2563eb; color:#fff; width:100%; padding:15px; border-radius:50px; font-weight:800; border:none; cursor:pointer; font-size:16px; transition:0.3s; box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);">Review & Submit Quote</button>
@@ -462,7 +464,7 @@
             <div id="paymentPromptSection" style="display:none; text-align:center; padding: 20px 0;">
                 <div style="font-size:48px; margin-bottom:20px; color:#22c55e;">✅</div>
                 <h3 style="color:#fff; font-size:24px; margin-bottom:15px; font-family:'Playfair Display', serif;">Quote Looks Competitive!</h3>
-                <p style="color:#94a3b8; font-size:15px; margin-bottom:30px; line-height:1.6;">Your quote meets the buyer's criteria. To instantly deliver your quote and unlock the buyer's direct contact details (Email/WhatsApp) for final negotiation, please pay the standard lead fee.</p>
+                <p style="color: #475569; font-size:15px; margin-bottom:30px; line-height:1.6;">Your quote meets the buyer's criteria. To instantly deliver your quote and unlock the buyer's direct contact details (Email/WhatsApp) for final negotiation, please pay the standard lead fee.</p>
                 
                 <div style="background: rgba(212, 175, 55, 0.1); border: 1px dashed #d4af37; padding: 15px; border-radius: 10px; margin-bottom: 25px;">
                     <span style="color:#d4af37; font-weight: 800; font-size: 18px;">Lead Delivery Fee: $49 USD</span>
@@ -489,7 +491,7 @@
         document.getElementById('paymentPromptSection').style.display = 'block';
         
         document.getElementById('payQuoteBtn').onclick = function() {
-            window.location.href = '/membership.html' + currentLeadId;
+            apdConnectBuyer('', currentLeadId);
         };
     }
     </script>
@@ -497,15 +499,15 @@
 
 
 <!-- QUICK RFQ MODAL -->
-  <div id="rfqModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(2, 6, 23, 0.8); backdrop-filter: blur(10px); z-index: 999999; justify-content: center; align-items: center;">
-      <div style="background: #0f172a; border: 1px solid rgba(212,175,55,0.4); border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; box-shadow: 0 20px 50px rgba(0,0,0,0.8); position: relative;">
-          <div onclick="document.getElementById('rfqModal').style.display='none';" style="position: absolute; top: 20px; right: 20px; color: #cbd5e1; cursor: pointer; font-size: 1.5rem;">✕</div>
+  <div id="rfqModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #ffffff; backdrop-filter: blur(10px); z-index: 999999; justify-content: center; align-items: center;">
+      <div style="background: #ffffff; border: 1px solid rgba(212,175,55,0.4); border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; box-shadow: 0 20px 50px rgba(0,0,0,0.8); position: relative;">
+          <div onclick="document.getElementById('rfqModal').style.display='none';" style="position: absolute; top: 20px; right: 20px; color: #334155; cursor: pointer; font-size: 1.5rem;">✕</div>
           <h3 style="color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 20px;">Post Live Order</h3>
-          <p style="color: #94a3b8; margin-bottom: 10px; font-size: 0.95rem;">Instantly broadcast your buy requirement to our vetted suppliers.</p>
+          <p style="color: #475569; margin-bottom: 10px; font-size: 0.95rem;">Instantly broadcast your buy requirement to our vetted suppliers.</p>
 
 <div style="margin-bottom: 25px; padding: 10px; background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; display: flex; align-items: center; gap: 10px;">
     <span style="display: inline-block; width: 8px; height: 8px; background: #ef4444; border-radius: 50%; box-shadow: 0 0 8px #ef4444; animation: pulse 1.5s infinite;"></span>
-    <span style="color: #fca5a5; font-size: 13px; font-weight: 600;" id="liveViewerCount">-- Exporters currently active and ready to quote</span>
+    <span style="color: #b91c1c; font-size: 13px; font-weight: 600;" id="liveViewerCount">-- Exporters currently active and ready to quote</span>
 </div>
 <script>
     // Random viewer count logic (sometimes over 1000)
@@ -521,22 +523,22 @@
 
           <form onsubmit="handleQuickRFQ(event)" style="display: flex; flex-direction: column; gap: 15px;">
               <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="text" id="qr_name" placeholder="Your Name" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-                  <input type="text" id="qr_company" placeholder="Business Name" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
+                  <input type="text" id="qr_name" placeholder="Your Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+                  <input type="text" id="qr_company" placeholder="Business Name" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
               </div>
-              <input type="text" id="qr_whatsapp" placeholder="WhatsApp Number (with country code)" required pattern="^\+.*" title="Must start with + and include country code" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              <input type="text" id="qr_product" placeholder="Product Name (e.g., Basmati Rice)" required style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
+              <input type="text" id="qr_whatsapp" placeholder="WhatsApp Number (with country code)" required pattern="^\+.*" title="Must start with + and include country code" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+              <input type="text" id="qr_product" placeholder="Product Name (e.g., Basmati Rice)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
               <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="number" id="qr_qty" placeholder="Quantity" required style="flex: 2; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-                  <select id="qr_unit" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
+                  <input type="number" id="qr_qty" placeholder="Quantity" required style="flex: 2; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+                  <select id="qr_unit" required style="flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
                       <option value="MT">MT</option>
                       <option value="KG">KG</option>
                       <option value="Units">Units</option>
                       <option value="Containers">Containers</option>
                   </select>
               </div>
-              <input type="text" id="qr_dest" placeholder="Destination Port (e.g., Jebel Ali, Dubai)" required style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              <textarea id="qr_specs" placeholder="Any Specifications Required (Optional)" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none; min-height: 80px; resize: vertical;"></textarea>
+              <input type="text" id="qr_dest" placeholder="Destination Port (e.g., Jebel Ali, Dubai)" required style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none;">
+              <textarea id="qr_specs" placeholder="Any Specifications Required (Optional)" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 10px; color: #0f172a; font-size: 1rem; outline: none; min-height: 80px; resize: vertical;"></textarea>
               <button type="submit" id="qr_btn" style="background: linear-gradient(90deg, var(--gold), #facc15); color: #000; font-weight: 900; padding: 15px; border: none; border-radius: 10px; font-size: 1.1rem; cursor: pointer; text-transform: uppercase; margin-top: 10px; transition: 0.3s; box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);">Secure Verification</button>
           </form>
       </div>

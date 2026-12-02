@@ -1,452 +1,749 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Sourcing Brochure (International) | APD Global Trade</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    <style>
-        :root { --gold: #d4af37; --navy: #020617; }
-        body { margin: 0; font-family: 'Inter', sans-serif; background: #f8fafc; color: var(--navy); }
-        .brochure { max-width: 900px; margin: auto; background: white; min-height: 100vh; position: relative; overflow: hidden; box-shadow: 0 0 50px rgba(0,0,0,0.1); }
-        
-        /* COVER PAGE */
-        .page { padding: 80px; position: relative; min-height: 100vh; display: flex; flex-direction: column; box-sizing: border-box; }
-        .hero-bg { position: absolute; top: 0; left: 0; width: 60%; height: 100%; background: #071427; clip-path: polygon(0% 0%, 75% 0%, 100% 100%, 0% 100%); z-index: 1; }
-        
-        .content { position: relative; z-index: 2; flex-grow: 1; text-align: right; }
-        .logo { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 900; color: white; margin-bottom: 100px; text-align: left; }
-        .logo span { color: var(--gold); }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Official Global Trade Brochure (USD - International) | APD Global Trade</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Outfit:wght@500;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-dark: #92400e;
+      --navy: #0f172a;
+      --slate: #334155;
+      --muted: #64748b;
+      --ivory: #fffdf7;
+      --border: rgba(212, 175, 55, 0.35);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f1f5f9;
+      color: var(--navy);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
 
-        h1 { font-family: 'Playfair Display', serif; font-size: 56px; font-weight: 900; line-height: 1.1; margin-bottom: 30px; color: var(--navy); }
-        .tagline { font-size: 14px; text-transform: uppercase; letter-spacing: 4px; color: var(--gold); font-weight: 800; margin-bottom: 15px; }
-        
-        .gold-line { width: 100px; height: 6px; background: var(--gold); margin-bottom: 40px; margin-left: auto; }
-        
-        .summary { font-size: 18px; color: #64748b; max-width: 400px; line-height: 1.6; margin-left: auto; }
-        
-        /* FACILITIES SECTION */
-        .facilities { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 60px; text-align: left; }
-        .facility-item { padding: 30px; background: #fafafa; border-right: 4px solid var(--gold); }
-        .facility-item h3 { font-family: 'Playfair Display', serif; font-size: 20px; margin-top: 0; color: var(--navy); }
-        .facility-item p { font-size: 13px; color: #64748b; line-height: 1.5; margin: 0; }
+    /* TOP ACTION BAR (NO PRINT) */
+    .action-bar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(15px);
+      border-bottom: 1.5px solid var(--border);
+      padding: 12px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+    .action-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+    .action-brand span { color: #b45309; }
+    .action-btns {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #fde047 0%, #d4af37 55%, #b45309 100%);
+      color: #0f172a;
+      border: 1.5px solid #d4af37;
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 6px 18px rgba(212, 175, 55, 0.35);
+      transition: transform 0.2s;
+    }
+    .btn-gold:hover { transform: translateY(-2px); }
+    .btn-white {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1.5px solid #cbd5e1;
+      padding: 10px 18px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-white:hover { border-color: var(--gold); background: var(--ivory); }
 
-        .footer { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid #e2e8f0; padding-top: 40px; }
-        .contact-info { font-size: 12px; font-weight: 600; }
-        .contact-info span { display: block; color: var(--gold); margin-bottom: 5px; }
+    #download-toast {
+      display: none;
+      position: fixed;
+      top: 72px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0f172a;
+      color: #fde047;
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      z-index: 2000;
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
 
-        /* PRINT OPTIMIZATION (PREMIUM COMPRESSION & RESTORATION) */
-        @media print {
-            @page { size: A4; margin: 0; }
-            html, body { margin: 0 !important; padding: 0 !important; -webkit-print-color-adjust: exact; background: #020617 !important; }
-            .no-print { display: none !important; }
-            .brochure { 
-                box-shadow: none !important; 
-                max-width: none !important; 
-                width: 100% !important; 
-                margin: 0 !important; 
-                padding: 0 !important;
-                zoom: 0.85; /* UNIVERSAL PRESTIGE COMPRESSION */
-            }
-            .page {
-                width: 210mm !important;
-                height: 297mm !important; 
-                padding: 15mm !important;
-                margin: 0 !important;
-                border: none !important;
-                background: white !important;
-                color: #020617 !important;
-                overflow: hidden !important;
-                position: relative !important;
-                display: block !important;
-                page-break-after: always !important;
-                break-after: page !important;
-                box-sizing: border-box !important;
-            }
-            .page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
-            
-            /* RESTORE PREMIUM VISUALS */
-            .hero-bg { 
-                display: block !important;
-                position: absolute !important; 
-                width: 50% !important; 
-                height: 100% !important; 
-                top: 0 !important; 
-                left: 0 !important; 
-                background: #020617 !important; 
-                clip-path: polygon(0 0, 80% 0, 100% 100%, 0 100%) !important;
-                z-index: 1 !important;
-            }
-            .watermark { 
-                display: block !important;
-                position: absolute !important;
-                bottom: 80px !important;
-                left: 80px !important;
-                z-index: 3 !important;
-            }
-            .watermark div:first-child { font-size: 80px !important; font-weight: 900 !important; color: rgba(255,255,255,0.1) !important; }
-            
-            .logo { color: #020617 !important; border-bottom: 2px solid var(--gold); padding-bottom: 8px; margin-bottom: 25px !important; font-size: 26px !important; text-align: left !important; }
-            h1 { font-size: 32px !important; color: #020617 !important; margin-bottom: 15px !important; line-height: 1.1 !important; text-align: left !important; }
-            .summary { font-size: 14px !important; color: #334155 !important; line-height: 1.5 !important; margin-bottom: 30px !important; max-width: 65% !important; text-align: left !important; }
-            .facilities { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 20px !important; }
-            .facility-item { padding: 15px !important; background: #f8fafc !important; border: 1px solid #e2e8f0 !important; }
-            
-            table { font-size: 11px !important; margin-top: 20px !important; }
-            th { background: #020617 !important; color: var(--gold) !important; }
-            .footer { margin-top: auto !important; padding-top: 20px !important; border-top: 1px solid #eee !important; }
-        }
+    /* BROCHURE DOCUMENT */
+    .brochure-wrapper {
+      max-width: 920px;
+      margin: 28px auto 60px;
+      padding: 0 14px;
+    }
+    .brochure {
+      background: #ffffff;
+      box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
 
-        /* MOBILE SCREEN VIEW OPTIMIZATION */
-        @media screen and (max-width: 768px) {
-            .brochure { max-width: 100% !important; box-shadow: none !important; }
-            .page {
-                width: 100% !important;
-                height: auto !important;
-                min-height: auto !important;
-                padding: 40px 20px !important;
-                margin: 0 !important;
-                border: none !important;
-                display: block !important;
-                overflow: visible !important;
-            }
-            h1 { font-size: 32px !important; color: #020617 !important; }
-            .logo { margin-bottom: 40px !important; text-align: left !important; color: #020617 !important; }
-            .hero-bg { 
-                position: relative !important; 
-                width: 100% !important; 
-                height: auto !important; 
-                clip-path: none !important; 
-                background: #020617 !important;
-                margin-bottom: 30px;
-                padding: 40px 20px !important;
-            }
-            .hero-bg div { position: static !important; padding: 0 !important; text-align: left !important; }
-            .watermark { opacity: 0.05 !important; font-size: 50px !important; }
-            .facilities { grid-template-columns: 1fr !important; gap: 20px !important; }
-            table { font-size: 10px !important; }
-            .footer { flex-direction: column !important; align-items: flex-start !important; gap: 20px !important; }
-            .footer div { text-align: left !important; }
-            .content { text-align: left !important; }
-            .summary { margin-left: 0 !important; }
-            .gold-line { margin-left: 0 !important; }
-        }
-    </style>
+    .page {
+      padding: 52px 54px;
+      position: relative;
+      background: #ffffff;
+      border-bottom: 4px solid #f1f5f9;
+    }
+    .page:last-of-type { border-bottom: none; }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, #b45309, #fde047, #d4af37);
+    }
+
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding-bottom: 22px;
+      border-bottom: 1.5px solid #e2e8f0;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .doc-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .crest-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #fde047, #d4af37);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      font-size: 16px;
+      color: #0f172a;
+      border: 2px solid #92400e;
+    }
+    .doc-brand-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 900;
+      font-size: 20px;
+      color: #0f172a;
+      line-height: 1.1;
+    }
+    .doc-brand-sub {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #b45309;
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+    .edition-pill {
+      background: #fffbeb;
+      border: 1.5px solid #d4af37;
+      color: #92400e;
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .hero-cover {
+      background: linear-gradient(135deg, #fffdf7 0%, #fef9e7 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.45);
+      border-radius: 18px;
+      padding: 34px 32px;
+      margin-bottom: 30px;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: linear-gradient(135deg, #fde047, #d4af37);
+      color: #0f172a;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-bottom: 14px;
+    }
+    .hero-cover h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 38px;
+      font-weight: 900;
+      line-height: 1.15;
+      color: #0f172a;
+      margin-bottom: 14px;
+    }
+    .hero-cover h1 span { color: #b45309; }
+    .hero-cover p {
+      font-size: 15px;
+      color: #334155;
+      max-width: 680px;
+      line-height: 1.65;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+    .kpi-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-top: 3px solid #d4af37;
+      border-radius: 12px;
+      padding: 16px 12px;
+      text-align: center;
+    }
+    .kpi-num {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      font-weight: 900;
+      color: #b45309;
+    }
+    .kpi-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #475569;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-top: 4px;
+    }
+
+    .sec-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      font-weight: 900;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+    .sec-sub {
+      font-size: 13px;
+      color: #64748b;
+      margin-bottom: 20px;
+    }
+
+    .stages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .stage-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #d4af37;
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .stage-box h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .stage-box ul {
+      list-style: none;
+      font-size: 12px;
+      color: #334155;
+    }
+    .stage-box ul li {
+      margin-bottom: 6px;
+      padding-left: 14px;
+      position: relative;
+    }
+    .stage-box ul li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #b45309;
+      font-weight: 800;
+    }
+
+    /* PLANS CARDS (USD) */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .plan-box {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 16px;
+      padding: 22px 18px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .plan-box.featured {
+      background: #fffdf5;
+      border: 2px solid #d4af37;
+      box-shadow: 0 12px 30px rgba(212, 175, 55, 0.18);
+    }
+    .plan-pill {
+      display: inline-block;
+      background: #f1f5f9;
+      color: #0f172a;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 50px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 10px;
+      width: fit-content;
+    }
+    .plan-box.featured .plan-pill {
+      background: linear-gradient(135deg, #fde047, #d4af37);
+      color: #0f172a;
+    }
+    .plan-box h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    .plan-duration {
+      font-size: 12px;
+      font-weight: 700;
+      color: #b45309;
+      margin-bottom: 10px;
+    }
+    .plan-price {
+      font-family: 'Outfit', sans-serif;
+      font-size: 30px;
+      font-weight: 900;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    .plan-buyers {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin: 10px 0 14px;
+      text-align: center;
+    }
+    .plan-list {
+      list-style: none;
+      font-size: 11.5px;
+      color: #334155;
+      flex: 1;
+    }
+    .plan-list li {
+      margin-bottom: 7px;
+      display: flex;
+      gap: 6px;
+      align-items: flex-start;
+    }
+
+    .matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 26px;
+      font-size: 11.5px;
+    }
+    .matrix-table th {
+      background: #0f172a;
+      color: #fde047;
+      padding: 10px 12px;
+      text-align: left;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .matrix-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      color: #1e293b;
+    }
+    .matrix-table tr:nth-child(even) { background: #f8fafc; }
+
+    .bank-box {
+      background: #fffdf7;
+      border: 1.5px solid #d4af37;
+      border-radius: 14px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      font-size: 12px;
+    }
+    .bank-box h4 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      color: #92400e;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+    }
+
+    .doc-footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .single-wa-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      color: #fff;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.45);
+      z-index: 9999;
+      text-decoration: none;
+    }
+
+    @media print {
+      body { background: #ffffff !important; }
+      .no-print, .single-wa-float { display: none !important; }
+      .brochure-wrapper { margin: 0 !important; padding: 0 !important; max-width: 100% !important; }
+      .brochure { box-shadow: none !important; border: none !important; border-radius: 0 !important; }
+      .page { page-break-after: always; padding: 14mm 16mm !important; }
+      .page:last-of-type { page-break-after: avoid; }
+    }
+
+    @media (max-width: 768px) {
+      .page { padding: 28px 18px; }
+      .hero-cover { padding: 22px 18px; }
+      .hero-cover h1 { font-size: 26px; }
+      .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+      .stages-grid, .plans-grid, .bank-box { grid-template-columns: 1fr; }
+      .action-bar { padding: 10px 14px; }
+      .btn-gold, .btn-white { padding: 9px 14px; font-size: 0.78rem; }
+    }
+  </style>
 </head>
 <body>
 
-    <div class="brochure">
-        <!-- PAGE 1: COVER -->
-        <div class="page">
-            <div class="hero-bg">
-                <div class="watermark" style="position: absolute; bottom: 80px; left: 80px; color: white; text-align: left; z-index: 3;">
-                    <div style="font-size: 80px; font-weight: 900; opacity: 0.1;">GLOBAL</div>
-                    <div style="font-size: 14px; letter-spacing: 2px; font-weight: 700; color: var(--gold);">SOURCING HUB 2026</div>
-                </div>
-            </div>
-            
-            <div class="content">
-                <div class="logo">APD <span>GLOBAL</span> TRADE</div>
-                <div class="tagline">Procure with Authority</div>
-                <h1 style="color: #071427;">Precision<br>Sourcing.<br>Simplified.</h1>
-                <div class="gold-line"></div>
-                <p class="summary">Your institutional portal to India's most reliable and vetted agricultural commodity suppliers.</p>
-                
-                <div class="facilities">
-                    <div class="facility-item">
-                        <h3>Vetted Supplier Network</h3>
-                        <p>Every supplier undergoes a rigorous institutional audit, including statutory compliance and operational capacity verification.</p>
-                    </div>
-                    <div class="facility-item">
-                        <h3>Direct Factory Pricing</h3>
-                        <p>Bypass brokers and trading houses. Negotiate directly with manufacturers and processors for maximum margin protection.</p>
-                    </div>
-                    <div class="facility-item">
-                        <h3>Quality Assurance</h3>
-                        <p>Access suppliers with third-party inspection readiness (SGS/Intertek) and international quality certifications.</p>
-                    </div>
-                    <div class="facility-item">
-                        <h3>Secure Settlement</h3>
-                        <p>Procure via standard institutional instruments including Irrevocable L/C at Sight and secure T/T channels.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer">
-                <div class="contact-info" style="font-size: 11px;">
-                    <span>GLOBAL HEADQUARTERS</span>
-                    INDIA • USA • UAE<br>
-                    EUROPE • SINGAPORE • OCEANIA<br>
-                    APD GLOBAL TRADE PVT LTD
-                </div>
-                <div class="contact-info" style="text-align: right; font-size: 11px;">
-                    <span>DIRECT INQUIRY</span>
-                    sales@apdglobaltrade.com<br>
-                    www.apdglobaltrade.com
-                </div>
-            </div>
-        </div>
-
-        <!-- PAGE 2: PRICING & INFRASTRUCTURE -->
-        <div class="page">
-            <div class="content" style="text-align: left;">
-                <h2 style="font-family: 'Playfair Display', serif; font-size: 32px; color: var(--navy); margin-bottom: 40px;">Global Procurement Framework</h2>
-                
-                <table style="width: 100%; border-collapse: collapse; margin-bottom: 50px;">
-                    <thead>
-                        <tr style="background: #071427; color: var(--gold);">
-                            <th style="padding: 15px; text-align: left;">PROGRAM LEVEL</th>
-                            <th style="padding: 15px; text-align: center;">DURATION</th>
-                            <th style="padding: 15px; text-align: right;">INVESTMENT (USD)</th>
-                        </tr>
-                    </thead>
-                    <tbody style="font-size: 14px;">
-                        <tr style="border-bottom: 1px solid #e2e8f0;">
-                            <td style="padding: 20px;"><b>GROWTH PROGRAM (TRIAL)</b><br><span style="font-size: 11px; color: #64748b;">Introductory access to vetted suppliers & Search.</span></td>
-                            <td style="padding: 20px; text-align: center;">3 Months</td>
-                            <td style="padding: 20px; text-align: right; font-weight: 800;">$249*</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid #e2e8f0; background: rgba(212, 175, 55, 0.05);">
-                            <td style="padding: 20px;"><b>GLOBAL SCALE (MOST POPULAR)</b><br><span style="font-size: 11px; color: #64748b;">Unlimited sourcing corridor access.</span></td>
-                            <td style="padding: 20px; text-align: center;">12 Months</td>
-                            <td style="padding: 20px; text-align: right; font-weight: 800;">$599*</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid #e2e8f0;">
-                            <td style="padding: 20px;"><b>ENTERPRISE DOMINATION</b><br><span style="font-size: 11px; color: #64748b;">Full 360° Procurement & Matching.</span></td>
-                            <td style="padding: 20px; text-align: center;">Lifetime</td>
-                            <td style="padding: 20px; text-align: right; font-weight: 800;">$999*</td>
-                        </tr>
-                    </tbody>
-                </table>
-
-                <h3 style="font-family: 'Playfair Display', serif; font-size: 24px; color: var(--navy); margin-bottom: 20px;">Procurement Facilities</h3>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 13px; color: #475569; margin-bottom: 60px;">
-                    <div style="display: flex; gap: 10px; align-items: start;">
-                        <span style="color: var(--gold);">✔</span>
-                        <div><b>Audited Supplier Data:</b> Direct access to institutional-grade Indian suppliers.</div>
-                    </div>
-                    <div style="display: flex; gap: 10px; align-items: start;">
-                        <span style="color: var(--gold);">✔</span>
-                        <div><b>Factory Verification:</b> Statutory and operational capacity audits for every lead.</div>
-                    </div>
-                    <div style="display: flex; gap: 10px; align-items: start;">
-                        <span style="color: var(--gold);">✔</span>
-                        <div><b>Price Transparency:</b> Direct communication with manufacturers, no broker fees.</div>
-                    </div>
-                    <div style="display: flex; gap: 10px; align-items: start;">
-                        <span style="color: var(--gold);">✔</span>
-                        <div><b>Documentary Support:</b> Assistance with L/C, SBLC, and shipping documentation.</div>
-                    </div>
-                    <div style="display: flex; gap: 10px; align-items: start;">
-                        <span style="color: var(--gold);">✔</span>
-                        <div><b>Quality Inspection Desk:</b> Coordination with SGS/Intertek for cargo validation.</div>
-                    </div>
-                    <div style="display: flex; gap: 10px; align-items: start;">
-                        <span style="color: var(--gold);">✔</span>
-                        <div><b>Trade Logistics Hub:</b> Access to preferred freight forwarding rates.</div>
-                    </div>
-                </div>
-
-                <div style="background: #020617; padding: 40px; border-radius: 12px; color: white;">
-                    <h3 style="font-family: 'Playfair Display', serif; color: var(--gold); margin-top: 0; font-size: 18px;">GLOBAL INSTITUTIONAL HEADQUARTERS</h3>
-                    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; font-size: 11px; opacity: 0.8; line-height: 1.6;">
-                        <div>
-                            <b style="color: var(--gold);">INDIA HEADQUARTERS</b><br>
-                            APD GLOBAL TRADE PVT LTD<br>
-                            Strategic Sourcing Division
-                        </div>
-                        <div>
-                            <b style="color: var(--gold);">USA HEADQUARTERS</b><br>
-                            Strategic Trade Hub<br>
-                            North America Operations
-                        </div>
-                        <div>
-                            <b style="color: var(--gold);">EUROPE HEADQUARTERS</b><br>
-                            Regional Logistics Desk<br>
-                            EU Trade Corridor
-                        </div>
-                        <div>
-                            <b style="color: var(--gold);">UAE HEADQUARTERS</b><br>
-                            Global Hub Office<br>
-                            Middle East Operations
-                        </div>
-                        <div>
-                            <b style="color: var(--gold);">SINGAPORE HEADQUARTERS</b><br>
-                            Procurement Desk<br>
-                            ASEAN Trade Center
-                        </div>
-                        <div>
-                            <b style="color: var(--gold);">AUSTRALIA HEADQUARTERS</b><br>
-                            Oceania Trade Corridor<br>
-                            Strategic Hub
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer">
-                <div class="contact-info">
-                    <span>REGULATORY COMPLIANCE</span>
-                    APD GLOBAL TRADE PVT LTD<br>
-                    ICC & WCO ALIGNED
-                </div>
-                <div class="contact-info" style="text-align: right;">
-                    <span>VERIFIED PORTAL</span>
-                    www.apdglobaltrade.com
-                </div>
-            </div>
-        </div>
-
-        <div style="padding: 20px; text-align: center;" class="no-print">
-            <button onclick="window.print()" style="background: #071427; color: var(--gold); padding: 15px 40px; border: none; border-radius: 50px; font-weight: 800; cursor: pointer; font-size: 16px;">DOWNLOAD / PRINT BROCHURE</button>
-        </div>
+  <div class="action-bar no-print">
+    <a href="/" class="action-brand">
+      <div class="crest-badge" style="width:36px;height:36px;font-size:13px;">APD</div>
+      <div>APD <span>Global</span> Trade <small style="display:block;font-size:10px;color:#64748b;font-weight:600;">🌍 INTERNATIONAL USD BROCHURE</small></div>
+    </a>
+    <div class="action-btns">
+      <a href="/" class="btn-white">← Home</a>
+      <a href="/brochure-india.html" class="btn-white">🇮🇳 INR Brochure (₹)</a>
+      <button onclick="downloadPDFBrochure()" class="btn-gold">⬇ Download PDF Brochure (USD)</button>
+      <a href="/membership.html" class="btn-gold">Enroll Now →</a>
     </div>
-
-
-<!-- QUICK RFQ MODAL -->
-  <div id="rfqModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(2, 6, 23, 0.8); backdrop-filter: blur(10px); z-index: 999999; justify-content: center; align-items: center;">
-      <div style="background: #0f172a; border: 1px solid rgba(212,175,55,0.4); border-radius: 20px; padding: 40px; max-width: 500px; width: 90%; box-shadow: 0 20px 50px rgba(0,0,0,0.8); position: relative;">
-          <div onclick="document.getElementById('rfqModal').style.display='none';" style="position: absolute; top: 20px; right: 20px; color: #cbd5e1; cursor: pointer; font-size: 1.5rem;">✕</div>
-          <h3 style="color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 20px;">Post Live Order</h3>
-          <p style="color: #94a3b8; margin-bottom: 10px; font-size: 0.95rem;">Instantly broadcast your buy requirement to our vetted suppliers.</p>
-
-<div style="margin-bottom: 25px; padding: 10px; background: rgba(220, 38, 38, 0.1); border: 1px solid rgba(220, 38, 38, 0.3); border-radius: 8px; display: flex; align-items: center; gap: 10px;">
-    <span style="display: inline-block; width: 8px; height: 8px; background: #ef4444; border-radius: 50%; box-shadow: 0 0 8px #ef4444; animation: pulse 1.5s infinite;"></span>
-    <span style="color: #fca5a5; font-size: 13px; font-weight: 600;" id="liveViewerCount">-- Exporters currently active and ready to quote</span>
-</div>
-<script>
-    // Random viewer count logic (sometimes over 1000)
-    document.addEventListener("DOMContentLoaded", function() {
-        const countEl = document.getElementById("liveViewerCount");
-        if(countEl) {
-            const isHigh = Math.random() > 0.7; // 30% chance to be over 1000
-            const count = isHigh ? Math.floor(Math.random() * 500) + 1000 : Math.floor(Math.random() * 800) + 100;
-            countEl.innerText = count.toLocaleString() + " Exporters currently active and ready to quote";
-        }
-    });
-</script>
-
-          <form onsubmit="handleQuickRFQ(event)" style="display: flex; flex-direction: column; gap: 15px;">
-              <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="text" id="qr_name" placeholder="Your Name" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-                  <input type="text" id="qr_company" placeholder="Business Name" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              </div>
-              <input type="text" id="qr_whatsapp" placeholder="WhatsApp Number (with country code)" required pattern="^\+.*" title="Must start with + and include country code" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              <input type="text" id="qr_product" placeholder="Product Name (e.g., Basmati Rice)" required style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              <div class="rfq-flex" style="display: flex; gap: 15px;">
-                  <input type="number" id="qr_qty" placeholder="Quantity" required style="flex: 2; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-                  <select id="qr_unit" required style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-                      <option value="MT">MT</option>
-                      <option value="KG">KG</option>
-                      <option value="Units">Units</option>
-                      <option value="Containers">Containers</option>
-                  </select>
-              </div>
-              <input type="text" id="qr_dest" placeholder="Destination Port (e.g., Jebel Ali, Dubai)" required style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none;">
-              <textarea id="qr_specs" placeholder="Any Specifications Required (Optional)" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; color: #fff; font-size: 1rem; outline: none; min-height: 80px; resize: vertical;"></textarea>
-              <button type="submit" id="qr_btn" style="background: linear-gradient(90deg, var(--gold), #facc15); color: #000; font-weight: 900; padding: 15px; border: none; border-radius: 10px; font-size: 1.1rem; cursor: pointer; text-transform: uppercase; margin-top: 10px; transition: 0.3s; box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);">Secure Verification</button>
-          </form>
-      </div>
   </div>
 
-  <!-- Desktop Floating WhatsApp -->
-  <style>
-    .desktop-wa-btn { display: none; }
-    @media (min-width: 769px) { .desktop-wa-btn { display: flex; } }
-  </style>
-  <a href="https://wa.me/919990332340" target="_blank" class="desktop-wa-btn" style="position: fixed; bottom: 20px; right: 110px; background-color: #25d366; color: white; border-radius: 50%; width: 60px; height: 60px; justify-content: center; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.3); z-index: 9999; text-decoration: none; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.1)';" onmouseout="this.style.transform='scale(1)';">
-    <svg viewBox="0 0 32 32" width="35" height="35" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M16.002 0c-8.837 0-16.002 7.163-16.002 16.002 0 2.825.74 5.485 2.053 7.765l-2.053 8.233 8.431-2.036c2.253 1.183 4.815 1.838 7.571 1.838 8.835 0 16-7.163 16-16.002s-7.165-16-16-16zm7.989 22.842c-.328.922-1.895 1.768-2.617 1.838-.667.065-1.503.111-4.22-.989-3.479-1.41-5.744-5.011-5.918-5.244-.175-.233-1.41-1.879-1.41-3.585s.891-2.545 1.199-2.871c.309-.327.671-.409.896-.409.224 0 .448 0 .638.009.202.01.472-.078.741.564.281.671.961 2.348 1.045 2.518.084.17.14.368.028.591-.111.224-.17.368-.337.564-.17.197-.351.428-.501.591-.17.183-.352.383-.146.741.206.357.917 1.517 1.972 2.456 1.359 1.209 2.492 1.579 2.843 1.748.351.17.558.14.764-.093.206-.233.885-1.033 1.122-1.388.238-.356.475-.297.801-.176.327.121 2.062.973 2.417 1.149.356.176.593.264.679.41.084.146.084.85-.244 1.771z"/></svg>
+  <div id="download-toast" class="no-print">Preparing your official APD Global Trade USD PDF Brochure...</div>
+
+  <div class="brochure-wrapper">
+    <div class="brochure" id="brochure-content">
+
+      <!-- PAGE 1: INTERNATIONAL OVERVIEW -->
+      <div class="page">
+        <div class="doc-header">
+          <div class="doc-logo">
+            <div class="crest-badge">APD</div>
+            <div>
+              <div class="doc-brand-title">APD GLOBAL TRADE</div>
+              <div class="doc-brand-sub">Global Institutional B2B Trade Corridor</div>
+            </div>
+          </div>
+          <div class="edition-pill">🌍 International Edition (USD) • 2026</div>
+        </div>
+
+        <div class="hero-cover">
+          <div class="hero-tag">Zero Commission • Direct Verified Cross-Border Trade</div>
+          <h1>Direct Access to Global Buyers & Importers Across <span>80+ Nations</span>.</h1>
+          <p>
+            APD Global Trade connects verified manufacturers, trading houses, and emerging international exporters directly with audited institutional buyers across the Middle East, Europe, North America, Asia-Pacific, and Africa — with complete compliance guidance, real-time RFQs, and zero commission fees.
+          </p>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-box">
+            <div class="kpi-num">5M+</div>
+            <div class="kpi-label">Verified Global Buyers</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">80+</div>
+            <div class="kpi-label">Active Trade Countries</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">0%</div>
+            <div class="kpi-label">Broker Commission</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">24/7</div>
+            <div class="kpi-label">Dedicated Trade Desk</div>
+          </div>
+        </div>
+
+        <h2 class="sec-title">Global Exporter & Trade Enablement Pillars</h2>
+        <p class="sec-sub">Institutional services structured for every level of cross-border exporter and supplier.</p>
+
+        <div class="stages-grid">
+          <div class="stage-box">
+            <h3>1. Professional Exporters</h3>
+            <ul>
+              <li>Direct access to verified importers & distributors in 80+ countries</li>
+              <li>Unlocked WhatsApp, direct phone & official corporate email</li>
+              <li>Real-time global buying tenders & RFQs across commodities</li>
+              <li>Bypass middlemen & scale direct repeat contracts</li>
+            </ul>
+          </div>
+          <div class="stage-box">
+            <h3>2. New Market Entrants</h3>
+            <ul>
+              <li>Practical international export & import trade execution training</li>
+              <li>Export pricing architecture (FOB, CIF, CFR margin formulas)</li>
+              <li>Risk-free international settlement via L/C & Advance T/T</li>
+              <li>Pre-vetted buyer introductions matched to your product</li>
+            </ul>
+          </div>
+          <div class="stage-box">
+            <h3>3. Complete Setup (0 to 1)</h3>
+            <ul>
+              <li>End-to-end trade registration, IEC, customs & compliance assistance</li>
+              <li>Standardized ICC Incoterms® Sales Contracts & Proforma Invoices</li>
+              <li>SGS / Intertek inspection & freight corridor coordination</li>
+              <li>Hands-on guidance through your very first commercial shipment</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bank-box" style="grid-template-columns: repeat(4, 1fr); text-align: center; background: #f8fafc; border-color: #e2e8f0;">
+          <div><b style="color:#0f172a;display:block;font-size:12px;">IEC CODE</b><span style="color:#065f46;font-weight:800;">✅ ATLPC3583G</span></div>
+          <div><b style="color:#0f172a;display:block;font-size:12px;">GST / TAX ID</b><span style="color:#065f46;font-weight:800;">✅ 08ATLPC3583G1ZL</span></div>
+          <div><b style="color:#0f172a;display:block;font-size:12px;">STANDARDS</b><span style="color:#065f46;font-weight:800;">✅ ICC & WCO ALIGNED</span></div>
+          <div><b style="color:#0f172a;display:block;font-size:12px;">GOVT. SAN</b><span style="color:#065f46;font-weight:800;">✅ 8004730707000001</span></div>
+        </div>
+
+        <div class="doc-footer">
+          <div><b>APD GLOBAL TRADE</b> • India • UAE • Europe • USA • Singapore</div>
+          <div>WhatsApp Support: <b>+91 99903 32340</b> • sales@apdglobaltrade.com</div>
+        </div>
+      </div>
+
+      <!-- PAGE 2: USD MEMBERSHIP PLANS & FULL SERVICES MATRIX -->
+      <div class="page">
+        <div class="doc-header">
+          <div class="doc-logo">
+            <div class="crest-badge">APD</div>
+            <div>
+              <div class="doc-brand-title">MEMBERSHIP PLANS (USD)</div>
+              <div class="doc-brand-sub">Global Investment Tiers & Service Matrix</div>
+            </div>
+          </div>
+          <div class="edition-pill">Page 2 of 2 • www.apdglobaltrade.com</div>
+        </div>
+
+        <h2 class="sec-title">Global Membership Tiers (USD)</h2>
+        <p class="sec-sub">Fixed one-time international investment — zero auto-renewal charges and 100% commission-free trade.</p>
+
+        <div class="plans-grid">
+          <!-- 3 MONTHS -->
+          <div class="plan-box">
+            <div class="plan-pill">Growth Accelerator</div>
+            <h3>3 Months Plan</h3>
+            <div class="plan-duration">Validity: 3 Months Access</div>
+            <div class="plan-price">$499 <span style="font-size:12px;color:#64748b;font-weight:600;">USD</span></div>
+            <div class="plan-buyers">Get Verified Buyers Up to 50+</div>
+            <ul class="plan-list">
+              <li><span>✔</span><span>Up to 50+ Verified Importer Contacts (WhatsApp, Phone & Email)</span></li>
+              <li><span>✔</span><span>Institutional KYC Verified Supplier Badge</span></li>
+              <li><span>✔</span><span>Live Global RFQ Board & Category Match Alerts</span></li>
+              <li><span>✔</span><span>Standardized Legal Export Docs (PI, Contract, Packing List)</span></li>
+              <li><span>✔</span><span>Payment Risk Protection (L/C & Advance T/T Guidance)</span></li>
+              <li><span>✔</span><span>International Trade Support Desk Access</span></li>
+            </ul>
+          </div>
+
+          <!-- 6 MONTHS -->
+          <div class="plan-box featured">
+            <div class="plan-pill">⭐ Most Popular</div>
+            <h3>6 Months Plan</h3>
+            <div class="plan-duration">Validity: 6 Months Scale Access</div>
+            <div class="plan-price">$1,250 <span style="font-size:12px;color:#64748b;font-weight:600;">USD</span></div>
+            <div class="plan-buyers">Get Verified Buyers Up to 125+</div>
+            <ul class="plan-list">
+              <li><span>✔</span><span>Up to 125+ Verified International Buyer Contacts</span></li>
+              <li><span>✔</span><span>0-Second Real-Time RFQ Priority Alerts</span></li>
+              <li><span>✔</span><span>Dedicated Export Account Coordinator</span></li>
+              <li><span>✔</span><span>Priority Positioning in Global Buyer Search</span></li>
+              <li><span>✔</span><span>Trade Compliance & Export Registration Guidance</span></li>
+              <li><span>✔</span><span>FOB / CIF / CFR Export Costing & Margin Structuring</span></li>
+              <li><span>✔</span><span>Destination Port & Customs Intelligence</span></li>
+            </ul>
+          </div>
+
+          <!-- 12 MONTHS -->
+          <div class="plan-box">
+            <div class="plan-pill" style="background:#0f172a;color:#fde047;">🏆 Unlimited VIP Flagship</div>
+            <h3>12 Months Plan</h3>
+            <div class="plan-duration">Validity: Full 12 Months Enterprise</div>
+            <div class="plan-price">$2,500 <span style="font-size:12px;color:#64748b;font-weight:600;">USD</span></div>
+            <div class="plan-buyers" style="background:#fef3c7;border-color:#d4af37;color:#78350f;">UNLIMITED Verified Buyers + More</div>
+            <ul class="plan-list">
+              <li><span>✔</span><span><b>UNLIMITED</b> Verified Buyer Unlocks & Global Contacts</span></li>
+              <li><span>✔</span><span>1-on-1 Dedicated Senior Trade Account Manager</span></li>
+              <li><span>✔</span><span>Direct Manual Buyer Introductions & Deal Calls</span></li>
+              <li><span>✔</span><span>Priority Govt & Sovereign Commodity Tenders</span></li>
+              <li><span>✔</span><span>Custom Buyer Sourcing by Target Country & HS Code</span></li>
+              <li><span>✔</span><span>VIP B2B Digital Presence & Profile Positioning</span></li>
+              <li><span>✔</span><span>SGS/Intertek Inspection, Freight & Escrow L/C Support</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sec-title" style="font-size:18px;margin-bottom:10px;">Complete International Services Matrix</h3>
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Service & Facility Included</th>
+              <th style="text-align:center;">3 Months ($499)</th>
+              <th style="text-align:center;">6 Months ($1,250)</th>
+              <th style="text-align:center;">12 Months ($2,500)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><b>Verified Buyer Unlocks (WhatsApp, Phone & Email)</b></td><td style="text-align:center;"><b>Up to 50+</b></td><td style="text-align:center;"><b>Up to 125+</b></td><td style="text-align:center;"><b>UNLIMITED</b></td></tr>
+            <tr><td><b>Real-Time Global RFQ Feed & Instant Alerts</b></td><td style="text-align:center;">✔ Included</td><td style="text-align:center;">✔ Priority Instant</td><td style="text-align:center;">✔ VIP 0-Sec Priority</td></tr>
+            <tr><td><b>Dedicated Trade Account Manager</b></td><td style="text-align:center;">Support Desk</td><td style="text-align:center;">✔ Assigned Coordinator</td><td style="text-align:center;">✔ 1-on-1 Senior Manager</td></tr>
+            <tr><td><b>Export Training, Pricing (FOB/CIF) & Legal Templates</b></td><td style="text-align:center;">✔ Full Kit</td><td style="text-align:center;">✔ Full Kit + Review</td><td style="text-align:center;">✔ End-to-End Handholding</td></tr>
+            <tr><td><b>Trade Compliance & Export Registration Guidance</b></td><td style="text-align:center;">✔ Checklist</td><td style="text-align:center;">✔ Guided Assistance</td><td style="text-align:center;">✔ Complete Priority Setup</td></tr>
+            <tr><td><b>Government Tenders & Direct Manual Introductions</b></td><td style="text-align:center;">—</td><td style="text-align:center;">Select Tenders</td><td style="text-align:center;">✔ Full VIP Access</td></tr>
+            <tr><td><b>Customs Shipment Data, SGS Inspection & Logistics</b></td><td style="text-align:center;">—</td><td style="text-align:center;">✔ Market Insights</td><td style="text-align:center;">✔ Full Coordination</td></tr>
+            <tr><td><b>Zero Commission on All Deals Closed</b></td><td style="text-align:center;">✔ 0% Fee</td><td style="text-align:center;">✔ 0% Fee</td><td style="text-align:center;">✔ 0% Fee</td></tr>
+          </tbody>
+        </table>
+
+        <div class="bank-box">
+          <div>
+            <h4>🌍 International Payment Channels (USD)</h4>
+            <p style="margin-bottom:4px;"><b>Online Instant:</b> PayPal Checkout & Razorpay Global Cards (Visa, MC, Amex)</p>
+            <p style="margin-bottom:4px;"><b>PayPal Direct Link:</b> <span style="color:#92400e;font-weight:800;">paypal.me/apdglobal</span></p>
+            <p style="margin-bottom:4px;"><b>SWIFT Wire Bank:</b> ICICI Bank Ltd (SWIFT: <b>ICICINBBCTS</b>)</p>
+            <p><b>A/C No:</b> <b style="color:#0f172a;">230801000367</b> &nbsp;|&nbsp; <b>IFSC:</b> <b style="color:#0f172a;">ICIC0002308</b></p>
+          </div>
+          <div>
+            <h4>📲 Instant Activation & Onboarding Desk</h4>
+            <p style="margin-bottom:6px;">Enroll online at <b>https://apdglobaltrade.com/membership.html</b> or share your payment confirmation screenshot via WhatsApp for immediate activation:</p>
+            <p style="font-size:15px;font-weight:900;color:#065f46;margin-bottom:4px;">WhatsApp: +91 99903 32340</p>
+            <p>Email: <b>sales@apdglobaltrade.com</b> • www.apdglobaltrade.com</p>
+          </div>
+        </div>
+
+        <div class="doc-footer">
+          <div>Strict No-Refund Policy applies post-verification due to immediate digital data access.</div>
+          <div><b>© 2026 APD GLOBAL TRADE</b></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Single Clean Floating WhatsApp Button -->
+  <a href="https://wa.me/919990332340" target="_blank" class="single-wa-float no-print" title="Chat with Customer Support on WhatsApp">
+    <svg viewBox="0 0 32 32" width="32" height="32" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M16.002 0c-8.837 0-16.002 7.163-16.002 16.002 0 2.825.74 5.485 2.053 7.765l-2.053 8.233 8.431-2.036c2.253 1.183 4.815 1.838 7.571 1.838 8.835 0 16-7.163 16-16.002s-7.165-16-16-16zm7.989 22.842c-.328.922-1.895 1.768-2.617 1.838-.667.065-1.503.111-4.22-.989-3.479-1.41-5.744-5.011-5.918-5.244-.175-.233-1.41-1.879-1.41-3.585s.891-2.545 1.199-2.871c.309-.327.671-.409.896-.409.224 0 .448 0 .638.009.202.01.472-.078.741.564.281.671.961 2.348 1.045 2.518.084.17.14.368.028.591-.111.224-.17.368-.337.564-.17.197-.351.428-.501.591-.17.183-.352.383-.146.741.206.357.917 1.517 1.972 2.456 1.359 1.209 2.492 1.579 2.843 1.748.351.17.558.14.764-.093.206-.233.885-1.033 1.122-1.388.238-.356.475-.297.801-.176.327.121 2.062.973 2.417 1.149.356.176.593.264.679.41.084.146.084.85-.244 1.771z"/></svg>
   </a>
 
-  <!-- Google Translate Scripts -->
-  <script type="text/javascript">
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
-  }
+  <script>
+    function downloadPDFBrochure() {
+      const toast = document.getElementById('download-toast');
+      if (toast) toast.style.display = 'block';
+      const el = document.getElementById('brochure-content');
+      if (typeof html2pdf !== 'undefined' && el) {
+        const opt = {
+          margin: 0.2,
+          filename: 'APD-Global-Trade-USD-Brochure.pdf',
+          image: { type: 'jpeg', quality: 0.98 },
+          html2canvas: { scale: 2, useCORS: true },
+          jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' },
+          pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
+        };
+        html2pdf().set(opt).from(el).save().then(() => {
+          if (toast) setTimeout(() => { toast.style.display = 'none'; }, 1500);
+        }).catch(() => {
+          if (toast) toast.style.display = 'none';
+          window.print();
+        });
+      } else {
+        if (toast) toast.style.display = 'none';
+        window.print();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('download') === '1') {
+        setTimeout(downloadPDFBrochure, 600);
+      }
+    });
   </script>
-  
-
-  <!-- Post Live Order Logic -->
-  <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
-    import { getFirestore, collection, addDoc, serverTimestamp, getDocs } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
-
-    const firebaseConfig = {
-      apiKey: "AIzaSyABA-KRY6bY7K2QZwLhQ2piHjQVLLceiGs",
-      authDomain: "apd-globaltrade-prod.firebaseapp.com",
-      projectId: "apd-globaltrade-prod",
-      storageBucket: "apd-globaltrade-prod.firebasestorage.app",
-      messagingSenderId: "226407312435",
-      appId: "1:226407312435:web:f8a54b1132af3899170746"
-    };
-
-    const app = initializeApp(firebaseConfig);
-    const db = getFirestore(app);
-
-    // AUTOCOMPLETE LOGIC
-    (async function initSearchAutocomplete() {
-        try {
-            const snap = await getDocs(collection(db, "rfqs"));
-            const suggestions = new Set();
-            snap.forEach(doc => {
-                const data = doc.data();
-                if(data.product) suggestions.add(data.product.trim());
-                if(data.destination) suggestions.add(data.destination.trim());
-            });
-            const datalist = document.createElement('datalist');
-            datalist.id = 'searchSuggestions';
-            suggestions.forEach(item => {
-                const option = document.createElement('option');
-                option.value = item;
-                datalist.appendChild(option);
-            });
-            document.body.appendChild(datalist);
-        } catch (err) {
-            console.error("Autocomplete init failed:", err);
-        }
-    })();
-
-    window.handleQuickRFQ = async function(e) {
-        e.preventDefault();
-        const btn = document.getElementById("qr_btn");
-        btn.innerText = "Securing Order...";
-        btn.disabled = true;
-
-        const product = document.getElementById("qr_product").value;
-        const qty = document.getElementById("qr_qty").value + " " + document.getElementById("qr_unit").value;
-        const dest = document.getElementById("qr_dest").value;
-
-        try {
-            // Save it to Firebase as pending
-            const docRef = await addDoc(collection(db, "rfqs"), {
-                buyerName: document.getElementById("qr_name").value,
-                company: document.getElementById("qr_company").value,
-                whatsapp: document.getElementById("qr_whatsapp").value,
-                product: product,
-                quantity: qty,
-                destination: dest,
-                specifications: document.getElementById("qr_specs").value,
-                status: "payment_pending",
-                source: "homepage_quick",
-                deposit: "refundable",
-                createdAt: serverTimestamp()
-            });
-
-            // Redirect to custom payment for the refundable deposit
-            const isUSD = document.body.classList && document.body.classList.contains('currency-usd');
-            const amount = isUSD ? 25 : 2000;
-            const currency = isUSD ? 'USD' : 'INR';
-            
-            // Redirect to the payment page
-            window.location.href = `/membership.html`;
-            return;
-        } catch (err) {
-            alert('Error initiating verification: ' + err.message);
-            btn.innerText = "Secure Verification & Post";
-            btn.disabled = false;
-        }
-    };
-  </script>
-
 </body>
 </html>
