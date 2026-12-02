@@ -330,7 +330,7 @@
             'dry fruit','dry fruits','dryfruit','dryfruits','cashew','almond','walnut','pistachio','raisin','kismis','fruit powder',
             'tea','coffee','honey','beverage','beverages','cotton','jute','feed','fodder','meal','cake','cakes','doc','poultry',
             'cow dung','cowdung','dung','dung cake','dung cakes','manure','compost','vermicompost','gobar','upla','bio fertilizer','biofertilizer',
-            'agro','agri','agriculture','agricultural','farm','seed','seeds','organic','horticulture','harvest','crop','crops'
+            'agro','agri','agriculture','agricultural','farm','seed','seeds','organic','ajanta','amla','apple','arabica','banana','forage','black salt','kala namak','sarso','tea','black tea','green tea','oolong','wulong','yellow tea','blueberry','buffalo','butter','uniworld','husk','psyllium','canola','capsicum','carbonated','drinks','carrom','ajwain','cassia','cheese','chia','coconut','coffee','cookies','cordyceps','mushroom','corn flakes','cow ghee','desi ghee','ghee','curd','curry','dalchini','dent corn','dry mango','amchur','energy drinks','excelsa','flaxseed','flax','flint corn','flour corn','fortune','makhana','fox nuts','fruit juice','juice','garlic flakes','gond katira','katira','grape','hald amrit','himalyan','himalayan','rock salt','pink salt','salt','imli','india gate','italian herbs','jam','kasoori','kasuri','methi','khas khas','khus khus','poppy','kohinoor','kulfi','lal qila','lassi','lemon','liberica','kidney beans','lima beans','butter beans','lupine','meat','poultry','goat','sheep','milk','milk powder','mint','muesli','olive','onion flakes','onion paste','onion powder','muskmelon','watermelon','organic soul','paneer','pansari','paprika','pineapple','pod corn','popcorn','fermented','mango','jeera','shah jeera','robusta','sada bahar','chutney','sds','sesame seems','strawberry','sugar free','dry fruit laddus','laddus','tamarind','thai apple ber','apple ber','ber','tirupati','water','horticulture','harvest','crop','crops'
         ];
         window.isAgroSearchTerm = function(q) {
             const lq = (q || '').trim().toLowerCase().replace(/[-_]+/g, ' ');
@@ -364,7 +364,69 @@
             'cocoa beans': ['cocoa beans'],
             'cocoa': ['cocoa beans', 'cocoa powder', 'cocoa'],
             'cacao': ['cocoa beans', 'cocoa powder', 'cocoa'],
+            'black salt': ['black salt', 'kala namak'],
+            'kala namak': ['black salt', 'kala namak'],
+            'himalyan rock salt': ['rock salt', 'himalayan'],
+            'himalayan': ['himalayan', 'rock salt'],
+            'pink rock salt': ['pink rock salt', 'rock salt'],
+            'pink salt': ['pink rock salt', 'rock salt'],
+            'salt': ['salt', 'rock salt', 'kala namak'],
+            'thai apple ber': ['thai apple ber'],
+            'dry fruit laddus': ['dry fruit laddus'],
+            'sugar free': ['dry fruit laddus'],
+            'laddus': ['dry fruit laddus'],
+            'organic white sesame seems': ['white sesame'],
+            'white sesame seems': ['white sesame'],
+            'seems': ['sesame'],
+            'ghee': ['ghee', 'cow ghee', 'desi ghee'],
+            'dairy': ['ghee', 'butter', 'cheese', 'curd', 'milk', 'paneer', 'lassi'],
+            'meat': ['buffalo meat', 'poultry meat', 'processed meat', 'goat meat'],
+            'sarso': ['mustard', 'sarso'],
+            'mustard': ['mustard', 'sarso'],
+            'kasoori': ['kasoori methi', 'methi'],
+            'kasuri': ['kasuri methi', 'methi'],
+            'methi': ['methi', 'fenugreek'],
+            'khas khas': ['khas khas', 'poppy'],
+            'khus khus': ['khus khus', 'poppy'],
+            'makhana': ['makhana', 'fox nuts'],
+            'fox nuts': ['makhana', 'fox nuts'],
+            'dalchini': ['dalchini', 'cassia'],
+            'imli': ['imli', 'tamarind'],
+            'amla': ['amla'],
+            'ajwain': ['ajwain', 'carrom seeds'],
+            'carrom': ['carrom seeds', 'ajwain'],
+            'jeera': ['cumin', 'jeera'],
+            'chilly': ['chilly', 'chili'],
+            'cordyceps': ['cordyceps'],
+            'mushroom': ['mushroom', 'cordyceps'],
+            'rajma': ['kidney beans', 'rajma'],
+            'kidney beans': ['kidney beans'],
+            'tamarind': ['tamarind'],
+            'cm husk': ['husk powder', 'psyllium'],
+            'husk': ['husk powder', 'psyllium'],
+            'tea': ['black tea', 'green tea', 'oolong', 'yellow tea', 'fermented tea'],
+            'coffee': ['arabica coffee', 'robusta coffee', 'excelsa coffee'],
+            'beverages': ['fruit juice', 'carbonated drinks', 'energy drinks', 'water', 'tea', 'coffee', 'lassi'],
+            'beverage': ['fruit juice', 'carbonated drinks', 'energy drinks', 'water', 'tea', 'coffee', 'lassi'],
+            'barley': ['barley'],
+            'forage': ['barley', 'maize', 'sorghum', 'feed'],
+            'black eyed peas': ['black eyed peas', 'cowpeas', 'lobia'],
+            'cowpeas': ['cowpeas', 'black eyed peas', 'lobia'],
+            'jowar': ['jowar', 'sorghum'],
+            'sorghum': ['sorghum', 'jowar'],
             'vanila': ['vanilla'],
+            'chilli': ['chili', 'chilli'],
+            'chili': ['chili'],
+            'ginger': ['turmeric', 'chili', 'cumin', 'garlic'],
+            'clove': ['pepper', 'cardamom', 'cumin'],
+            'cinnamon': ['cardamom', 'pepper', 'cumin'],
+            'cashew': ['peanut', 'groundnut', 'sesame'],
+            'almond': ['peanut', 'groundnut', 'sesame'],
+            'walnut': ['peanut', 'groundnut', 'sesame'],
+            'pistachio': ['peanut', 'groundnut', 'sesame'],
+            'raisin': ['peanut', 'sesame', 'sugar'],
+            'tomato': ['onion', 'potato', 'garlic'],
+            'honey': ['sugar', 'turmeric', 'cardamom'],
             'vanilla powder': ['vanilla powder', 'vanilla'],
             'vanilla beans': ['vanilla beans', 'vanilla pods', 'vanilla'],
             'vanilla pods': ['vanilla pods', 'vanilla beans', 'vanilla'],
@@ -577,10 +639,23 @@
                 renderCards([], term);
                 return;
             }
+            const catFiltered = liveRfqsData.filter(lead => matchesAgroCategory(lead, activeAgroCat));
+            if (!term) {
+                renderCards(catFiltered, term);
+                return;
+            }
+            const normTerm = term.toLowerCase().replace(/[-_]+/g, ' ');
+            const broadCats = new Set(['pulses','pulse','edible oil','oil','oils','spices','spice','rice','grains','grain','cereals','cereal','millets','millet','dal','daal','dry fruits','dry fruit','dairy','meat','beverages','beverage','tea','coffee','sugar','lentils','lentil','vegetable','vegetables','organic','agro','agri','agriculture']);
+            const exact = broadCats.has(normTerm) ? [] : catFiltered.filter(lead => {
+                const blob = `${lead.commodity || ''} ${lead.country || ''} ${lead.deliveryPort || ''}`.toLowerCase().replace(/[-_]+/g, ' ');
+                return blob.includes(normTerm);
+            });
+            if (exact.length > 0) {
+                renderCards(exact, term);
+                return;
+            }
             const terms = expandBuyerAgroTerms(term);
-            const filtered = liveRfqsData.filter(lead => {
-                if (!matchesAgroCategory(lead, activeAgroCat)) return false;
-                if (!term) return true;
+            const filtered = catFiltered.filter(lead => {
                 const blob = `${lead.commodity || ''} ${lead.country || ''} ${lead.deliveryPort || ''}`.toLowerCase().replace(/[-_]+/g, ' ');
                 return terms.some(t => blob.includes(t));
             });
