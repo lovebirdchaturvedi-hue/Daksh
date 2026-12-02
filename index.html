@@ -609,7 +609,7 @@
   <!-- ============================================================ -->
   <div style="background: #fffbeb; border-bottom: 1px solid rgba(212, 175, 55, 0.35); font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.8rem; padding: 8px 4%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; z-index: 99999; position: relative;">
       <a href="/membership.html" style="color: #92400e; text-decoration: none; font-weight: 700; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-          <span style="background: linear-gradient(135deg,#facc15,#d4af37); color: #92400e; padding: 3px 10px; border-radius: 20px; font-size: 0.7rem; font-weight: 900;">2026 EXPORT PLANS</span>
+          <span style="background: linear-gradient(135deg,#facc15,#d4af37); color: #451a03; padding: 3px 10px; border-radius: 20px; font-size: 0.7rem; font-weight: 900;">2026 EXPORT PLANS</span>
           <span>3M (50+ Buyers) • 6M (125+ Buyers) • 12M Unlimited Buyers — Full Export Setup &amp; Training &rarr;</span>
       </a>
       <div class="desktop-only" style="display: flex; align-items: center; gap: 12px; font-size: 0.75rem; color: #a16207;">
@@ -806,30 +806,30 @@
           </a>
           <div class="mega-menu">
               <div>
-                  <h4>🌾 Agri & Food</h4>
+                  <h4>🌾 Rice, Wheat &amp; Cereals</h4>
                   <ul>
-                      <li><a href="/buyer-rfqs.html?q=rice">Basmati & Non-Basmati</a></li>
-                      <li><a href="/buyer-rfqs.html?q=sugar">Sugar & Sweeteners</a></li>
-                      <li><a href="/buyer-rfqs.html?q=spices">Spices & Herbs</a></li>
-                      <li><a href="/buyer-rfqs.html?q=oil">Edible Oils</a></li>
+                      <li><a href="/buyer-rfqs.html?q=basmati">Basmati &amp; Long Grain Rice</a></li>
+                      <li><a href="/buyer-rfqs.html?q=rice">Non-Basmati &amp; IR64 Rice</a></li>
+                      <li><a href="/buyer-rfqs.html?q=wheat">Milling &amp; Durum Wheat</a></li>
+                      <li><a href="/buyer-rfqs.html?q=maize">Yellow Maize, Corn &amp; Millets</a></li>
                   </ul>
               </div>
               <div>
-                  <h4>🏗️ Industrial</h4>
+                  <h4>🫘 Pulses, Cocoa &amp; Oils</h4>
                   <ul>
-                      <li><a href="/buyer-rfqs.html?q=steel">Steel & Metals</a></li>
-                      <li><a href="/buyer-rfqs.html?q=cement">Cement & Construction</a></li>
-                      <li><a href="/buyer-rfqs.html?q=chemicals">Chemicals & Polymers</a></li>
-                      <li><a href="/buyer-rfqs.html?q=machinery">Heavy Machinery</a></li>
+                      <li><a href="/buyer-rfqs.html?q=pulses">Pulses, Lentils &amp; Chickpeas</a></li>
+                      <li><a href="/buyer-rfqs.html?q=sugar">Sugar (ICUMSA 45 &amp; Brown)</a></li>
+                      <li><a href="/buyer-rfqs.html?q=edible+oil">Edible Oils &amp; Soybeans</a></li>
+                      <li><a href="/buyer-rfqs.html?q=cocoa">Cocoa Beans &amp; Cocoa Powder</a></li>
                   </ul>
               </div>
               <div>
-                  <h4>👗 Consumer Goods</h4>
+                  <h4>🌶️ Spices, Moringa &amp; Manure</h4>
                   <ul>
-                      <li><a href="/buyer-rfqs.html?q=textiles">Textiles & Apparel</a></li>
-                      <li><a href="/buyer-rfqs.html?q=electronics">Electronics</a></li>
-                      <li><a href="/buyer-rfqs.html?q=leather">Leather Products</a></li>
-                      <li><a href="/buyer-rfqs.html?q=fmcg">FMCG & Packaging</a></li>
+                      <li><a href="/buyer-rfqs.html?q=spices">Spices, Vanilla &amp; Cardamom</a></li>
+                      <li><a href="/buyer-rfqs.html?q=moringa">Moringa Leaves &amp; Powder</a></li>
+                      <li><a href="/buyer-rfqs.html?q=onion">Fresh Onions, Potatoes &amp; Garlic</a></li>
+                      <li><a href="/buyer-rfqs.html?q=cow+dung+cakes">Cow Dung Cakes &amp; Manure</a></li>
                   </ul>
               </div>
           </div>
@@ -843,9 +843,9 @@
       <a href="/contact.html" style="font-size: 10.5px !important;">Contact</a>
     
       <!-- MINI SEARCH BAR (Shown on scroll via JS) -->
-      <form id="mini-search" action="/buyer-rfqs.html" method="GET" style="display: none; align-items: center; background: #fffbeb; border: 1px solid rgba(212,175,55,0.3); border-radius: 30px; overflow: hidden; margin-left: 6px; transition: all 0.3s ease;">
-          <input type="text" placeholder="Search..." style="background: transparent; border: none; color: #92400e; padding: 4px 8px; font-size: 0.8rem; outline: none; width: 120px;" name="q" list="searchSuggestions">
-          <button type="submit" style="background: var(--gold); border: none; padding: 5px 10px; cursor: pointer; font-weight: 800; font-size: 0.8rem; color: #000;">🔍</button>
+      <form id="mini-search" action="/buyer-rfqs.html" method="GET" onsubmit="return validateMiniAgroSearch(event)" style="display: none; align-items: center; background: #fffbeb; border: 1px solid rgba(212,175,55,0.3); border-radius: 30px; overflow: hidden; margin-left: 6px; transition: all 0.3s ease;">
+          <input type="text" id="miniSearchInput" placeholder="Search Agro..." style="background: transparent; border: none; color: #92400e; padding: 4px 8px; font-size: 0.8rem; outline: none; width: 130px;" name="q" list="searchSuggestions">
+          <button type="submit" style="background: linear-gradient(135deg, #fde047, #d4af37); border: none; padding: 5px 10px; cursor: pointer; font-weight: 800; font-size: 0.8rem; color: #451a03;">🔍</button>
       </form>
 
       <div id="google_translate_element" style="margin-left: 8px;"></div>
@@ -1170,27 +1170,110 @@
             </a>
         </div>
 
-        <!-- MARKETPLACE SEARCH BAR -->
-        <div class="fade-in" style="width: 100%; max-width: 820px; margin: 20px auto 15px auto; position: relative; z-index: 20;">
-            <form id="heroSearchForm" action="/buyer-rfqs.html" method="GET" class="hero-search-inner" style="display: flex; background: #ffffff; border: 2px solid #d4af37; border-radius: 50px; overflow: hidden; box-shadow: 0 12px 32px rgba(212,175,55,0.18);">
-                <select style="background: #fffbeb; border: none; border-right: 1px solid rgba(212,175,55,0.35); color: #92400e; padding: 15px 18px; font-weight: 800; outline: none; cursor: pointer;">
-                    <option>All Categories</option>
-                    <option>Agro</option>
-                    <option>Textiles</option>
-                    <option>FMCG</option>
-                    <option>Chemicals</option>
-                    <option>Machinery</option>
+        <!-- MARKETPLACE AGRO-ONLY SEARCH BAR -->
+        <div class="fade-in" style="width: 100%; max-width: 860px; margin: 20px auto 15px auto; position: relative; z-index: 20;">
+            <form id="heroSearchForm" action="/buyer-rfqs.html" method="GET" onsubmit="return validateHeroAgroSearch(event)" class="hero-search-inner" style="display: flex; background: #ffffff; border: 2px solid #d4af37; border-radius: 50px; overflow: hidden; box-shadow: 0 12px 32px rgba(212,175,55,0.18);">
+                <select name="cat" id="heroAgroCat" style="background: #fffbeb; border: none; border-right: 1px solid rgba(212,175,55,0.35); color: #92400e; padding: 15px 16px; font-weight: 800; outline: none; cursor: pointer;">
+                    <option value="">All Agro Products</option>
+                    <option value="Rice">Rice (Basmati &amp; Long/Medium Grain)</option>
+                    <option value="Grains">Wheat, Maize, Corn, Cereals &amp; Millets</option>
+                    <option value="Pulses">Pulses, Lentils &amp; Dal</option>
+                    <option value="Sugar">Sugar &amp; Sweeteners</option>
+                    <option value="Spice">Spices, Vanilla, Moringa &amp; Cocoa</option>
+                    <option value="Oil">Edible Oils &amp; Soybeans</option>
+                    <option value="Produce">Fresh Vegetables, Onions &amp; Garlic</option>
+                    <option value="Feed">Cow Dung Cakes, Manure, Peanuts &amp; Feed</option>
                 </select>
-                <input type="text" placeholder="Search bulk commodities, verified exporters, or global destination ports..." style="flex: 1; background: transparent; border: none; color: #92400e; padding: 15px 18px; font-size: 15px; outline: none;" name="q" list="searchSuggestions"/>
-                <button type="submit" style="background: linear-gradient(135deg, #facc15, #ca8a04); border: none; color: #92400e; font-weight: 900; padding: 0 28px; cursor: pointer; text-transform: uppercase; letter-spacing: 1px;">Search</button>
+                <input type="text" id="heroSearchInput" placeholder="Search ONLY Agro Products (e.g. Basmati Rice, Moringa, Cocoa, Vanilla, Cow Dung Cakes, Sugar)..." style="flex: 1; background: transparent; border: none; color: #92400e; padding: 15px 18px; font-size: 15px; outline: none;" name="q" list="searchSuggestions" autocomplete="off"/>
+                <button type="submit" style="background: linear-gradient(135deg, #facc15, #ca8a04); border: none; color: #451a03; font-weight: 900; padding: 0 28px; cursor: pointer; text-transform: uppercase; letter-spacing: 1px;">Search Agro</button>
             </form>
+            <div id="heroAgroAlert" style="display:none; margin-top: 10px; background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; padding: 10px 16px; border-radius: 14px; font-size: 13px; font-weight: 700;"></div>
             <div style="margin-top: 10px; font-size: 0.85rem; color: #a16207; text-align: center;">
-                <span style="color: #b45309; font-weight: 800;">Trending:</span> 
-                <a href="/buyer-rfqs.html?q=sugar" style="color: #854d0e; text-decoration: none; margin: 0 5px; font-weight: 600;">#Sugar Tenders</a> | 
-                <a href="/buyer-rfqs.html?q=rice" style="color: #854d0e; text-decoration: none; margin: 0 5px; font-weight: 600;">#1121 Rice</a> | 
-                <a href="/buyer-rfqs.html?q=spices" style="color: #854d0e; text-decoration: none; margin: 0 5px; font-weight: 600;">#Organic Spices</a>
+                <span style="color: #b45309; font-weight: 800;">Popular Agro RFQs:</span> 
+                <a href="/buyer-rfqs.html?q=Basmati" style="color: #854d0e; text-decoration: none; margin: 0 5px; font-weight: 700;">#1121 Basmati</a> | 
+                <a href="/buyer-rfqs.html?q=Moringa" style="color: #854d0e; text-decoration: none; margin: 0 5px; font-weight: 700;">#Moringa Powder</a> | 
+                <a href="/buyer-rfqs.html?q=Cocoa" style="color: #854d0e; text-decoration: none; margin: 0 5px; font-weight: 700;">#Cocoa Beans</a> | 
+                <a href="/buyer-rfqs.html?q=Vanilla" style="color: #854d0e; text-decoration: none; margin: 0 5px; font-weight: 700;">#Vanilla</a> | 
+                <a href="/buyer-rfqs.html?q=Cow+Dung+Cakes" style="color: #854d0e; text-decoration: none; margin: 0 5px; font-weight: 700;">#Cow Dung Cakes</a> | 
+                <a href="/buyer-rfqs.html?q=Spices" style="color: #854d0e; text-decoration: none; margin: 0 5px; font-weight: 700;">#Spices</a>
             </div>
         </div>
+        <script>
+        const AGRO_ROOT_KEYWORDS = [
+            'rice','basmati','ir64','sona','swarna','paddy','sella','parboiled','pr11','pr106','pusa',
+            'wheat','durum','milling','maize','corn','barley','millet','millets','bajra','ragi','jowar','sorghum','foxtail','proso','kangni',
+            'oat','oats','quinoa','grain','grains','cereal','cereals','flour','atta','semolina','suji','maida','grits','besan',
+            'pulse','pulses','dal','daal','lentil','lentils','chickpea','chickpeas','chana','kabuli','moong','mung','toor','tur','arhar','urad','masoor','rajma','bean','beans','pea','peas','lobia','cowpea','cowpeas','matpe','gram','grams',
+            'sugar','icumsa','jaggery','gur','molasses','sweetener','cane',
+            'spice','spices','masala','cumin','jeera','turmeric','haldi','chili','chilli',
+            'pepper','cardamom','elaichi','coriander','dhania','fennel','saunf','clove','cloves','cinnamon','ginger','saffron','nutmeg','mace','fenugreek',
+            'mustard','asafoetida','hing','herb','herbs','herbal','superfood',
+            'moringa','moringa leaves','moringa leaf','moringa powder','drumstick leaf',
+            'cocoa','cocoa beans','cocoa powder','cacao','cacao beans','cacao powder',
+            'vanilla','vanila','vanilla beans','vanilla pods','vanilla powder','vanillin',
+            'oil','oils','edible','sunflower','soybean','soybeans','soyabean','soy','palm','olein','groundnut','groundnuts','peanut','peanuts',
+            'sesame','til','coconut','copra','olive','canola','rapeseed','castor','linseed','ghee','mustard oil',
+            'vegetable','vegetables','onion','onions','potato','potatoes','garlic','tomato','okra','brinjal','carrot','cabbage','cauliflower','capsicum',
+            'fruit','fruits','mango','banana','apple','orange','grape','grapes','pomegranate','papaya','pineapple','lemon','lime','watermelon','guava','lychee','dates',
+            'dry fruit','dry fruits','dryfruit','dryfruits','cashew','almond','walnut','pistachio','raisin','kismis','fruit powder',
+            'tea','coffee','honey','beverage','beverages','cotton','jute','feed','fodder','meal','cake','cakes','doc','poultry',
+            'cow dung','cowdung','dung','dung cake','dung cakes','manure','compost','vermicompost','gobar','upla','bio fertilizer','biofertilizer',
+            'agro','agri','agriculture','agricultural','farm','seed','seeds','organic','horticulture','harvest','crop','crops'
+        ];
+        window.isAgroSearchTerm = function(q) {
+            const lq = (q || '').trim().toLowerCase().replace(/[-_]+/g, ' ');
+            if (!lq) return true;
+            const data = (typeof liveRfqsData !== 'undefined' && Array.isArray(liveRfqsData)) ? liveRfqsData : [];
+            const tokens = lq.split(/[^a-z0-9]+/).filter(Boolean);
+            if (tokens.length === 0) return false;
+            const nonAgroBlocklist = new Set(['car','cars','ram','bus','cpu','gpu','pc','mac','tv','phone','iphone','android','laptop','computer','desk','chair','table','pen','book','shirt','shoe','shoes','steel','iron','cement','plastic','pipe','wire','cable','bike','truck','auto','software','app','web','game']);
+            if (tokens.every(t => nonAgroBlocklist.has(t))) return false;
+            if (data.some(r => {
+                const com = (r.commodity || '').toLowerCase().replace(/[-_]+/g, ' ');
+                const ctry = (r.country || '').toLowerCase();
+                const port = (r.deliveryPort || '').toLowerCase();
+                const comTokens = com.split(/[^a-z0-9]+/).filter(Boolean);
+                const portTokens = port.split(/[^a-z0-9]+/).filter(Boolean);
+                if (lq.length >= 4 && (com.includes(lq) || port.includes(lq))) return true;
+                return ctry === lq || comTokens.includes(lq) || portTokens.includes(lq);
+            })) return true;
+            return AGRO_ROOT_KEYWORDS.some(k => {
+                if (k.includes(' ')) return lq.includes(k);
+                return tokens.some(tok => tok === k || tok === k + 's' || tok === k + 'es' || (tok.length >= 4 && k.startsWith(tok)) || (k.length >= 4 && tok.startsWith(k)));
+            });
+        };
+        function validateHeroAgroSearch(e) {
+            const q = (document.getElementById('heroSearchInput')?.value || '').trim();
+            const alertBox = document.getElementById('heroAgroAlert');
+            if (!q) {
+                if (alertBox) alertBox.style.display = 'none';
+                return true;
+            }
+            if (!window.isAgroSearchTerm(q)) {
+                if (e && e.preventDefault) e.preventDefault();
+                if (alertBox) {
+                    alertBox.style.display = 'block';
+                    alertBox.innerHTML = '🌾 Only <b>Agro Commodities</b> are listed (Rice, Wheat, Maize, Millets, Pulses, Sugar, Spices, Vanilla, Moringa, Cocoa, Edible Oils, Vegetables, Cow Dung Cakes &amp; Manure). No agro buyers found for "<b>' + q.replace(/[<>&"]/g, '') + '</b>".';
+                }
+                return false;
+            }
+            if (alertBox) alertBox.style.display = 'none';
+            return true;
+        }
+        function validateMiniAgroSearch(e) {
+            const q = (document.getElementById('miniSearchInput')?.value || '').trim();
+            if (!q) return true;
+            if (!window.isAgroSearchTerm(q)) {
+                if (e && e.preventDefault) e.preventDefault();
+                const heroInp = document.getElementById('heroSearchInput');
+                if (heroInp) heroInp.value = q;
+                validateHeroAgroSearch(e);
+                document.getElementById('heroSearchForm')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                return false;
+            }
+            return true;
+        }
+        </script>
 
         <!-- FLOATING LIVE METRIC COUNTERS -->
         <div class="fade-in" style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin: 18px 0 26px 0;">
@@ -2293,30 +2376,30 @@
   <section class="section" id="live-rfqs-home" style="background: #ffffff; color: #92400e; padding: 70px 5%; position: relative; border-top: 1px solid #e2e8f0;">
     <div class="container" style="max-width: 1240px; margin: 0 auto;">
         <span style="display: inline-block; background: #fef3c7; border: 1px solid #d4af37; color: #92400e; font-size: 11px; font-weight: 900; padding: 5px 14px; border-radius: 50px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px;">
-            🔴 LIVE MARKET INTELLIGENCE • ALL 63+ COMMODITIES
+            🔴 LIVE AGRO TRADE INTELLIGENCE • ALL 90+ AGRO COMMODITIES
         </span>
-        <h2 style="font-size: clamp(1.9rem, 4vw, 3rem); margin: 0 0 12px 0; font-family: 'Playfair Display', serif; color: #92400e;">Live Buyer RFQs Across All Commodities</h2>
+        <h2 style="font-size: clamp(1.9rem, 4vw, 3rem); margin: 0 0 12px 0; font-family: 'Playfair Display', serif; color: #92400e;">Live Buyer RFQs Across All Agro Commodities</h2>
         <p style="font-size: 1.05rem; color: #a16207; max-width: 820px; margin: 0 auto 28px;">
-            Browse real importer demand across Agro, Spices, Sugar, Edible Oils, Cotton, Chemicals, Engineering &amp; FMCG. Business names &amp; contact info are blurred for verified privacy.
+            Browse real verified importer demand strictly across Agro Commodities: Basmati &amp; Long/Medium Grain Rice, Wheat, Maize, Millets, Pulses, Sugar, Spices, Moringa, Cocoa, Vanilla, Edible Oils, Cow Dung Cakes &amp; Manure &amp; Vegetables.
         </p>
         
-        <!-- SEARCH & FILTER -->
+        <!-- SEARCH & FILTER (AGRO ONLY) -->
         <div style="max-width: 680px; margin: 0 auto 22px; display: flex; gap: 10px; flex-wrap: wrap;">
-            <input type="text" id="commodityInput" placeholder="Search any commodity, port, or country (e.g. Basmati, Onion, Spices, Steel, UAE)..." style="flex: 1; min-width: 240px; padding: 15px 22px; border-radius: 50px; border: 2px solid #d4af37; font-size: 15px; outline: none; background: #fffdf7; color: #92400e; font-weight: 600;" oninput="renderHomeRFQs()">
-            <button type="button" onclick="renderHomeRFQs()" style="background: linear-gradient(135deg, #facc15, #d4af37); color: #92400e; padding: 14px 26px; border-radius: 50px; border: none; font-weight: 900; font-size: 14px; cursor: pointer;">🔍 FILTER RFQs</button>
+            <input type="text" id="commodityInput" list="searchSuggestions" placeholder="Search Agro ONLY (e.g. Basmati Rice, Moringa, Cocoa, Vanilla, Cow Dung Cakes, Sugar)..." style="flex: 1; min-width: 240px; padding: 15px 22px; border-radius: 50px; border: 2px solid #d4af37; font-size: 15px; outline: none; background: #fffdf7; color: #92400e; font-weight: 600;" oninput="renderHomeRFQs()">
+            <button type="button" onclick="renderHomeRFQs()" style="background: linear-gradient(135deg, #facc15, #d4af37); color: #451a03; padding: 14px 26px; border-radius: 50px; border: none; font-weight: 900; font-size: 14px; cursor: pointer;">🌾 FILTER AGRO</button>
         </div>
 
-        <!-- COMMODITY CATEGORY PILLS -->
+        <!-- AGRO COMMODITY CATEGORY PILLS -->
         <div id="homeRfqTabs" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 30px;">
-            <button type="button" class="rfq-cat-pill active" onclick="setHomeRfqCategory('ALL', this)" style="background: linear-gradient(135deg,#facc15,#d4af37); color: #92400e; border: 1.5px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 800; font-size: 12px; cursor: pointer;">All Commodities</button>
-            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Rice', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #cbd5e1; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🌾 Rice &amp; Grains</button>
-            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Sugar', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #cbd5e1; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🍬 Sugar</button>
-            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Spice', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #cbd5e1; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🌶️ Spices &amp; Herbs</button>
-            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Oil', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #cbd5e1; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🌻 Edible Oils</button>
-            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Textile', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #cbd5e1; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">👗 Cotton &amp; Textiles</button>
-            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Onion', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #cbd5e1; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🧅 Fresh Agro &amp; Pulses</button>
-            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Ceramic', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #cbd5e1; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🏗️ Industrial &amp; Hardware</button>
-            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Chemical', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #cbd5e1; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🧪 Chemicals &amp; FMCG</button>
+            <button type="button" class="rfq-cat-pill active" onclick="setHomeRfqCategory('ALL', this)" style="background: linear-gradient(135deg,#facc15,#d4af37); color: #451a03; border: 1.5px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 800; font-size: 12px; cursor: pointer;">All Agro Commodities</button>
+            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Rice', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🌾 Rice &amp; Basmati</button>
+            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Grains', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🌽 Wheat, Maize &amp; Millets</button>
+            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Pulses', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🫘 Pulses &amp; Lentils</button>
+            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Sugar', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🍬 Sugar</button>
+            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Spice', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🌶️ Spices, Vanilla, Moringa &amp; Cocoa</button>
+            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Oil', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🌻 Edible Oils &amp; Soybeans</button>
+            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Produce', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🧅 Vegetables (Onion, Potato, Garlic)</button>
+            <button type="button" class="rfq-cat-pill" onclick="setHomeRfqCategory('Feed', this)" style="background: #ffffff; color: #854d0e; border: 1px solid #d4af37; padding: 7px 14px; border-radius: 50px; font-weight: 700; font-size: 12px; cursor: pointer;">🐄 Cow Dung Cakes, Manure &amp; Feed</button>
         </div>
 
         <div class="grid" id="rfqGrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; text-align: left;"></div>
@@ -2336,18 +2419,118 @@
     let homeRfqCategory = 'ALL';
     let homeRfqLimit = 12;
 
+    function expandAgroSynonyms(q) {
+        const lq = (q || '').trim().toLowerCase().replace(/[-_]+/g, ' ');
+        if (!lq) return [];
+        const synonyms = {
+            'moringa powder': ['moringa powder', 'moringa leaf powder'],
+            'moringa leaves': ['moringa leaves', 'moringa leaf', 'moringa'],
+            'moringa leaf': ['moringa leaves', 'moringa leaf', 'moringa'],
+            'moringa': ['moringa'],
+            'cocoa powder': ['cocoa powder'],
+            'cocoa beans': ['cocoa beans'],
+            'cocoa': ['cocoa beans', 'cocoa powder', 'cocoa'],
+            'cacao': ['cocoa beans', 'cocoa powder', 'cocoa'],
+            'vanila': ['vanilla'],
+            'vanilla powder': ['vanilla powder', 'vanilla'],
+            'vanilla beans': ['vanilla beans', 'vanilla pods', 'vanilla'],
+            'vanilla pods': ['vanilla pods', 'vanilla beans', 'vanilla'],
+            'vanilla': ['vanilla'],
+            'cow dung cake': ['cow dung cake', 'cow dung cakes', 'cow dung'],
+            'cow dung': ['cow dung', 'manure', 'compost'],
+            'cowdung': ['cow dung', 'manure', 'compost'],
+            'dung cake': ['cow dung cake', 'cow dung cakes', 'cow dung'],
+            'dung': ['cow dung', 'manure', 'compost'],
+            'upla': ['cow dung cakes', 'cow dung'],
+            'gobar': ['cow dung', 'manure', 'compost'],
+            'manure': ['cow dung', 'manure', 'compost', 'vermicompost'],
+            'vermicompost': ['vermicompost', 'cow dung', 'compost'],
+            'compost': ['compost', 'cow dung', 'manure'],
+            'bio fertilizer': ['cow dung', 'vermicompost', 'bio-fertilizer'],
+            'biofertilizer': ['cow dung', 'vermicompost', 'bio-fertilizer'],
+            'basmati': ['basmati', '1121', '1509'],
+            'long grain': ['basmati', '1121', '1509', 'pr11', 'ir64', 'rice'],
+            'medium grain': ['sona masoori', 'swarna', 'rice'],
+            'non basmati': ['ir64', 'sona masoori', 'swarna', 'pr11', 'broken white rice'],
+            'rice brand': ['basmati', 'sona masoori', 'ir64', 'swarna', 'rice'],
+            'branded rice': ['basmati', 'sona masoori', 'ir64', 'rice'],
+            'rice': ['rice', 'basmati', 'ir64', 'sona masoori', 'swarna', 'pr11', 'pusa'],
+            'branded flour': ['wheat', 'durum', 'millet', 'ragi', 'maize', 'gram'],
+            'flour': ['wheat', 'durum', 'millet', 'ragi', 'maize', 'gram'],
+            'atta': ['wheat', 'durum', 'millet', 'ragi'],
+            'semolina': ['durum', 'wheat'],
+            'agro': ['rice', 'wheat', 'maize', 'sugar', 'spice', 'oil', 'lentil', 'onion', 'moringa', 'cocoa', 'vanilla', 'cow dung'],
+            'agri': ['rice', 'wheat', 'maize', 'sugar', 'spice', 'oil', 'lentil', 'onion', 'moringa', 'cocoa', 'vanilla', 'cow dung'],
+            'agriculture': ['rice', 'wheat', 'maize', 'sugar', 'spice', 'oil', 'lentil', 'onion', 'moringa', 'cocoa', 'vanilla', 'cow dung'],
+            'grain': ['rice', 'wheat', 'maize', 'corn', 'barley', 'millet', 'sorghum', 'bajra', 'ragi'],
+            'cereal': ['rice', 'wheat', 'maize', 'corn', 'barley', 'millet', 'sorghum'],
+            'millet': ['millet', 'bajra', 'ragi', 'sorghum', 'jowar', 'foxtail', 'proso', 'kangni'],
+            'corn': ['corn', 'maize', 'grits'],
+            'maize': ['maize', 'corn', 'grits'],
+            'wheat': ['wheat', 'durum', 'milling wheat', 'feed wheat'],
+            'dal': ['lentil', 'chickpea', 'gram', 'toor', 'tur', 'moong', 'mung', 'urad', 'masoor', 'peas'],
+            'pulse': ['lentil', 'chickpea', 'gram', 'toor', 'tur', 'moong', 'mung', 'urad', 'masoor', 'peas', 'lobia', 'matpe'],
+            'lentil': ['lentil', 'masoor', 'urad', 'matpe', 'moong', 'toor', 'chickpea'],
+            'chana': ['chickpea', 'gram', 'chana'],
+            'chickpea': ['chickpea', 'kabuli', 'desi', 'chana'],
+            'bean': ['mung', 'lentil', 'peas', 'soybean', 'cowpea', 'cocoa beans', 'vanilla beans'],
+            'masala': ['cumin', 'turmeric', 'chili', 'chilli', 'pepper', 'coriander', 'cardamom', 'fennel'],
+            'spice': ['cumin', 'turmeric', 'chili', 'chilli', 'pepper', 'cardamom', 'coriander', 'fennel', 'vanilla'],
+            'herb': ['moringa', 'cumin', 'coriander', 'fennel', 'turmeric', 'vanilla'],
+            'herbal': ['moringa', 'turmeric', 'vanilla', 'fennel'],
+            'superfood': ['moringa', 'cocoa', 'ragi'],
+            'edible oil': ['oil', 'sunflower', 'soybean', 'palm olein'],
+            'oil': ['oil', 'sunflower', 'soybean', 'palm olein'],
+            'soy': ['soybean', 'soybeans', 'soybean oil', 'soybean meal', 'soybean cake'],
+            'sugar': ['sugar', 'icumsa', 'brown sugar', 'cane sugar'],
+            'sweetener': ['sugar', 'icumsa'],
+            'jaggery': ['sugar', 'brown sugar'],
+            'vegetable': ['onion', 'potato', 'garlic', 'moringa'],
+            'sabzi': ['onion', 'potato', 'garlic'],
+            'produce': ['onion', 'potato', 'garlic', 'moringa'],
+            'dry fruit': ['peanut', 'groundnut', 'sesame', 'cocoa'],
+            'dryfruit': ['peanut', 'groundnut', 'sesame', 'cocoa'],
+            'nut': ['peanut', 'groundnut'],
+            'groundnut': ['peanut', 'groundnut'],
+            'peanut': ['peanut', 'groundnut'],
+            'sesame': ['sesame'],
+            'seed': ['cumin', 'coriander', 'fennel', 'sesame', 'soybean', 'cocoa'],
+            'feed': ['maize', 'corn', 'barley', 'sorghum', 'soybean', 'meal', 'cake', 'bajra', 'feed', 'cow dung'],
+            'fruit powder': ['moringa powder', 'cocoa powder', 'vanilla powder', 'turmeric'],
+            'powder': ['moringa powder', 'cocoa powder', 'vanilla powder', 'compost powder'],
+            'leaves': ['moringa leaves'],
+            'leaf': ['moringa leaf', 'moringa leaves'],
+            'fruit': ['peanut', 'sesame', 'onion', 'potato', 'vanilla'],
+            'beverage': ['cocoa', 'vanilla', 'moringa', 'sugar', 'fennel', 'cardamom', 'barley'],
+            'tea': ['moringa', 'cardamom', 'fennel', 'sugar'],
+            'coffee': ['cocoa', 'vanilla', 'sugar', 'cardamom'],
+            'cotton': ['soybean', 'sesame', 'peanut'],
+            'oilseed': ['soybean', 'peanut', 'groundnut', 'sesame'],
+            'organic': ['organic', 'moringa', 'vanilla', 'cow dung', 'vermicompost', 'soybeans', 'ragi', 'green moong']
+        };
+        const keys = Object.keys(synonyms).sort((a, b) => b.length - a.length);
+        const tokens = lq.split(/[^a-z0-9]+/).filter(Boolean);
+        for (const k of keys) {
+            if (k.includes(' ') && lq.includes(k)) return synonyms[k];
+            if (!k.includes(' ') && tokens.some(tok => tok === k || tok === k + 's' || (tok.length >= 4 && k.startsWith(tok)))) {
+                return synonyms[k];
+            }
+        }
+        return [lq];
+    }
+
     function setHomeRfqCategory(cat, btnEl) {
         homeRfqCategory = cat;
         homeRfqLimit = 12;
         document.querySelectorAll('.rfq-cat-pill').forEach(p => {
             p.style.background = '#ffffff';
-            p.style.color = '#334155';
-            p.style.borderColor = '#cbd5e1';
+            p.style.color = '#854d0e';
+            p.style.borderColor = '#d4af37';
         });
         if (btnEl) {
             btnEl.style.background = 'linear-gradient(135deg,#facc15,#d4af37)';
-            btnEl.style.color = '#0f172a';
-            btnEl.style.borderColor = '#d4af37';
+            btnEl.style.color = '#451a03';
+            btnEl.style.borderColor = '#b45309';
         }
         renderHomeRFQs();
     }
@@ -2360,10 +2543,20 @@
     function renderHomeRFQs() {
         const grid = document.getElementById('rfqGrid');
         if (!grid) return;
-        const queryVal = (document.getElementById('commodityInput')?.value || '').trim().toLowerCase();
+        const rawQuery = (document.getElementById('commodityInput')?.value || '').trim();
+        const queryVal = rawQuery.toLowerCase().replace(/[-_]+/g, ' ');
         const dataset = (typeof liveRfqsData !== 'undefined' && Array.isArray(liveRfqsData)) ? liveRfqsData : [];
 
-        // Diversify commodities when showing ALL so user sees different commodity verticals right away
+        if (queryVal && typeof window.isAgroSearchTerm === 'function' && !window.isAgroSearchTerm(rawQuery)) {
+            grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:34px 20px;color:#854d0e;background:#fffdf7;border-radius:18px;border:1.5px solid #d4af37;">
+                <div style="font-size:32px;margin-bottom:8px;">🌾</div>
+                <h3 style="color:#92400e;margin:0 0 8px 0;">Only Verified Agro Products Supported</h3>
+                <p style="color:#a16207;font-size:14px;max-width:620px;margin:0 auto 14px auto;">APD Global Trade displays active buyers strictly for genuine <b>Agricultural &amp; Agro-Food Commodities</b>. No active agro buyer orders exist for "<b>${rawQuery.replace(/[<>&"]/g, '')}</b>".</p>
+                <button type="button" onclick="document.getElementById('commodityInput').value=''; setHomeRfqCategory('ALL', document.querySelector('#homeRfqTabs button'));" style="background:linear-gradient(135deg,#fde047,#d4af37);color:#451a03;border:none;padding:10px 22px;border-radius:50px;font-weight:900;cursor:pointer;">Reset &amp; Show All Agro Commodities</button>
+            </div>`;
+            return;
+        }
+
         let pool = dataset;
         if (homeRfqCategory === 'ALL' && !queryVal && dataset.length > 0) {
             const picked = [];
@@ -2378,30 +2571,36 @@
             const rest = dataset.filter(x => !picked.includes(x));
             pool = picked.concat(rest);
         } else {
+            const terms = expandAgroSynonyms(queryVal);
             pool = dataset.filter(r => {
-                const blob = `${r.commodity || ''} ${r.country || ''} ${r.deliveryPort || ''}`.toLowerCase();
+                const blob = `${r.commodity || ''} ${r.country || ''} ${r.deliveryPort || ''}`.toLowerCase().replace(/[-_]+/g, ' ');
                 if (homeRfqCategory !== 'ALL') {
                     const catMap = {
-                        'Rice': ['rice', 'basmati', 'wheat', 'grain', 'maize', 'corn', 'barley'],
-                        'Sugar': ['sugar', 'icumsa', 'jaggery'],
-                        'Spice': ['spice', 'cumin', 'turmeric', 'chilli', 'pepper', 'cardamom', 'ginger', 'coriander'],
-                        'Oil': ['oil', 'sunflower', 'soybean', 'palm', 'mustard', 'groundnut'],
-                        'Textile': ['cotton', 'textile', 'fabric', 'yarn', 'apparel', 'garment', 'leather'],
-                        'Onion': ['onion', 'potato', 'garlic', 'mango', 'pulse', 'lentil', 'chickpea', 'vegetable', 'fruit'],
-                        'Ceramic': ['ceramic', 'tile', 'steel', 'cement', 'iron', 'aluminum', 'machinery', 'brass'],
-                        'Chemical': ['chemical', 'polymer', 'plastic', 'fertilizer', 'fmcg', 'biscuit', 'soap', 'tea', 'coffee']
+                        'Rice': ['rice', 'basmati', 'ir64', 'sona masoori', 'swarna', 'pusa', 'pr11'],
+                        'Grains': ['wheat', 'maize', 'corn', 'barley', 'millet', 'bajra', 'ragi', 'sorghum', 'jowar', 'grits'],
+                        'Pulses': ['lentil', 'chickpea', 'peas', 'gram', 'dal', 'mung', 'urad', 'masoor', 'toor', 'chana', 'lobia', 'matpe', 'cowpea'],
+                        'Sugar': ['sugar', 'icumsa'],
+                        'Spice': ['spice', 'cumin', 'turmeric', 'chili', 'chilli', 'pepper', 'cardamom', 'coriander', 'fennel', 'moringa', 'cocoa', 'vanilla'],
+                        'Oil': ['oil', 'sunflower', 'soybean', 'palm olein', 'soybeans'],
+                        'Produce': ['onion', 'potato', 'garlic'],
+                        'Feed': ['peanut', 'groundnut', 'sesame', 'meal', 'cake', 'feed', 'cow dung', 'manure', 'vermicompost', 'compost']
                     };
                     const keys = catMap[homeRfqCategory] || [homeRfqCategory.toLowerCase()];
                     if (!keys.some(k => blob.includes(k))) return false;
                 }
-                if (queryVal && !blob.includes(queryVal)) return false;
+                if (queryVal && !terms.some(t => blob.includes(t))) return false;
                 return true;
             });
         }
 
         const shown = pool.slice(0, homeRfqLimit);
         if (shown.length === 0) {
-            grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:30px;color: #a16207;background:#f8fafc;border-radius:16px;border:1px solid #e2e8f0;">No matching RFQs for that filter. Try another commodity keyword or click <b>All Commodities</b>.</div>';
+            grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:34px 20px;color:#854d0e;background:#fffdf7;border-radius:18px;border:1.5px solid #d4af37;">
+                <div style="font-size:32px;margin-bottom:8px;">🌾</div>
+                <h3 style="color:#92400e;margin:0 0 8px 0;">Only Verified Agro Products Supported</h3>
+                <p style="color:#a16207;font-size:14px;max-width:620px;margin:0 auto 14px auto;">No active agro buyer orders matched "<b>${rawQuery.replace(/[<>&"]/g, '')}</b>". Try Basmati Rice, Moringa, Cocoa, Vanilla, Cow Dung Cakes, Wheat, Maize, Sugar, Pulses, Spices, Edible Oils, Onions, or Soybeans.</p>
+                <button type="button" onclick="document.getElementById('commodityInput').value=''; setHomeRfqCategory('ALL', document.querySelector('#homeRfqTabs button'));" style="background:linear-gradient(135deg,#fde047,#d4af37);color:#451a03;border:none;padding:10px 22px;border-radius:50px;font-weight:900;cursor:pointer;">Reset &amp; Show All Agro Commodities</button>
+            </div>`;
             return;
         }
 
@@ -3882,40 +4081,48 @@ body { top: 0 !important; }
     const app = initializeApp(firebaseConfig);
     const db = getFirestore(app);
 
-    // AUTOCOMPLETE LOGIC (Instant synchronous initialization)
-    (async function initSearchAutocomplete() {
-        const suggestions = new Set();
+    // AUTOCOMPLETE LOGIC (Strictly Verified Agro Products)
+    (function initSearchAutocomplete() {
+        const agroTerms = new Set([
+            "Basmati Rice", "1121 XXL Steam Basmati Rice", "Golden Sella Basmati Rice",
+            "Long Grain Rice", "Medium Grain Rice", "Pusa Basmati Rice 1509",
+            "IR64 Parboiled Rice", "Sona Masoori Raw Rice", "Swarna White Rice", "100% Broken White Rice",
+            "Milling Wheat", "Durum Wheat", "Feed Wheat", "Yellow Maize", "White Maize",
+            "Cracked Corn", "Barley Grain", "Millets", "Pearl Millet (Bajra)", "Finger Millet (Ragi)",
+            "Sorghum Millet (Jowar)", "Proso Millet", "Foxtail Millet",
+            "Refined White Sugar ICUMSA 45", "White Crystal Sugar ICUMSA 100/150", "Raw Brown Sugar",
+            "Edible Oil", "Refined Sunflower Oil", "Crude Degummed Soybean Oil", "Refined Palm Olein",
+            "Non-GMO Soybeans", "De-oiled Soybean Meal", "De-oiled Soybean Cake",
+            "Pulses", "Lentils", "Kabuli Chickpeas", "Desi Chickpeas (Chana)", "Chana Dal",
+            "Red Lentils (Masoor Dal)", "Green Mung Beans (Moong Dal)",
+            "Pigeon Peas (Toor Dal / Arhar)", "Black Matpe (Urad Lentils)", "Black Eyed Peas (Lobia)",
+            "Spices", "Cumin Seeds (Jeera)", "Turmeric Finger", "Black Pepper", "Whole Red Chili",
+            "Coriander Seeds", "Fennel Seeds", "Green Cardamom",
+            "Moringa Leaves", "Moringa Powder", "Organic Moringa Leaf Powder",
+            "Cocoa Beans", "Cocoa Powder", "Raw Fermented Cocoa Beans", "Alkalized Cocoa Powder",
+            "Vanilla", "Vanilla Beans", "Vanilla Pods", "Vanilla Powder",
+            "Dry Fruits", "Peanuts / Groundnuts", "White Sesame Seeds",
+            "Fresh Red Onions", "Fresh Potatoes", "Fresh Garlic", "Vegetables",
+            "Cow Dung Cakes", "Sun-Dried Cow Dung Cakes", "Desi Cow Dung Cakes",
+            "Cow Dung Manure", "Organic Cow Dung Compost Powder", "Vermicompost Bio-Fertilizer"
+        ]);
         if (typeof liveRfqsData !== 'undefined' && Array.isArray(liveRfqsData)) {
             liveRfqsData.forEach(r => {
-                if (r.commodity) suggestions.add(r.commodity.trim());
-                if (r.country) suggestions.add(r.country.trim());
+                if (r.commodity) agroTerms.add(r.commodity.trim());
             });
         }
-        const buildList = () => {
-            let datalist = document.getElementById('searchSuggestions');
-            if (!datalist) {
-                datalist = document.createElement('datalist');
-                datalist.id = 'searchSuggestions';
-                document.body.appendChild(datalist);
-            }
-            datalist.innerHTML = '';
-            suggestions.forEach(item => {
-                const option = document.createElement('option');
-                option.value = item;
-                datalist.appendChild(option);
-            });
-        };
-        buildList();
-        try {
-            const timeoutPromise = new Promise((_, rej) => setTimeout(() => rej(new Error("Timeout")), 1500));
-            const snap = await Promise.race([getDocs(collection(db, "rfqs")), timeoutPromise]);
-            snap.forEach(doc => {
-                const data = doc.data();
-                if(data.product) suggestions.add(data.product.trim());
-                if(data.destination) suggestions.add(data.destination.trim());
-            });
-            buildList();
-        } catch (err) {}
+        let datalist = document.getElementById('searchSuggestions');
+        if (!datalist) {
+            datalist = document.createElement('datalist');
+            datalist.id = 'searchSuggestions';
+            document.body.appendChild(datalist);
+        }
+        datalist.innerHTML = '';
+        Array.from(agroTerms).sort().forEach(item => {
+            const option = document.createElement('option');
+            option.value = item;
+            datalist.appendChild(option);
+        });
     })();
 
     window.handleQuickRFQ = async function(e) {
