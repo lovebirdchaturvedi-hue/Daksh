@@ -99,11 +99,19 @@
             this.container = document.getElementById(containerId);
             if (!this.container) return;
 
+            // Ensure container itself cannot be pushed off-center by legacy CSS
+            this.container.style.position = 'relative';
+            this.container.style.left = '0px';
+            this.container.style.right = '0px';
+            this.container.style.marginLeft = 'auto';
+            this.container.style.marginRight = 'auto';
+
             this.container.innerHTML = '';
             this.canvas = document.createElement('canvas');
             this.canvas.style.width = '100%';
             this.canvas.style.height = '100%';
             this.canvas.style.display = 'block';
+            this.canvas.style.margin = '0 auto';
             this.canvas.style.cursor = 'grab';
             this.container.appendChild(this.canvas);
             this.ctx = this.canvas.getContext('2d');
@@ -124,12 +132,11 @@
                 const y = 1 - (i / (n - 1)) * 2;
                 const radiusAtY = Math.sqrt(Math.max(0, 1 - y * y));
                 const theta = goldenAngle * i;
-                // Spread slightly outside the sphere radius so the circular halo of names wraps around the globe
-                const radialMult = (i % 3 === 0) ? 1.18 : (i % 2 === 0 ? 1.07 : 0.98);
+                const radialMult = (i % 3 === 0) ? 1.15 : (i % 2 === 0 ? 1.05 : 0.96);
                 return {
                     ...c,
                     x: Math.cos(theta) * radiusAtY * radialMult,
-                    y: y * radialMult * 0.92,
+                    y: y * radialMult * 0.90,
                     z: Math.sin(theta) * radiusAtY * radialMult
                 };
             });
@@ -170,15 +177,16 @@
         resize() {
             const rect = this.container.getBoundingClientRect();
             const dpr = Math.min(window.devicePixelRatio || 1, 2);
-            this.width = rect.width || (window.innerWidth <= 768 ? 330 : 460);
-            this.height = rect.height || (window.innerWidth <= 768 ? 330 : 460);
+            const fallbackSize = window.innerWidth <= 768 ? 310 : 440;
+            this.width = (rect.width && rect.width <= 600) ? rect.width : fallbackSize;
+            this.height = (rect.height && rect.height <= 600) ? rect.height : fallbackSize;
             this.canvas.width = this.width * dpr;
             this.canvas.height = this.height * dpr;
             this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
             this.cx = this.width / 2;
             this.cy = this.height / 2;
             const minDim = Math.min(this.width, this.height);
-            this.radius = minDim * (window.innerWidth <= 768 ? 0.34 : 0.35);
+            this.radius = minDim * (window.innerWidth <= 768 ? 0.30 : 0.33);
         }
 
         bindControls() {
