@@ -2755,7 +2755,8 @@
             }
         }
 
-        const shown = pool.slice(0, homeRfqLimit);
+        const effectiveLimit = queryVal ? Math.max(homeRfqLimit, 30) : homeRfqLimit;
+        const shown = pool.slice(0, effectiveLimit);
         if (shown.length === 0) {
             grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:34px 20px;color:#854d0e;background:#fffdf7;border-radius:18px;border:1.5px solid #d4af37;">
                 <div style="font-size:32px;margin-bottom:8px;">🌾</div>
