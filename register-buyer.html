@@ -46,21 +46,21 @@ header {
     background: #ffffff;
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
-    position: fixed;
+    position: sticky;
     top: 0; left: 0; right: 0;
     z-index: 1000;
-    border: 1px solid #e2e8f0;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
 }
 header nav a {
     color: #92400e; text-decoration: none; font-size: 14px; font-weight: 500; margin-left: 25px; transition: 0.3s; font-family: 'Inter', sans-serif;
 }
 header nav a:hover { color: var(--gold); }
 .menu-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
-.menu-toggle span { width: 25px; height: 2px; background: #fff; transition: 0.3s; }
+.menu-toggle span { width: 25px; height: 2px; background: #92400e; transition: 0.3s; }
 
 .drawer-overlay {
     position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-    background: #ffffff; backdrop-filter: blur(5px);
+    background: rgba(15, 23, 42, 0.45); backdrop-filter: blur(5px);
     z-index: 100000; display: none; opacity: 0; transition: 0.3s;
 }
 .drawer-overlay.active { display: block; opacity: 1; }
@@ -136,7 +136,7 @@ header nav a:hover { color: var(--gold); }
     max-width: 500px;
     border-radius: 20px;
     border: 1px solid rgba(212, 175, 55, 0.2);
-    box-shadow: 0 20px 50px rgba(0,0,0,0.5), inset 0 0 20px rgba(255,255,255,0.02);
+    box-shadow: 0 20px 50px rgba(146, 64, 14, 0.12); border: 1.5px solid rgba(212, 175, 55, 0.38);
     text-align: center;
     z-index: 2;
 }
@@ -184,8 +184,8 @@ button {
     width: 100%;
     padding: 18px;
     margin-top: 10px;
-    background: linear-gradient(135deg, var(--gold), #8B6508);
-    color: #000;
+    background: linear-gradient(135deg, #fde047, #d4af37);
+    color: #451a03;
     border: none;
     border-radius: 50px;
     font-weight: 800;
@@ -226,15 +226,15 @@ button:hover {
     font-weight: 600;
 }
 #success {
-    color: #4ade80;
+    color: #15803d;
     font-size: 14px;
     margin-top: 15px;
     font-weight: 600;
 }
 
 footer {
-    position: fixed;
-    bottom: 0;
+    position: relative;
+    margin-top: 24px;
     width: 100%;
     text-align: center;
     color: #854d0e;
@@ -263,8 +263,8 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
       </a>
       <a href="/create-rfq.html" style="background: linear-gradient(180deg, #22c55e, #166534); color: #fff; padding: 8px 20px; font-weight: 800; font-size: 0.8rem; border-radius: 50px; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4), inset 0 2px 4px rgba(255, 255, 255, 0.4); text-shadow: 0 1px 2px rgba(0,0,0,0.5); text-decoration: none; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">POST LIVE ORDER</a>
       <a href="/membership.html" style="background: linear-gradient(180deg, #facc15, #8B6508); color: #000; padding: 8px 20px; font-weight: 800; font-size: 0.8rem; border-radius: 50px; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4), inset 0 2px 4px rgba(255, 255, 255, 0.6); text-shadow: 0 1px 2px rgba(255,255,255,0.5); text-decoration: none; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">GET INSTANT BUYER</a>
-      <a href="/register-supplier.html" style="background: #ffffff; backdrop-filter: blur(10px); border: 1px solid rgba(212, 175, 55, 0.4); color: #92400e; padding: 8px 20px; font-weight: 700; font-size: 0.8rem; border-radius: 50px; letter-spacing: 0.5px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); text-decoration: none; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">Create Free Profile</a>
-      <a href="/register-buyer.html" style="background: linear-gradient(180deg, #ffffff 0%, #fffdf7 100%); border: 1px solid rgba(148, 163, 184, 0.4); color: #92400e; padding: 8px 20px; font-weight: 700; font-size: 0.8rem; border-radius: 50px; letter-spacing: 0.5px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); text-decoration: none; text-transform: uppercase; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"><span style="color:#60a5fa; margin-right: 4px;">✦</span> BECOME A VERIFIED BUYER</a>
+      <a href="/register-supplier.html" style="background: #ffffff; backdrop-filter: blur(10px); border: 1px solid rgba(212, 175, 55, 0.4); color: #92400e; padding: 8px 20px; font-weight: 700; font-size: 0.8rem; border-radius: 50px; letter-spacing: 0.5px; box-shadow: 0 4px 12px rgba(146, 64, 14, 0.12); text-decoration: none; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">Create Free Profile</a>
+      <a href="/register-buyer.html" style="background: linear-gradient(180deg, #ffffff 0%, #fffdf7 100%); border: 1px solid rgba(148, 163, 184, 0.4); color: #92400e; padding: 8px 20px; font-weight: 700; font-size: 0.8rem; border-radius: 50px; letter-spacing: 0.5px; box-shadow: 0 4px 12px rgba(146, 64, 14, 0.12); text-decoration: none; text-transform: uppercase; white-space: nowrap; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"><span style="color:#60a5fa; margin-right: 4px;">✦</span> BECOME A VERIFIED BUYER</a>
   </div>
 
   <header>
@@ -328,19 +328,19 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
     }
 </script>
 
-<div style="display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 100px 20px 80px; box-sizing: border-box; position: relative; z-index: 1;">
+<div style="display: flex; align-items: center; justify-content: center; padding: 40px 20px 40px; box-sizing: border-box; position: relative; z-index: 1;">
 <div class="form">
   <div class="logo-container">
       <div class="logo-icon"><span>APD</span></div>
       <div class="logo-text">APD <span style="color: var(--gold);">Global</span> Trade</div>
-      <div class="logo-sub">For Elite Exporters</div>
+      <div class="logo-sub">For Verified Global Buyers</div>
   </div>
 
   <h1>Verified Buyer Registration</h1>
   <p class="subtitle">Get a <strong>Verified Buyer</strong> badge and Lifetime Access to 4,000+ top-tier global suppliers.</p>
   
   <div style="background: rgba(212, 175, 55, 0.1); border: 1px dashed var(--gold); border-radius: 12px; padding: 15px; margin-bottom: 25px; text-align: center;">
-      <h3 style="margin: 0 0 5px 0; font-family: 'Playfair Display', serif; color: var(--gold); font-size: 18px; text-shadow: 1px 1px 0 #8B6508, 2px 2px 0 #5c4205;">Lifetime Access � Pay Once, Trade Forever.</h3>
+      <h3 style="margin: 0 0 5px 0; font-family: 'Playfair Display', serif; color: #92400e; font-size: 18px;">Lifetime Access — Pay Once, Trade Forever.</h3>
       <p style="margin: 0; font-size: 13px; color: #854d0e;">One-time fee of <strong>$999 USD</strong> or <strong>99,000 INR</strong> gives you unrestricted lifetime access to direct supplier WhatsApp numbers and quotes.</p>
   </div>
 
@@ -352,56 +352,111 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
           <span id="select-label">Which Product do you buy/import?</span>
           <span style="font-size: 12px; color: var(--gold);">▼</span>
       </div>
-                                          <div id="product-checkboxes" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: #ffffff; border: 1px solid var(--gold); border-radius: 8px; padding: 15px; max-height: 300px; overflow-y: auto; z-index: 100; margin-top: 5px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); flex-direction: column; gap: 12px; color: #92400e;">
-          <input type="text" id="commodity-search" placeholder="Search your product..." style="padding: 10px; border-radius: 6px; border: 1px solid #e2e8f0; background: #ffffff; color: #92400e; width: 100%; box-sizing: border-box; margin-bottom: 10px;" onclick="event.stopPropagation();">
+                                          <div id="product-checkboxes" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: #ffffff; border: 1.5px solid var(--gold); border-radius: 10px; padding: 15px; max-height: 320px; overflow-y: auto; z-index: 100; margin-top: 5px; box-shadow: 0 12px 28px rgba(146, 64, 14, 0.16); flex-direction: column; gap: 10px; color: #92400e;">
+          <input type="text" id="commodity-search" placeholder="Search your product (e.g. Oregano, Cocoa, Cashew, Basmati)..." style="padding: 10px; border-radius: 6px; border: 1px solid #d4af37; background: #fffdf7; color: #92400e; width: 100%; box-sizing: border-box; margin-bottom: 10px;" onclick="event.stopPropagation();">
+          <!-- ⭐ HIGH DEMAND AGRICULTURAL STAPLES (FEATURED) -->
+          <div style="background: rgba(212, 175, 55, 0.12); border: 1.5px solid var(--gold); border-radius: 8px; padding: 12px 14px; margin-bottom: 12px;">
+              <div style="font-size: 11px; font-weight: 800; color: #92400e; letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 8px;">⭐ High-Demand Agricultural Commodities (Global Priority)</div>
+              <div style="display: grid; grid-template-columns: 1fr; gap: 8px;">
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Pigeon Peas" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🥣 Pigeon Peas (Toor Dal / Yellow Peas)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Maize" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🌽 Maize (Yellow / White Corn / Animal Feed)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Soybeans" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🌱 Soybeans (Non-GMO / Soybean Meal DOC)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🌾 Rice (1121 Basmati, Sella, IR64, Jasmine &amp; Parboiled)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Green Grams (Mung Beans)" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🫘 Green Grams (Whole Green Moong / Split Mung)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Lentils" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🍲 Lentils (Canadian, Red Masoor / Whole &amp; Split)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Millets" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🌾 Millets (Pearl Millet / Bajra / Sorghum / Ragi)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Sugar (ICUMSA 45 & ICUMSA 150)" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🍬 Sugar (White Refined ICUMSA 45 &amp; ICUMSA 150)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Edible Oil (Sunflower / Palm / Soybean / Cooking Oil)" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🛢️ Edible &amp; Vegetable Cooking Oil (Sunflower, Palm, Soya)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Wheat & Wheat Flour" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🌾 Wheat (Milling Grade 1 / Durum &amp; Wheat Flour)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Spices & Herbs (Chili / Turmeric / Cumin / Oregano / Thyme)" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🌶️ Spices &amp; Herbs (Chili, Turmeric, Cumin, Ginger, Egyptian Herbs)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Cocoa & Cashew & Cassava" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🍫 Cocoa (Beans/Powder/Butter/Liquor), Cashew &amp; Cassava</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Chickpeas (Kabuli & Desi)" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🫘 Chickpeas (Kabuli Chana 7mm-8mm &amp; Desi Chana)</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Peanuts & Groundnuts" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🥜 Peanuts, American Almonds &amp; Sesame Seeds</label>
+                  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700; color: #b45309;"><input type="checkbox" value="Fresh Produce (Onions & Garlic)" style="width: 18px; height: 18px; accent-color: var(--gold);"> 🧅 Fresh Produce (Red Onions, Potatoes, Garlic &amp; Ginger)</label>
+              </div>
+          </div>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="1121 Basmati Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> 1121 Basmati Rice</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="1121 Golden Sella Basmati Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> 1121 Golden Sella Basmati Rice</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Ajanta" style="width: 18px; height: 18px; accent-color: var(--gold);"> Ajanta</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="American Almonds (Whole Kernels)" style="width: 18px; height: 18px; accent-color: var(--gold);"> American Almonds (Whole Kernels)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Amla Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Amla Powder</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Anise Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Anise Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Apple Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Apple Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Arabica Coffee" style="width: 18px; height: 18px; accent-color: var(--gold);"> Arabica Coffee</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Arabic Gum (Gum Arabic)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Arabic Gum (Gum Arabic)</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Attieke (Attiéké)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Attieke (Attiéké)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Banana Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Banana Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Barley" style="width: 18px; height: 18px; accent-color: var(--gold);"> Barley</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Barley (Forage)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Barley (Forage)</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Basil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Basil</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Basmati Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> Basmati Rice</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Beetroot Powder (Beet Root Powder)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Beetroot Powder (Beet Root Powder)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Black Eyed Peas (Cowpeas)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Black Eyed Peas (Cowpeas)</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Black Lemon" style="width: 18px; height: 18px; accent-color: var(--gold);"> Black Lemon</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Black Matpe Beans (Black Urad)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Black Matpe Beans (Black Urad)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Black Mustard" style="width: 18px; height: 18px; accent-color: var(--gold);"> Black Mustard</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Black Salt" style="width: 18px; height: 18px; accent-color: var(--gold);"> Black Salt</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Black Salt/Kala Namak" style="width: 18px; height: 18px; accent-color: var(--gold);"> Black Salt/Kala Namak</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Black Sarso" style="width: 18px; height: 18px; accent-color: var(--gold);"> Black Sarso</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Black Seed (Nigella Sativa)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Black Seed (Nigella Sativa)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Black Tea" style="width: 18px; height: 18px; accent-color: var(--gold);"> Black Tea</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Blueberry Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Blueberry Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Buffalo Meat" style="width: 18px; height: 18px; accent-color: var(--gold);"> Buffalo Meat</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Butter" style="width: 18px; height: 18px; accent-color: var(--gold);"> Butter</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="CJ Uniworld" style="width: 18px; height: 18px; accent-color: var(--gold);"> CJ Uniworld</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="CM Husk Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> CM Husk Powder</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Calendula" style="width: 18px; height: 18px; accent-color: var(--gold);"> Calendula</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Canadian Lentils" style="width: 18px; height: 18px; accent-color: var(--gold);"> Canadian Lentils</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Canola Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Canola Oil</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Capsicum" style="width: 18px; height: 18px; accent-color: var(--gold);"> Capsicum</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Caraway Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Caraway Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Carbonated Drinks" style="width: 18px; height: 18px; accent-color: var(--gold);"> Carbonated Drinks</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cardamom" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cardamom</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Carrom Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Carrom Seeds</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cashew Kernels" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cashew Kernels</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cashew Nuts" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cashew Nuts</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cassava" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cassava</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cassava Starch" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cassava Starch</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cassia" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cassia</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cement" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cement</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Chamomile" style="width: 18px; height: 18px; accent-color: var(--gold);"> Chamomile</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cheese" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cheese</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Chia Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Chia Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Chickpeas (Desi)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Chickpeas (Desi)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Chickpeas (Kabuli)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Chickpeas (Kabuli)</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Chili Pepper" style="width: 18px; height: 18px; accent-color: var(--gold);"> Chili Pepper</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cloves (Girofle)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cloves (Girofle)</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cocoa Beans" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cocoa Beans</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cocoa Butter" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cocoa Butter</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cocoa Liquor" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cocoa Liquor</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cocoa Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cocoa Powder</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cocoa Shells" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cocoa Shells</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Coconut Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Coconut Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Coffee" style="width: 18px; height: 18px; accent-color: var(--gold);"> Coffee</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cookies" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cookies</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cordyceps Militias Mushroom" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cordyceps Militias Mushroom</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Coriander Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Coriander Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Corn" style="width: 18px; height: 18px; accent-color: var(--gold);"> Corn</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Corn Flakes" style="width: 18px; height: 18px; accent-color: var(--gold);"> Corn Flakes</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cotton Bales" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cotton Bales</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cow Dung" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cow Dung</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cow Dung Cakes" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cow Dung Cakes</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cow Ghee" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cow Ghee</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Cumin Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Cumin Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Curd" style="width: 18px; height: 18px; accent-color: var(--gold);"> Curd</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Curry Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Curry Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Dalchini Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Dalchini Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Dent Corn" style="width: 18px; height: 18px; accent-color: var(--gold);"> Dent Corn</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Desi Ghee" style="width: 18px; height: 18px; accent-color: var(--gold);"> Desi Ghee</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Dill" style="width: 18px; height: 18px; accent-color: var(--gold);"> Dill</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Dried Apricots" style="width: 18px; height: 18px; accent-color: var(--gold);"> Dried Apricots</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Dried Cassava" style="width: 18px; height: 18px; accent-color: var(--gold);"> Dried Cassava</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Dried Chili" style="width: 18px; height: 18px; accent-color: var(--gold);"> Dried Chili</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Dried Ginger" style="width: 18px; height: 18px; accent-color: var(--gold);"> Dried Ginger</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Dry Fruits" style="width: 18px; height: 18px; accent-color: var(--gold);"> Dry Fruits</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Dry Mango Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Dry Mango Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Energy Drinks" style="width: 18px; height: 18px; accent-color: var(--gold);"> Energy Drinks</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Excelsa Coffee" style="width: 18px; height: 18px; accent-color: var(--gold);"> Excelsa Coffee</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Fastener" style="width: 18px; height: 18px; accent-color: var(--gold);"> Fastener</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Fennel Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Fennel Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Finger Millets (Ragi)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Finger Millets (Ragi)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Flaxseed Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Flaxseed Oil</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Flint Corn" style="width: 18px; height: 18px; accent-color: var(--gold);"> Flint Corn</label>
@@ -409,19 +464,30 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Fortune" style="width: 18px; height: 18px; accent-color: var(--gold);"> Fortune</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Fox Nuts (Makhana)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Fox Nuts (Makhana)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Foxtail Millets" style="width: 18px; height: 18px; accent-color: var(--gold);"> Foxtail Millets</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Frankincense" style="width: 18px; height: 18px; accent-color: var(--gold);"> Frankincense</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Fresh Cassava" style="width: 18px; height: 18px; accent-color: var(--gold);"> Fresh Cassava</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Fresh Chili" style="width: 18px; height: 18px; accent-color: var(--gold);"> Fresh Chili</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Fresh Ginger" style="width: 18px; height: 18px; accent-color: var(--gold);"> Fresh Ginger</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Fruit Juice" style="width: 18px; height: 18px; accent-color: var(--gold);"> Fruit Juice</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Garlic Flakes" style="width: 18px; height: 18px; accent-color: var(--gold);"> Garlic Flakes</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Garlic Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Garlic Powder</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Garri" style="width: 18px; height: 18px; accent-color: var(--gold);"> Garri</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Gond Katira" style="width: 18px; height: 18px; accent-color: var(--gold);"> Gond Katira</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Grape Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Grape Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Green Mung" style="width: 18px; height: 18px; accent-color: var(--gold);"> Green Mung</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Green Tea" style="width: 18px; height: 18px; accent-color: var(--gold);"> Green Tea</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Groundnut Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Groundnut Oil</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Hald Amrit" style="width: 18px; height: 18px; accent-color: var(--gold);"> Hald Amrit</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Himalyan Rock Salt" style="width: 18px; height: 18px; accent-color: var(--gold);"> Himalyan Rock Salt</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Hibiscus Flower" style="width: 18px; height: 18px; accent-color: var(--gold);"> Hibiscus Flower</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Hibiscus TBC" style="width: 18px; height: 18px; accent-color: var(--gold);"> Hibiscus TBC</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Himalayan Rock Salt" style="width: 18px; height: 18px; accent-color: var(--gold);"> Himalayan Rock Salt</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="IR64 Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> IR64 Rice</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Imli Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Imli Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="India Gate" style="width: 18px; height: 18px; accent-color: var(--gold);"> India Gate</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Italian Herbs Mix" style="width: 18px; height: 18px; accent-color: var(--gold);"> Italian Herbs Mix</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Jaggery" style="width: 18px; height: 18px; accent-color: var(--gold);"> Jaggery</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Jam" style="width: 18px; height: 18px; accent-color: var(--gold);"> Jam</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Jasmine Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> Jasmine Rice</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Jowar (Sorghum)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Jowar (Sorghum)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Kasoori Methi" style="width: 18px; height: 18px; accent-color: var(--gold);"> Kasoori Methi</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Kasuri Methi" style="width: 18px; height: 18px; accent-color: var(--gold);"> Kasuri Methi</label>
@@ -437,26 +503,37 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Light Speckled Kidney Beans" style="width: 18px; height: 18px; accent-color: var(--gold);"> Light Speckled Kidney Beans</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Lima Beans (Butter Beans)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Lima Beans (Butter Beans)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Lupine Beans" style="width: 18px; height: 18px; accent-color: var(--gold);"> Lupine Beans</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Maize" style="width: 18px; height: 18px; accent-color: var(--gold);"> Maize</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Makhana" style="width: 18px; height: 18px; accent-color: var(--gold);"> Makhana</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Marjoram" style="width: 18px; height: 18px; accent-color: var(--gold);"> Marjoram</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Methi Dana" style="width: 18px; height: 18px; accent-color: var(--gold);"> Methi Dana</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Methi Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Methi Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Methi Whole" style="width: 18px; height: 18px; accent-color: var(--gold);"> Methi Whole</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Milk" style="width: 18px; height: 18px; accent-color: var(--gold);"> Milk</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Milk Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Milk Powder</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Milk Products" style="width: 18px; height: 18px; accent-color: var(--gold);"> Milk Products</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Millets" style="width: 18px; height: 18px; accent-color: var(--gold);"> Millets</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Mint Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Mint Powder</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Molokhia Leaves" style="width: 18px; height: 18px; accent-color: var(--gold);"> Molokhia Leaves</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Moringa" style="width: 18px; height: 18px; accent-color: var(--gold);"> Moringa</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Moringa Leaves" style="width: 18px; height: 18px; accent-color: var(--gold);"> Moringa Leaves</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Moringa Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Moringa Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Muesli" style="width: 18px; height: 18px; accent-color: var(--gold);"> Muesli</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Mushroom" style="width: 18px; height: 18px; accent-color: var(--gold);"> Mushroom</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Mustard" style="width: 18px; height: 18px; accent-color: var(--gold);"> Mustard</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Mustard Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Mustard Oil</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Natural Black Salt" style="width: 18px; height: 18px; accent-color: var(--gold);"> Natural Black Salt</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Natural Honey" style="width: 18px; height: 18px; accent-color: var(--gold);"> Natural Honey</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Natural Pink Salt" style="width: 18px; height: 18px; accent-color: var(--gold);"> Natural Pink Salt</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Neem Leaf Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Neem Leaf Powder</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Non-Basmati Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> Non-Basmati Rice</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Olive Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Olive Oil</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Onion" style="width: 18px; height: 18px; accent-color: var(--gold);"> Onion</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Onion Flakes" style="width: 18px; height: 18px; accent-color: var(--gold);"> Onion Flakes</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Onion Paste" style="width: 18px; height: 18px; accent-color: var(--gold);"> Onion Paste</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Onion Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Onion Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Oolong (Wulong) Tea" style="width: 18px; height: 18px; accent-color: var(--gold);"> Oolong (Wulong) Tea</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Oregano" style="width: 18px; height: 18px; accent-color: var(--gold);"> Oregano</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Organic Black Mustard" style="width: 18px; height: 18px; accent-color: var(--gold);"> Organic Black Mustard</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Organic Brown Mustard" style="width: 18px; height: 18px; accent-color: var(--gold);"> Organic Brown Mustard</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Organic Brown Sesame Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Organic Brown Sesame Seeds</label>
@@ -466,14 +543,18 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Organic Soul" style="width: 18px; height: 18px; accent-color: var(--gold);"> Organic Soul</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Organic Sunflower Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Organic Sunflower Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Organic Watermelon Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Organic Watermelon Seeds</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Organic White Sesame Seems" style="width: 18px; height: 18px; accent-color: var(--gold);"> Organic White Sesame Seems</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Organic White Sesame Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Organic White Sesame Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Organic Yellow Mustard" style="width: 18px; height: 18px; accent-color: var(--gold);"> Organic Yellow Mustard</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Palak Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Palak Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Palm Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Palm Oil</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Paneer" style="width: 18px; height: 18px; accent-color: var(--gold);"> Paneer</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Pansari" style="width: 18px; height: 18px; accent-color: var(--gold);"> Pansari</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Paprika Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Paprika Powder</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Parboiled Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> Parboiled Rice</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Parsley" style="width: 18px; height: 18px; accent-color: var(--gold);"> Parsley</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Peanuts" style="width: 18px; height: 18px; accent-color: var(--gold);"> Peanuts</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Pearl Millets (Bajra)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Pearl Millets (Bajra)</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Peppermint" style="width: 18px; height: 18px; accent-color: var(--gold);"> Peppermint</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Pigeon Pea (Toor Dal)" style="width: 18px; height: 18px; accent-color: var(--gold);"> Pigeon Pea (Toor Dal)</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Pineapple Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Pineapple Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Pink Rock Salt" style="width: 18px; height: 18px; accent-color: var(--gold);"> Pink Rock Salt</label>
@@ -485,6 +566,7 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Poultry Meat" style="width: 18px; height: 18px; accent-color: var(--gold);"> Poultry Meat</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Processed Meat" style="width: 18px; height: 18px; accent-color: var(--gold);"> Processed Meat</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Proso Millet" style="width: 18px; height: 18px; accent-color: var(--gold);"> Proso Millet</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Raw Cashew Nuts" style="width: 18px; height: 18px; accent-color: var(--gold);"> Raw Cashew Nuts</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Red Chilly Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Red Chilly Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Red Kidney Beans" style="width: 18px; height: 18px; accent-color: var(--gold);"> Red Kidney Beans</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Red Sarso" style="width: 18px; height: 18px; accent-color: var(--gold);"> Red Sarso</label>
@@ -493,38 +575,52 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Roasted Flax Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Roasted Flax Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Roasted Jeera Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Roasted Jeera Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Robusta Coffee" style="width: 18px; height: 18px; accent-color: var(--gold);"> Robusta Coffee</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Rosemary" style="width: 18px; height: 18px; accent-color: var(--gold);"> Rosemary</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="SDS" style="width: 18px; height: 18px; accent-color: var(--gold);"> SDS</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sada Bahar Chutney" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sada Bahar Chutney</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Salt & Salt Substitutes" style="width: 18px; height: 18px; accent-color: var(--gold);"> Salt & Salt Substitutes</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sage" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sage</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Salt &amp; Salt Substitutes" style="width: 18px; height: 18px; accent-color: var(--gold);"> Salt &amp; Salt Substitutes</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sesame Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sesame Oil</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sesame Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sesame Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Shah Jeera" style="width: 18px; height: 18px; accent-color: var(--gold);"> Shah Jeera</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sheep & Goat Meat" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sheep & Goat Meat</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Shuttering MR Grade" style="width: 18px; height: 18px; accent-color: var(--gold);"> Shuttering MR Grade</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sheep &amp; Goat Meat" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sheep &amp; Goat Meat</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Soybean Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Soybean Oil</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Soybeans" style="width: 18px; height: 18px; accent-color: var(--gold);"> Soybeans</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Spearmint" style="width: 18px; height: 18px; accent-color: var(--gold);"> Spearmint</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Spices" style="width: 18px; height: 18px; accent-color: var(--gold);"> Spices</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Strawberry Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Strawberry Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sugar" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sugar</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sugar ICUMSA 45" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sugar ICUMSA 45</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sugar ICUMSA 150" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sugar ICUMSA 150</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sugar-Free Dry Fruit Laddus" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sugar-Free Dry Fruit Laddus</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sunflower Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sunflower Oil</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sunflower Seeds" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sunflower Seeds</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sweet Corn" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sweet Corn</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="TMT Bars & Steel" style="width: 18px; height: 18px; accent-color: var(--gold);"> TMT Bars & Steel</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Tamarind" style="width: 18px; height: 18px; accent-color: var(--gold);"> Tamarind</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Tamarind Paste" style="width: 18px; height: 18px; accent-color: var(--gold);"> Tamarind Paste</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Tamarind Pods" style="width: 18px; height: 18px; accent-color: var(--gold);"> Tamarind Pods</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Tamarind Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Tamarind Powder</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Tea" style="width: 18px; height: 18px; accent-color: var(--gold);"> Tea</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Thai Apple Ber" style="width: 18px; height: 18px; accent-color: var(--gold);"> Thai Apple Ber</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Thyme" style="width: 18px; height: 18px; accent-color: var(--gold);"> Thyme</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Tirupati Pulses" style="width: 18px; height: 18px; accent-color: var(--gold);"> Tirupati Pulses</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="V Belt" style="width: 18px; height: 18px; accent-color: var(--gold);"> V Belt</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Tomato Powder" style="width: 18px; height: 18px; accent-color: var(--gold);"> Tomato Powder</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Traditional Basmati Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> Traditional Basmati Rice</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Turmeric" style="width: 18px; height: 18px; accent-color: var(--gold);"> Turmeric</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Vanilla Beans" style="width: 18px; height: 18px; accent-color: var(--gold);"> Vanilla Beans</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Vegetable Cooking Oil" style="width: 18px; height: 18px; accent-color: var(--gold);"> Vegetable Cooking Oil</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Water" style="width: 18px; height: 18px; accent-color: var(--gold);"> Water</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Wheat" style="width: 18px; height: 18px; accent-color: var(--gold);"> Wheat</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Wheat Durum" style="width: 18px; height: 18px; accent-color: var(--gold);"> Wheat Durum</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Wheat Flour" style="width: 18px; height: 18px; accent-color: var(--gold);"> Wheat Flour</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="White Beans" style="width: 18px; height: 18px; accent-color: var(--gold);"> White Beans</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="White Rice" style="width: 18px; height: 18px; accent-color: var(--gold);"> White Rice</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="White Rock Salt" style="width: 18px; height: 18px; accent-color: var(--gold);"> White Rock Salt</label>
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Yellow Lemon" style="width: 18px; height: 18px; accent-color: var(--gold);"> Yellow Lemon</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Yellow Sarso" style="width: 18px; height: 18px; accent-color: var(--gold);"> Yellow Sarso</label>
           <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Yellow Tea" style="width: 18px; height: 18px; accent-color: var(--gold);"> Yellow Tea</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Thai Apple Ber" style="width: 18px; height: 18px; accent-color: var(--gold);"> Thai Apple Ber</label>
-          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;"><input type="checkbox" value="Sugar-Free Dry Fruit Laddus" style="width: 18px; height: 18px; accent-color: var(--gold);"> Sugar-Free Dry Fruit Laddus</label>
-          
+          <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 700;"><input type="checkbox" id="other-checkbox" value="Others" style="width: 18px; height: 18px; accent-color: var(--gold);"> Others (Specify Agro Product)</label>
+          <input type="text" id="other-commodity-input" placeholder="Enter your Agro commodity name..." style="display: none; padding: 10px; border-radius: 6px; border: 1px solid #d4af37; background: #fffdf7; color: #92400e; width: 100%; box-sizing: border-box; margin-top: 4px;" onclick="event.stopPropagation();">
       </div>
   </div>
   
@@ -533,6 +629,11 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
   
   
   
+  <p style="color: #a16207; font-size: 13px; margin-bottom: 8px; text-align: left; margin-top: 20px;">Destination Import Country / Port (Optional):</p>
+  <input id="targetMarket" placeholder="e.g. UAE (Jebel Ali), UK, USA, Saudi Arabia, Singapore">
+  <p style="color: #a16207; font-size: 13px; margin-bottom: 8px; text-align: left;">Required Quantity &amp; Specifications (Optional):</p>
+  <textarea id="comment" placeholder="e.g. 500 MT monthly CIF, packaging & grade details..." style="width: 100%; padding: 15px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; color: #92400e; margin-bottom: 20px; font-family: Inter, sans-serif; resize: vertical; min-height: 80px; box-sizing: border-box;"></textarea>
+
   <input id="email" type="email" placeholder="Institutional Email">
   <input id="password" type="password" placeholder="Secure Password">
 
@@ -540,7 +641,7 @@ footer a { color: #854d0e; text-decoration: none; margin: 0 5px; }
   <button type="button" id="submitBtn">Submit Application</button>
 
   <div class="links">
-      <p style="color: #a16207; margin: 0;">Already established a profile? <a href="/supplier-login.html">Login Here</a></p>
+      <p style="color: #a16207; margin: 0;">Already established a profile? <a href="/login.html">Login Here</a></p>
   </div>
 
   <div id="error"></div>
@@ -626,20 +727,20 @@ allCheckboxes.forEach(cb => {
         
         if (selectedCount === 0) {
             selectLabel.innerText = "Which Product do you buy/import?";
-            selectLabel.style.color = "#94a3b8";
+            selectLabel.style.color = "#a16207";
             btn.innerText = "Submit Application";
         } else if (selectedCount === 1) {
             selectLabel.innerText = "1 Commodity Selected";
-            selectLabel.style.color = "#fff";
+            selectLabel.style.color = "#92400e";
             btn.innerText = "Submit for " + checkedBoxes[0].value;
         } else if (selectedCount <= 2) {
             selectLabel.innerText = selectedCount + " Commodities Selected";
-            selectLabel.style.color = "#fff";
+            selectLabel.style.color = "#92400e";
             const names = checkedBoxes.map(b => b.value).join(" & ");
             btn.innerText = "Submit for " + names;
         } else {
             selectLabel.innerText = selectedCount + " Commodities Selected";
-            selectLabel.style.color = "#fff";
+            selectLabel.style.color = "#92400e";
             btn.innerText = `Submit for ${selectedCount} Commodities`;
         }
     });
@@ -690,6 +791,8 @@ btn.addEventListener("click", async () => {
       id: user.uid,
       companyName: company,
       phone: contact,
+      targetMarket: (document.getElementById("targetMarket")?.value || "").trim(),
+      comment: (document.getElementById("comment")?.value || "").trim(),
       product: primaryProduct, // Primary product for dashboard matching
       allProducts: selectedProducts, // Full list of selections
       productsString: allProductsString,
@@ -740,7 +843,7 @@ btn.addEventListener("click", async () => {
         }).catch(()=>{});
     } catch(e) { console.error("Notify Admin error", e); }
 
-    successEl.style.color = "#38bdf8";
+    successEl.style.color = "#15803d";
     successEl.textContent = "✅ Buyer account created successfully! Directing to Live Trade Desk...";
 
     setTimeout(()=>{
